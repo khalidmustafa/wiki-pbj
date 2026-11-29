@@ -67,6 +67,7 @@ tanggal_cek: '2026-10-23'
 - [Pasal 14 ayat 2 3](../kutipan/KUT-0186.md)
 - [Pasal 15 ayat 1](../kutipan/KUT-0240.md)
 - [Pasal 15 ayat 1 huruf c ayat 4](../kutipan/KUT-0187.md)
+- [Pasal 15 ayat 2](../kutipan/KUT-2375.md)
 - [Pasal 16 ayat 1 huruf b d e](../kutipan/KUT-1282.md)
 - [Pasal 16 ayat 1 huruf c ayat 2 3](../kutipan/KUT-0188.md)
 - [Pasal 17](../kutipan/KUT-0230.md)

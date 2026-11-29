@@ -19,6 +19,7 @@ title: 'Kategori: Swakelola'
 - [Bolehkah pemeliharaan gedung skala kecil dan penambahan item bangunan yang muncul setelah DIPA terbit dilaksanakan secara swakelola](../tanya-jawab/TJ-0032.md)
 - [Material dari Penyedia dan pekerjaan oleh warga dalam PBJ Desa](../tanya-jawab/TJ-0072.md)
 - [Pekerjaan konstruksi desa yang diserahkan kepada kontraktor](../tanya-jawab/TJ-0077.md)
+- [Pengadaan Langsung untuk tenaga pendamping PPK pada kegiatan Swakelola tipe IV](../tanya-jawab/TJ-0728.md)
 - [Pengadaan material (pasir, batu, besi) untuk pemeliharaan saluran secara swakelola oleh pegawai sendiri](../tanya-jawab/TJ-0224.md)
 - [Pengadaan melalui Penyedia dalam setiap tipe Swakelola](../tanya-jawab/TJ-0183.md)
 - [Pertanggungjawaban (SPJ) upah tukang dalam pemeliharaan gedung kantor secara Swakelola](../tanya-jawab/TJ-0281.md)

@@ -25,6 +25,7 @@ tanggal_cek: '2026-10-23'
 
 ## Kutipan pasal
 
+- [Angka 14 Pasal 26 ayat 8](../kutipan/KUT-2380.md)
 - [Pasal 1 angka 2](../kutipan/KUT-0734.md)
 - [Pasal 1 angka 3](../kutipan/KUT-0735.md)
 - [Pasal 1 angka 4](../kutipan/KUT-0736.md)

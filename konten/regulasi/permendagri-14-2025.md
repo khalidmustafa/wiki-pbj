@@ -21,6 +21,7 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 
 ## Kutipan pasal
 
+- [Lampiran III huruf A angka 5 huruf k l](../kutipan/KUT-2374.md)
 - [Pasal 1 angka 1](../kutipan/KUT-2027.md)
 - [Pasal 1 angka 2](../kutipan/KUT-1946.md)
 - [Pasal 1 angka 5](../kutipan/KUT-2028.md)
