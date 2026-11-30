@@ -41,6 +41,7 @@ title: 'Kategori: Asas dan Kebijakan'
 - [KSO jasa konsultansi antara badan usaha menengah dan badan usaha kecil yang direkturnya orang yang sama](../tanya-jawab/TJ-0284.md)
 - [KSO jasa konsultansi berdana pinjaman Bank Dunia: anggota KSO tidak ikut bekerja dan seluruh operasional serta permodalan dijalankan lead firm, apakah melanggar hukum](../tanya-jawab/TJ-0442.md)
 - [Kuasa direktur menandatangani Kontrak menurut Peraturan LKPP 3/2026](../tanya-jawab/TJ-0228.md)
+- [Lanjutan TJ-0512: bila kegiatan revitalisasi dibiayai APBN, apakah aturannya sama dengan daerah atau ada kebijakan khusus untuk pekerjaan yang melewati tahun anggaran](../tanya-jawab/TJ-0519.md)
 - [Larangan kesamaan pemilik manfaat tidak hanya berlaku untuk tender](../tanya-jawab/TJ-0207.md)
 - [Memakai Peraturan LKPP terbaru: ambil yang terakhir atau per topik](../tanya-jawab/TJ-0198.md)
 - [Mengapa data pemilik manfaat menjadi bagian dari proses pengadaan](../tanya-jawab/TJ-0634.md)

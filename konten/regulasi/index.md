@@ -4,7 +4,7 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 183. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 188. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
 ## Undang-Undang (55)
@@ -134,7 +134,7 @@ Jumlah peraturan: 183. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Keputusan Presiden Nomor 14 Tahun 1971 tentang Pedoman Pelaksanaan Anggaran Pendapatan dan Belandja Negara Tahun 1971/1972](./keppres-14-1971.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Keputusan Presiden Nomor 33 Tahun 1969 tentang Pedoman Pelaksanaan Anggaran dan Pendapatan dan Belanja Negara Tahun 1969/1970](./keppres-33-1969.md) _(Tidak berlaku (masa berlaku berakhir))_
 
-## Peraturan Menteri (44)
+## Peraturan Menteri (45)
 
 - [Peraturan Menteri Keuangan Nomor 41 Tahun 2026 tentang Perubahan Kedua atas Peraturan Menteri Keuangan Nomor 62 Tahun 2023 tentang Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan](./pmk-41-2026.md) _(Berlaku)_
 - [Peraturan Menteri Dalam Negeri Nomor 17 Tahun 2026 tentang Pedoman Penyusunan Anggaran Pendapatan dan Belanja Daerah Tahun Anggaran 2027](./permendagri-17-2026.md) _(Berlaku)_
@@ -162,6 +162,7 @@ Jumlah peraturan: 183. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Dalam Negeri Nomor 24 Tahun 2021 tentang Perubahan atas Peraturan Menteri Dalam Negeri Nomor 53 Tahun 2017 tentang Pedoman Pelaksanaan Kegiatan dan Anggaran di Lingkungan Kementerian Dalam Negeri](./permendagri-24-2021.md) _(Berlaku)_
 - [Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 22 Tahun 2021 tentang Pola Karier Pegawai Negeri Sipil](./permen-panrb-22-2021.md) _(Berlaku)_
 - [Peraturan Menteri Hukum dan Hak Asasi Manusia Nomor 21 Tahun 2021 tentang Syarat dan Tata Cara Pendaftaran Pendirian, Perubahan, dan Pembubaran Badan Hukum Perseroan Terbatas](./permenkum-21-2021.md) _(Dicabut)_
+- [Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 12 Tahun 2021 tentang Klasifikasi, Kualifikasi, Akreditasi, dan Sertifikasi Usaha Jasa Penunjang Tenaga Listrik](./permen-esdm-12-2021.md) _(Berlaku)_
 - [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 10 Tahun 2021 tentang Pedoman Sistem Manajemen Keselamatan Konstruksi](./permen-pupr-10-2021.md) _(Berlaku)_
 - [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 9 Tahun 2021 tentang Pedoman Penyelenggaraan Konstruksi Berkelanjutan](./permen-pupr-9-2021.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 129/PMK.05/2020 tentang Pedoman Pengelolaan Badan Layanan Umum](./pmk-129-2020.md) _(Dicabut sebagian)_
@@ -201,14 +202,21 @@ Jumlah peraturan: 183. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 9 Tahun 2018 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa melalui Penyedia](./peraturan-lkpp-9-2018.md) _(Dicabut)_
 - [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 7 Tahun 2018 tentang Pedoman Perencanaan Pengadaan Barang/Jasa Pemerintah](./peraturan-lkpp-7-2018.md) _(Dicabut)_
 
+## Peraturan Pejabat Lain (2)
+
+- [Peraturan Direktur Jenderal Pendidikan Vokasi, Pendidikan Khusus, dan Pendidikan Layanan Khusus Nomor 55 Tahun 2025 tentang Petunjuk Teknis Bantuan Pemerintah Revitalisasi Satuan Pendidikan Tahun Anggaran 2026](./peraturan-dirjen-55-2025.md) _(Berlaku)_
+- [Peraturan Direktur Jenderal PAUD, Pendidikan Dasar, dan Pendidikan Menengah Nomor M2400/C/HK.03.01/2025 tentang Petunjuk Teknis Pelaksanaan Program Revitalisasi Satuan Pendidikan Tahun Anggaran 2025](./peraturan-dirjen-m2400-c-hk-03-01-2025.md) _(Tidak berlaku (masa berlaku berakhir))_
+
 ## Keputusan (2)
 
 - [Keputusan Deputi Bidang Transformasi Pengadaan Digital LKPP Nomor 10 Tahun 2024 tentang Penonaktifan Katalog Elektronik Versi 5](./keputusan-deputi-lkpp-10-2024.md) _(Berlaku)_
 - [Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2022 tentang Sistem Manajemen Mutu Sertifikasi Kompetensi Pengadaan Barang/Jasa Pemerintah](./keputusan-deputi-lkpp-2-2022.md) _(Berlaku)_
 
-## Surat Edaran (4)
+## Surat Edaran (6)
 
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2026 tentang Penjelasan atas Pelaksanaan Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2026 tentang Pedoman Persiapan dan Pelaksanaan Pengadaan Barang/Jasa Pemerintah melalui Penyedia](./surat-edaran-3-2026.md) _(Berlaku)_
+- [Surat Direktur Pasar Digital Pengadaan LKPP Nomor 18634/D.2.3/08/2025 tanggal 29 Agustus 2025 hal Pemberitahuan Kewajiban Mini Kompetisi untuk Proses Purchasing Katalog Elektronik Sektor Konstruksi](./surat-edaran-18634-d-2-3-08-2025.md) _(Berlaku)_
+- [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2025 tentang Penjelasan atas Pelaksanaan Peraturan Presiden Nomor 46 Tahun 2025 tentang Perubahan Kedua atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah pada Masa Transisi](./surat-edaran-1-2025.md) _(Berlaku)_
 - [Surat Edaran Bersama Kepala LKPP dan Menteri Dalam Negeri Nomor 2 Tahun 2024 / Nomor 000.3.3.2/2067/SJ tentang Pedoman Penyusunan Peraturan Kepala Daerah tentang PBJ Pemerintah di BLUD dan Pedoman Penyusunan Peraturan Pemimpin BLUD Sektor Kesehatan tentang PBJ melalui Penyedia](./surat-edaran-bersama-2-2024.md) _(Berlaku)_
 - [Surat Edaran Kepala Badan Kepegawaian Negara Nomor 1/SE/I/2021 tentang Kewenangan Pelaksana Harian dan Pelaksana Tugas dalam Aspek Kepegawaian](./surat-edaran-1-se-i-2021.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 29 Tahun 2020 tentang Panduan Penyusunan Peraturan Pengadaan Barang/Jasa pada Badan Layanan Umum](./surat-edaran-29-2020.md) _(Berlaku)_

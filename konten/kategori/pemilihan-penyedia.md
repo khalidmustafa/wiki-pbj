@@ -43,6 +43,8 @@ title: 'Kategori: Pemilihan Penyedia'
 - [Apakah kantor cabang (akta cabang) dapat mengikuti tender/seleksi pekerjaan konstruksi sampai Rp2 miliar](../tanya-jawab/TJ-0602.md)
 - [Apakah kantor cabang tidak boleh mengikuti Penunjukan Langsung berdasarkan SE Kepala LKPP 3/2026](../tanya-jawab/TJ-0282.md)
 - [Apakah membuka kantor cabang perusahaan kini tidak boleh](../tanya-jawab/TJ-0270.md)
+- [Apakah mini kompetisi wajib dalam e-purchasing](../tanya-jawab/TJ-0729.md)
+- [Apakah pekerjaan konstruksi di bawah Rp400 juta wajib mini kompetisi dan tidak boleh pengadaan langsung lagi](../tanya-jawab/TJ-0610.md)
 - [Apakah pembangunan gedung kantor setelah kebakaran dapat dilakukan melalui pengadaan dalam penanganan keadaan darurat](../tanya-jawab/TJ-0283.md)
 - [Apakah pengadaan (pembelian) bangunan diperbolehkan melalui lelang di portal lelang.go.id](../tanya-jawab/TJ-0589.md)
 - [Apakah pengalaman Penyedia syarat mutlak, berapa bobot persentasenya dibanding syarat lain, dan bagaimana bila pengalamannya bidang lingkungan tetapi tidak ada pengalaman pemeliharaan](../tanya-jawab/TJ-0430.md)

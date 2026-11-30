@@ -54,6 +54,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 - [Pejabat Pembuat Komitmen](./pejabat-pembuat-komitmen.md)
 - [Pejabat Pengadaan](./pejabat-pengadaan.md)
 - [Pekerjaan Konstruksi Terintegrasi Rancang dan Bangun](./pekerjaan-konstruksi-terintegrasi-rancang-dan-bangun.md)
+- [Pelaku Usaha](./pelaku-usaha.md)
 - [Pelayanan Hukum bagi Pelaku Pengadaan Barang/Jasa](./pelayanan-hukum-bagi-pelaku-pengadaan.md)
 - [Pemaketan dan Konsolidasi Pengadaan Barang/Jasa](./pemaketan-dan-konsolidasi-pengadaan-barang-jasa.md)
 - [Pembayaran Prestasi Pekerjaan](./pembayaran-prestasi-pekerjaan.md)

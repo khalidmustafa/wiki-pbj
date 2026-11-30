@@ -40,3 +40,6 @@ Sumber: [UU 7/2014, Pasal 1 angka 14](../kutipan/KUT-1522.md). Berlaku: sejak 20
 > Pelaku Usaha adalah orang perseorangan atau badan usaha yang melakukan usaha dan/atau kegiatan pada bidang tertentu.
 
 Sumber: [PP 28/2025, Pasal 1 angka 11](../kutipan/KUT-1523.md). Berlaku: sejak 2025-06-05 s.d. sekarang.
+
+Artikel: [Pelaku Usaha](../artikel/pelaku-usaha.md)
+

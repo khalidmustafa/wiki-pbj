@@ -14,6 +14,8 @@ title: 'Kategori: E-purchasing dan Katalog'
 - [Apa yang dimaksud pembelian langsung melalui Katalog Elektronik dan apakah sama dengan Toko Daring](../tanya-jawab/TJ-0717.md)
 - [Apakah e-purchasing barang/jasa lainnya di bawah Rp200 juta wajib dilaksanakan Pejabat Pengadaan](../tanya-jawab/TJ-0613.md)
 - [Apakah e-purchasing tetap wajib untuk nilai di bawah Rp50 juta, Rp100 juta, atau Rp200 juta](../tanya-jawab/TJ-0714.md)
+- [Apakah mini kompetisi wajib dalam e-purchasing](../tanya-jawab/TJ-0729.md)
+- [Apakah pekerjaan konstruksi di bawah Rp400 juta wajib mini kompetisi dan tidak boleh pengadaan langsung lagi](../tanya-jawab/TJ-0610.md)
 - [Apakah PPK boleh melaksanakan pengadaan langsung barang](../tanya-jawab/TJ-0322.md)
 - [Apakah semua pekerjaan konstruksi wajib melalui e-purchasing](../tanya-jawab/TJ-0210.md)
 - [Aturan PBJ pada BLUD, pengecualiannya, dan kewajiban e-purchasing untuk barang yang tersedia di katalog](../tanya-jawab/TJ-0661.md)
