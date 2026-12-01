@@ -78,7 +78,7 @@ Pekerjaan yang tetap tidak selesai setelah kesempatan 50 hari dibahas dalam [TJ-
 
 - [Kontrak Kritis](../artikel/kontrak-kritis.md)
 - [Pemutusan Kontrak](../artikel/pemutusan-kontrak.md)
-- [Perubahan Kontrak](../artikel/perubahan-kontrak.md)
+- Perubahan Kontrak
 - [Sanksi Administratif dalam Pengadaan](../artikel/sanksi-administratif-dalam-pengadaan.md)
 
 ## Rujukan

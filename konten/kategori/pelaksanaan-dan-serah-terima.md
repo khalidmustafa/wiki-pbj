@@ -38,7 +38,6 @@ title: 'Kategori: Pelaksanaan dan Serah Terima'
 - [Jalan rigid beton 2025: pekerjaan tidak dikerjakan di ruas yang tayang (276 m), penyedia mengklaim ruas lain usulan kades (451 m) sebagai pekerjaan Kontrak tanpa adendum](../tanya-jawab/TJ-0536.md)
 - [Jaminan pelaksanaan terbit terlambat sehingga jadwal melewati waktu pelaksanaan dan tahun anggaran: apakah tanggal Kontrak mengikuti tanggal terbit jaminan atau tanggal mulai penjaminan sesuai SPPBJ](../tanya-jawab/TJ-0491.md)
 - [Konsultan pengawas mengusulkan adendum: penugasan tenaga K3 yang tidak hadir dikurangi dari 5 menjadi 3 bulan dan anggarannya dialihkan ke team leader dan ahli struktur](../tanya-jawab/TJ-0570.md)
-- [Kontrak harga satuan dengan item satuan LS yang nilainya hanya 50% dari harga aktual: bisakah harganya diadendum](../tanya-jawab/TJ-0562.md)
 - [Kontrak konstruksi hasil mini kompetisi dengan DED tidak lengkap: hasil uji CBR tanah dasar di bawah asumsi desain, Penyedia diminta mengerjakan beton tanpa perbaikan tanah dasar](../tanya-jawab/TJ-0568.md)
 - [Kontrak tahun 2022: apakah cut and fill termasuk pekerjaan konstruksi, dan di mana justifikasi teknis diatur dalam aturan LKPP saat itu](../tanya-jawab/TJ-0549.md)
 - [Kontraktor tidak mengembalikan retensi yang sudah dicairkan dan tidak memelihara: apakah FHO tetap ditahan](../tanya-jawab/TJ-0245.md)

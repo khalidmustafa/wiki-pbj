@@ -96,7 +96,7 @@ Pembayaran ketika hasil pekerjaan musnah sebelum diperiksa, BAST yang bertanggal
 
 ## Lihat juga
 
-- [Perubahan Kontrak](../artikel/perubahan-kontrak.md)
+- Perubahan Kontrak
 - [Pemutusan Kontrak](../artikel/pemutusan-kontrak.md)
 - [Swakelola](../artikel/swakelola.md)
 

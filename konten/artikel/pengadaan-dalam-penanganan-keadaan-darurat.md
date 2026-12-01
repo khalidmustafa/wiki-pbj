@@ -116,7 +116,7 @@ Pembangunan gedung kantor setelah kebakaran melalui pengadaan dalam penanganan k
 - [Penunjukan Langsung](../artikel/penunjukan-langsung.md)
 - [Swakelola](../artikel/swakelola.md)
 - [Jenis Kontrak](../artikel/jenis-kontrak.md)
-- [Perubahan Kontrak](../artikel/perubahan-kontrak.md)
+- Perubahan Kontrak
 
 ## Rujukan
 

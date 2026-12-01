@@ -2,7 +2,7 @@
 title: Tanya jawab
 ---
 
-Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 482. Satu tanya jawab dapat muncul di lebih dari satu kategori.
+Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 479. Satu tanya jawab dapat muncul di lebih dari satu kategori.
 
 **Kategori:** [Asas dan Kebijakan](#asas-dan-kebijakan) · [Pelaku PBJ](#pelaku-pbj) · [Perencanaan](#perencanaan) · [Persiapan Pengadaan](#persiapan-pengadaan) · [Pemilihan Penyedia](#pemilihan-penyedia) · [E-purchasing dan Katalog](#e-purchasing-dan-katalog) · [Swakelola](#swakelola) · [Kontrak](#kontrak) · [Pelaksanaan dan Serah Terima](#pelaksanaan-dan-serah-terima) · [Pembayaran dan Jaminan](#pembayaran-dan-jaminan) · [Sanksi dan Pengawasan](#sanksi-dan-pengawasan) · [Usaha Kecil dan Produk Dalam Negeri](#usaha-kecil-dan-produk-dalam-negeri)
 
@@ -707,7 +707,6 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Kerja sama penempatan alat laboratorium di rumah sakit non-BLUD](./TJ-0083.md)
 - [Konsultan pengawas mengusulkan adendum: penugasan tenaga K3 yang tidak hadir dikurangi dari 5 menjadi 3 bulan dan anggarannya dialihkan ke team leader dan ahli struktur](./TJ-0570.md)
 - [Konsultan perencana sudah selesai dan dibayar sesuai Kontrak, lalu pekerjaan fisik batal karena efisiensi anggaran dan PPK meminta pembayaran dikembalikan: apakah sesuai](./TJ-0431.md)
-- [Kontrak harga satuan dengan item satuan LS yang nilainya hanya 50% dari harga aktual: bisakah harganya diadendum](./TJ-0562.md)
 - [Kontrak konstruksi hasil mini kompetisi dengan DED tidak lengkap: hasil uji CBR tanah dasar di bawah asumsi desain, Penyedia diminta mengerjakan beton tanpa perbaikan tanah dasar](./TJ-0568.md)
 - [Kontrak konsultan pengawas berakhir sebelum pekerjaan konstruksi selesai](./TJ-0257.md)
 - [Kriteria perubahan Kontrak (adendum) menurut aturan PBJ](./TJ-0605.md)
@@ -747,11 +746,9 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Penyesuaian harga bahan dalam analisa berdasarkan surat produsen pada rapat persiapan penandatanganan Kontrak](./TJ-0273.md)
 - [Peralatan utama yang sudah disepakati sesuai kualifikasi ternyata tidak digunakan Penyedia di lapangan](./TJ-0575.md)
 - [Perpanjangan masa pelaksanaan yang tidak diajukan Penyedia: perlukah adendum, dan dari kapan denda dihitung](./TJ-0255.md)
-- [Perubahan Kontrak karena kenaikan harga BBM pada Kontrak yang bahan utamanya BBM (subsidi angkutan perintis)](./TJ-0425.md)
 - [Perubahan pekerjaan di lapangan hanya disepakati lisan tanpa berita acara dan adendum: bolehkah dan apakah berisiko menjadi temuan](./TJ-0485.md)
 - [Perusahaan yang tayang di Katalog Elektronik berbeda dengan perusahaan yang menandatangani Kontrak (distributor): bolehkah](./TJ-0540.md)
 - [Pihak yang menandatangani Kontrak](./TJ-0094.md)
-- [PPK baru menilai harga Kontrak terlalu tinggi menjelang PHO](./TJ-0090.md)
 - [PPK membuat adendum yang melanggar larangan adendum yang mempengaruhi kompetisi dan disinyalir menguntungkan peserta tertentu: apakah sudah termasuk mens rea](./TJ-0503.md)
 - [PPK sudah menandatangani Kontrak dengan Penyedia yang ternyata sudah dikenakan sanksi daftar hitam tetapi terlambat tayang: dapatkah Kontrak diputus dan Penyedia dikenakan daftar hitam lagi bila tidak melaksanakan pekerjaan](./TJ-0498.md)
 - [Salah evaluasi mini kompetisi setelah Surat Pesanan](./TJ-0065.md)
@@ -797,7 +794,6 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Jalan rigid beton 2025: pekerjaan tidak dikerjakan di ruas yang tayang (276 m), penyedia mengklaim ruas lain usulan kades (451 m) sebagai pekerjaan Kontrak tanpa adendum](./TJ-0536.md)
 - [Jaminan pelaksanaan terbit terlambat sehingga jadwal melewati waktu pelaksanaan dan tahun anggaran: apakah tanggal Kontrak mengikuti tanggal terbit jaminan atau tanggal mulai penjaminan sesuai SPPBJ](./TJ-0491.md)
 - [Konsultan pengawas mengusulkan adendum: penugasan tenaga K3 yang tidak hadir dikurangi dari 5 menjadi 3 bulan dan anggarannya dialihkan ke team leader dan ahli struktur](./TJ-0570.md)
-- [Kontrak harga satuan dengan item satuan LS yang nilainya hanya 50% dari harga aktual: bisakah harganya diadendum](./TJ-0562.md)
 - [Kontrak konstruksi hasil mini kompetisi dengan DED tidak lengkap: hasil uji CBR tanah dasar di bawah asumsi desain, Penyedia diminta mengerjakan beton tanpa perbaikan tanah dasar](./TJ-0568.md)
 - [Kontrak tahun 2022: apakah cut and fill termasuk pekerjaan konstruksi, dan di mana justifikasi teknis diatur dalam aturan LKPP saat itu](./TJ-0549.md)
 - [Kontraktor tidak mengembalikan retensi yang sudah dicairkan dan tidak memelihara: apakah FHO tetap ditahan](./TJ-0245.md)
@@ -873,7 +869,6 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Penerbit jaminan penawaran yang dapat diterima menurut Peraturan dan SE LKPP 3/2026 (FAQ Kring 27 November 2026)](./TJ-0711.md)
 - [Pengadaan barang Rp240 juta: wajibkah jaminan pelaksanaan](./TJ-0560.md)
 - [Pengadaan langsung dengan pagu Rp400 juta: apakah Penyedia tetap wajib menyerahkan jaminan pelaksanaan](./TJ-0669.md)
-- [PPK baru menilai harga Kontrak terlalu tinggi menjelang PHO](./TJ-0090.md)
 - [PPK menandatangani dokumen dengan cap "verifikasi" bernama PPK, hanya sebagai verifikasi: bolehkah](./TJ-0338.md)
 - [PPK tidak memahami tupoksi, retensi 5% dicairkan kontraktor tanpa pemeliharaan, dan bangunan TA 2025 belum FHO](./TJ-0244.md)
 - [Retensi 5% dicairkan tanpa jaminan pemeliharaan, pemeliharaan tidak dilaksanakan, dan FHO belum dilakukan](./TJ-0227.md)

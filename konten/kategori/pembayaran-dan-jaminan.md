@@ -50,7 +50,6 @@ title: 'Kategori: Pembayaran dan Jaminan'
 - [Penerbit jaminan penawaran yang dapat diterima menurut Peraturan dan SE LKPP 3/2026 (FAQ Kring 27 November 2026)](../tanya-jawab/TJ-0711.md)
 - [Pengadaan barang Rp240 juta: wajibkah jaminan pelaksanaan](../tanya-jawab/TJ-0560.md)
 - [Pengadaan langsung dengan pagu Rp400 juta: apakah Penyedia tetap wajib menyerahkan jaminan pelaksanaan](../tanya-jawab/TJ-0669.md)
-- [PPK baru menilai harga Kontrak terlalu tinggi menjelang PHO](../tanya-jawab/TJ-0090.md)
 - [PPK menandatangani dokumen dengan cap "verifikasi" bernama PPK, hanya sebagai verifikasi: bolehkah](../tanya-jawab/TJ-0338.md)
 - [PPK tidak memahami tupoksi, retensi 5% dicairkan kontraktor tanpa pemeliharaan, dan bangunan TA 2025 belum FHO](../tanya-jawab/TJ-0244.md)
 - [Retensi 5% dicairkan tanpa jaminan pemeliharaan, pemeliharaan tidak dilaksanakan, dan FHO belum dilakukan](../tanya-jawab/TJ-0227.md)

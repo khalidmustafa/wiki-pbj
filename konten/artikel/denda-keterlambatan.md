@@ -109,7 +109,7 @@ Denda pada Kontrak yang sebagian hasilnya sudah dimanfaatkan dibahas dalam TJ-01
 
 - [Sanksi Administratif dalam Pengadaan](../artikel/sanksi-administratif-dalam-pengadaan.md)
 - [Pemberian Kesempatan](../artikel/pemberian-kesempatan.md)
-- [Perubahan Kontrak](../artikel/perubahan-kontrak.md)
+- Perubahan Kontrak
 - [Pemutusan Kontrak](../artikel/pemutusan-kontrak.md)
 - [Serah Terima Hasil Pekerjaan](../artikel/serah-terima-hasil-pekerjaan.md)
 
