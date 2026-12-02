@@ -76,7 +76,7 @@ E-purchasing adalah tata cara pembelian/memperoleh barang/jasa dari Pelaku Usaha
 
 ### Pelaku Usaha sebagai Agen Pengadaan
 
-Pelaku Usaha dapat menjadi Agen Pengadaan, yaitu pihak yang melaksanakan sebagian atau seluruh pekerjaan pengadaan barang/jasa yang diberi kepercayaan oleh Kementerian/Lembaga/Perangkat Daerah sebagai pihak pemberi pekerjaan.[^20]
+Pelaku Usaha dapat menjadi [Agen Pengadaan](../artikel/agen-pengadaan.md), yaitu pihak yang melaksanakan sebagian atau seluruh pekerjaan pengadaan barang/jasa yang diberi kepercayaan oleh Kementerian/Lembaga/Perangkat Daerah sebagai pihak pemberi pekerjaan.[^20]
 
 ### Pembinaan Pelaku Usaha
 

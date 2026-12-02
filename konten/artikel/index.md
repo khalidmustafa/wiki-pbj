@@ -4,6 +4,10 @@ title: Artikel
 
 Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. Lihat juga [Kategori](../kategori/index.md) dan [Glosarium](../glosarium/index.md).
 
+## A
+
+- [Agen Pengadaan](./agen-pengadaan.md)
+
 ## B
 
 - [Belanja Barang/Jasa oleh Satuan Pendidikan](./belanja-barang-jasa-oleh-satuan-pendidikan.md)
