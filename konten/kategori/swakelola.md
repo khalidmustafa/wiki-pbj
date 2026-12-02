@@ -18,6 +18,7 @@ title: 'Kategori: Swakelola'
 - [Belanja di toko dengan struk dalam Swakelola](../tanya-jawab/TJ-0074.md)
 - [Bentuk kontrak pembelian barang dalam pelaksanaan swakelola](../tanya-jawab/TJ-0010.md)
 - [Bolehkah pemeliharaan gedung skala kecil dan penambahan item bangunan yang muncul setelah DIPA terbit dilaksanakan secara swakelola](../tanya-jawab/TJ-0032.md)
+- [Kajian akademis melalui Swakelola tipe II dengan universitas: siapa yang menetapkan Tim Pelaksana dan adakah batasan tenaga ahli](../tanya-jawab/TJ-0772.md)
 - [Lanjutan TJ-0512: bila kegiatan revitalisasi dibiayai APBN, apakah aturannya sama dengan daerah atau ada kebijakan khusus untuk pekerjaan yang melewati tahun anggaran](../tanya-jawab/TJ-0519.md)
 - [Material dari Penyedia dan pekerjaan oleh warga dalam PBJ Desa](../tanya-jawab/TJ-0072.md)
 - [Pekerjaan konstruksi desa yang diserahkan kepada kontraktor](../tanya-jawab/TJ-0077.md)

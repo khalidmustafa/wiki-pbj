@@ -41,3 +41,5 @@ tanggal_cek: '2026-11-17'
 - [Pasal 1 angka 29](../kutipan/KUT-1260.md)
 - [Pasal 1 angka 48](../kutipan/KUT-1261.md)
 - [Pasal 1 angka 49](../kutipan/KUT-1262.md)
+- [Pasal I angka 11 Pasal 87](../kutipan/KUT-2393.md)
+- [Pasal I angka 33 Pasal 137 ayat 7 8](../kutipan/KUT-2391.md)

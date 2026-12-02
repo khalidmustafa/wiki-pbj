@@ -50,6 +50,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 
 ## P
 
+- [Pejabat Pelaksana Teknis Kegiatan](./pejabat-pelaksana-teknis-kegiatan.md)
 - [Pejabat Pembuat Komitmen](./pejabat-pembuat-komitmen.md)
 - [Pejabat Pengadaan](./pejabat-pengadaan.md)
 - [Pekerjaan Konstruksi Terintegrasi Rancang dan Bangun](./pekerjaan-konstruksi-terintegrasi-rancang-dan-bangun.md)

@@ -37,6 +37,7 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [Lampiran angka 3.1.5 huruf d e](../kutipan/KUT-0199.md)
 - [Lampiran angka 3.1.5 paragraf kebutuhan melalui Penyedia tipe I](../kutipan/KUT-0076.md)
 - [Lampiran angka 4 kebutuhan melalui Penyedia tipe II](../kutipan/KUT-0077.md)
+- [Lampiran angka 4.1.1 paragraf Tim Pelaksana](../kutipan/KUT-2417.md)
 - [Lampiran angka 4.1.6 huruf b dan pelaksanaan pengawasan serah terima tipe II](../kutipan/KUT-0257.md)
 - [Lampiran angka 5 kebutuhan melalui Penyedia tipe III](../kutipan/KUT-0078.md)
 - [Lampiran angka 6 Swakelola tipe IV pelaksanaan pengawasan serah terima](../kutipan/KUT-0316.md)
