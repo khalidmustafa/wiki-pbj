@@ -56,7 +56,7 @@ Penilaian dilaksanakan dengan prinsip sederhana, mudah, dan aplikatif; transpara
 Penilaian kinerja dilaksanakan oleh PPK melalui aplikasi Sistem Informasi Kinerja Penyedia (SIKaP) yang diselenggarakan oleh LKPP, atas pelaksanaan pekerjaan oleh Penyedia selama masa pelaksanaan pekerjaan sampai dengan proses pembayaran, termasuk masa pemeliharaan/garansi jika ada.[^4] PPK melakukan penilaian kinerja setelah:[^4]
 
 1. Penyedia melakukan [serah terima hasil pekerjaan](../artikel/serah-terima-hasil-pekerjaan.md) kepada PPK melalui Berita Acara Serah Terima (BAST), dan/atau Berita Acara Serah Terima Akhir (BAST-A) untuk pekerjaan yang memerlukan masa pemeliharaan/garansi;
-2. PPK menghentikan kontrak karena keadaan kahar dan pekerjaan tidak dapat dilanjutkan/diselesaikan; atau
+2. PPK menghentikan kontrak karena [keadaan kahar](../artikel/keadaan-kahar.md) dan pekerjaan tidak dapat dilanjutkan/diselesaikan; atau
 3. PPK melakukan [pemutusan kontrak](../artikel/pemutusan-kontrak.md) karena kesalahan Penyedia.
 
 Dalam melakukan penilaian, PPK dapat dibantu oleh Pengelola Pengadaan Barang/Jasa, tenaga ahli, dan/atau pihak lain yang kompeten. Penilaian kinerja pada e-Purchasing melalui Toko Daring dilakukan berdasarkan syarat dan ketentuan yang berlaku pada masing-masing Toko Daring.[^4]

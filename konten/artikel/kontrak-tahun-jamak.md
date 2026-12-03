@@ -88,7 +88,7 @@ Uang muka untuk Kontrak tahun jamak diberikan paling tinggi 15% (lima belas pers
 
 ### Penyesuaian harga
 
-Penyesuaian harga diberlakukan terhadap Kontrak Tahun Jamak dengan jenis Kontrak Harga Satuan atau Kontrak berdasarkan Waktu Penugasan, pada Kontrak Tahun Jamak yang masa pelaksanaannya lebih dari 18 (delapan belas) bulan, mulai bulan ke-13 (tiga belas) sejak pelaksanaan pekerjaan.[^14][^15] Peraturan LKPP Nomor 3 Tahun 2026 menerapkannya pada jenis Kontrak harga satuan dan jenis Kontrak gabungan lumsum dan harga satuan pada bagian harga satuan, serta jenis Kontrak berdasarkan waktu penugasan untuk jasa konsultansi.[^16][^17] Rincian penyesuaian harga dibahas dalam artikel Penyesuaian Harga.
+Penyesuaian harga diberlakukan terhadap Kontrak Tahun Jamak dengan jenis Kontrak Harga Satuan atau Kontrak berdasarkan Waktu Penugasan, pada Kontrak Tahun Jamak yang masa pelaksanaannya lebih dari 18 (delapan belas) bulan, mulai bulan ke-13 (tiga belas) sejak pelaksanaan pekerjaan.[^14][^15] Peraturan LKPP Nomor 3 Tahun 2026 menerapkannya pada jenis Kontrak harga satuan dan jenis Kontrak gabungan lumsum dan harga satuan pada bagian harga satuan, serta jenis Kontrak berdasarkan waktu penugasan untuk jasa konsultansi.[^16][^17] Rincian penyesuaian harga dibahas dalam artikel [Penyesuaian Harga](../artikel/penyesuaian-harga.md).
 
 ## Permasalahan dalam praktik
 
@@ -104,9 +104,9 @@ Dasar penandatanganan Kontrak tahun jamak setelah persetujuan pejabat berwenang 
 ## Lihat juga
 
 - [Jenis Kontrak](../artikel/jenis-kontrak.md)
-- Penyesuaian Harga
+- [Penyesuaian Harga](../artikel/penyesuaian-harga.md)
 - [Uang Muka](../artikel/uang-muka.md)
-- Keadaan Kahar
+- [Keadaan Kahar](../artikel/keadaan-kahar.md)
 - [Pemberian Kesempatan](../artikel/pemberian-kesempatan.md)
 
 ## Rujukan

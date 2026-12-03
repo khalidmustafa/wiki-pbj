@@ -119,7 +119,7 @@ Dasar penandatanganan Kontrak tahun jamak dibahas dalam [TJ-0276](../tanya-jawab
 
 ## Lihat juga
 
-- Perubahan Kontrak
+- [Perubahan Kontrak](../artikel/perubahan-kontrak.md)
 - [Pembayaran Prestasi Pekerjaan](../artikel/pembayaran-prestasi-pekerjaan.md)
 - [Harga Perkiraan Sendiri](../artikel/harga-perkiraan-sendiri.md)
 

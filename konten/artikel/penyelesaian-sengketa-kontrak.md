@@ -71,7 +71,7 @@ Belum ada tanya jawab dalam basis pengetahuan ini yang membahas penyelesaian sen
 ## Lihat juga
 
 - [Pemutusan Kontrak](../artikel/pemutusan-kontrak.md)
-- Perubahan Kontrak
+- [Perubahan Kontrak](../artikel/perubahan-kontrak.md)
 - [Pelayanan Hukum bagi Pelaku Pengadaan Barang/Jasa](../artikel/pelayanan-hukum-bagi-pelaku-pengadaan.md)
 - [Penunjukan Langsung](../artikel/penunjukan-langsung.md)
 

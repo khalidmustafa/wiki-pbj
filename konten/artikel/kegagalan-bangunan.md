@@ -84,7 +84,7 @@ Tanggul longsor atau jebol setelah serah terima karena musim hujan dibahas dalam
 ## Lihat juga
 
 - [Serah Terima Hasil Pekerjaan](../artikel/serah-terima-hasil-pekerjaan.md)
-- Keadaan Kahar
+- [Keadaan Kahar](../artikel/keadaan-kahar.md)
 - [Sanksi Administratif dalam Pengadaan](../artikel/sanksi-administratif-dalam-pengadaan.md)
 
 ## Rujukan

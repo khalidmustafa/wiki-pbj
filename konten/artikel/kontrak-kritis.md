@@ -84,7 +84,7 @@ Pekerjaan yang tetap tidak selesai setelah pemberian kesempatan dibahas dalam [T
 ## Lihat juga
 
 - [Pemutusan Kontrak](../artikel/pemutusan-kontrak.md)
-- Perubahan Kontrak
+- [Perubahan Kontrak](../artikel/perubahan-kontrak.md)
 - [Pembayaran Prestasi Pekerjaan](../artikel/pembayaran-prestasi-pekerjaan.md)
 
 ## Rujukan

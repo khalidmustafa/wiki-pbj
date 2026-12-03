@@ -1,0 +1,21 @@
+---
+title: Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 14 Tahun 2020 tentang
+  Standar dan Pedoman Pengadaan Jasa Konstruksi melalui Penyedia
+aliases:
+- ./reg-0241
+status_hukum: Tidak berlaku (masa berlaku berakhir)
+tanggal_cek: '2026-12-03'
+---
+
+> **Tidak berlaku lagi.** Masa berlakunya berakhir tanpa pencabutan, misalnya karena hanya berlaku untuk satu tahun anggaran. Halaman ini disimpan sebagai arsip sejarah regulasi.
+
+- **Jenis:** Permen PUPR
+- **Nomor:** 14
+- **Tahun:** 2020
+- **Berlaku sejak:** 2020-05-18
+- **Status hukum:** Tidak berlaku (masa berlaku berakhir)
+- **Naskah resmi:** <https://peraturan.bpk.go.id/Details/159651/permen-pupr-no-14-tahun-2020>
+
+## Riwayat perubahan
+
+Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.

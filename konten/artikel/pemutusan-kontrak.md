@@ -108,7 +108,7 @@ Kontrak dengan Penyedia yang ternyata sudah dikenakan sanksi daftar hitam sebelu
 - [Kontrak Kritis](../artikel/kontrak-kritis.md)
 - [Pemenang Cadangan](../artikel/pemenang-cadangan.md)
 - [Penunjukan Langsung](../artikel/penunjukan-langsung.md)
-- Perubahan Kontrak
+- [Perubahan Kontrak](../artikel/perubahan-kontrak.md)
 
 ## Rujukan
 

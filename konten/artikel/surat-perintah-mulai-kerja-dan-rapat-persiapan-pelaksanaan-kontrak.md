@@ -112,7 +112,7 @@ Boleh tidaknya SPK dan SPMK bertanggal sama dibahas dalam [TJ-0020](../tanya-jaw
 - [Pejabat Pembuat Komitmen](../artikel/pejabat-pembuat-komitmen.md)
 - [Uang Muka](../artikel/uang-muka.md)
 - [Subkontrak](../artikel/subkontrak.md)
-- Perubahan Kontrak
+- [Perubahan Kontrak](../artikel/perubahan-kontrak.md)
 - [Serah Terima Hasil Pekerjaan](../artikel/serah-terima-hasil-pekerjaan.md)
 
 ## Rujukan

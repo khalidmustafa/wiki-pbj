@@ -38,6 +38,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 ## K
 
 - [Katalog Elektronik](./katalog-elektronik.md)
+- [Keadaan Kahar](./keadaan-kahar.md)
 - [Kegagalan Bangunan](./kegagalan-bangunan.md)
 - [Kelompok Kerja Pemilihan](./kelompok-kerja-pemilihan.md)
 - [Kerja Sama Operasi](./kerja-sama-operasi.md)
@@ -82,9 +83,11 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 - [Penunjukan Langsung](./penunjukan-langsung.md)
 - [Penyedia Barang/Jasa Pemerintah](./penyedia-barang-jasa-pemerintah.md)
 - [Penyelesaian Sengketa Kontrak](./penyelesaian-sengketa-kontrak.md)
+- [Penyesuaian Harga](./penyesuaian-harga.md)
 - [Peran Usaha Mikro, Usaha Kecil, dan Koperasi](./peran-usaha-mikro-usaha-kecil-dan-koperasi.md)
 - [Permintaan Berulang (Repeat Order)](./permintaan-berulang-repeat-order.md)
 - [Persekongkolan dalam Tender](./persekongkolan-dalam-tender.md)
+- [Perubahan Kontrak](./perubahan-kontrak.md)
 - [Pinjam Bendera Perusahaan](./pinjam-bendera-perusahaan.md)
 
 ## R
