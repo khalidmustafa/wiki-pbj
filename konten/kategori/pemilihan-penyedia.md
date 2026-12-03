@@ -25,6 +25,7 @@ title: 'Kategori: Pemilihan Penyedia'
 - [Permintaan Berulang (Repeat Order)](../artikel/permintaan-berulang-repeat-order.md)
 - [Persekongkolan dalam Tender](../artikel/persekongkolan-dalam-tender.md)
 - [Pinjam Bendera Perusahaan](../artikel/pinjam-bendera-perusahaan.md)
+- [Reviu Dokumen Persiapan Pengadaan](../artikel/reviu-dokumen-persiapan-pengadaan.md)
 - [Sanggah dan Sanggah Banding](../artikel/sanggah-dan-sanggah-banding.md)
 - [Seleksi](../artikel/seleksi.md)
 - [Tender](../artikel/tender.md)

@@ -93,6 +93,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 ## R
 
 - [Rencana Umum Pengadaan](./rencana-umum-pengadaan.md)
+- [Reviu Dokumen Persiapan Pengadaan](./reviu-dokumen-persiapan-pengadaan.md)
 
 ## S
 
