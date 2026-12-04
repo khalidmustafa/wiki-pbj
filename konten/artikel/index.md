@@ -89,6 +89,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 - [Persekongkolan dalam Tender](./persekongkolan-dalam-tender.md)
 - [Perubahan Kontrak](./perubahan-kontrak.md)
 - [Pinjam Bendera Perusahaan](./pinjam-bendera-perusahaan.md)
+- [Prakualifikasi dan Pascakualifikasi](./prakualifikasi-dan-pascakualifikasi.md)
 
 ## R
 

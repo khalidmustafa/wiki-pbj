@@ -121,7 +121,7 @@ Lampiran II Peraturan LKPP Nomor 3 Tahun 2026 memuat ketentuan pembahasan bersam
 - [Harga Perkiraan Sendiri](../artikel/harga-perkiraan-sendiri.md)
 - [Spesifikasi Teknis dan Kerangka Acuan Kerja](../artikel/spesifikasi-teknis-dan-kerangka-acuan-kerja.md)
 - [Dokumen Pemilihan dan Pemberian Penjelasan](../artikel/dokumen-pemilihan-dan-pemberian-penjelasan.md)
-- Prakualifikasi dan Pascakualifikasi
+- [Prakualifikasi dan Pascakualifikasi](../artikel/prakualifikasi-dan-pascakualifikasi.md)
 - [Pengadaan Barang/Jasa Internasional dan Dana Pinjaman atau Hibah Luar Negeri](../artikel/pengadaan-barang-jasa-internasional.md)
 
 ## Rujukan
