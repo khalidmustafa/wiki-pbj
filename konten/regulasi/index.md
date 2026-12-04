@@ -4,7 +4,7 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 198. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 203. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
 ## Undang-Undang (57)
@@ -67,8 +67,9 @@ Jumlah peraturan: 198. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Undang-Undang Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah](./uu-8-1983.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan](./uu-7-1983.md) _(Berlaku dengan perubahan)_
 
-## Peraturan Pemerintah (33)
+## Peraturan Pemerintah (34)
 
+- [Peraturan Pemerintah Nomor 38 Tahun 2026 tentang Pengelolaan Badan Usaha Milik Negara](./pp-38-2026.md) _(Berlaku)_
 - [Peraturan Pemerintah Nomor 49 Tahun 2025 tentang Perubahan Kedua atas Peraturan Pemerintah Nomor 36 Tahun 2021 tentang Pengupahan](./pp-49-2025.md) _(Berlaku)_
 - [Peraturan Pemerintah Nomor 28 Tahun 2025 tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko](./pp-28-2025.md) _(Berlaku)_
 - [Peraturan Pemerintah Nomor 39 Tahun 2023 tentang Perubahan atas Peraturan Pemerintah Nomor 19 Tahun 2021 tentang Penyelenggaraan Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum](./pp-39-2023.md) _(Berlaku)_
@@ -137,7 +138,7 @@ Jumlah peraturan: 198. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Keputusan Presiden Nomor 14 Tahun 1971 tentang Pedoman Pelaksanaan Anggaran Pendapatan dan Belandja Negara Tahun 1971/1972](./keppres-14-1971.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Keputusan Presiden Nomor 33 Tahun 1969 tentang Pedoman Pelaksanaan Anggaran dan Pendapatan dan Belanja Negara Tahun 1969/1970](./keppres-33-1969.md) _(Tidak berlaku (masa berlaku berakhir))_
 
-## Peraturan Menteri (50)
+## Peraturan Menteri (51)
 
 - [Peraturan Menteri Keuangan Nomor 41 Tahun 2026 tentang Perubahan Kedua atas Peraturan Menteri Keuangan Nomor 62 Tahun 2023 tentang Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan](./pmk-41-2026.md) _(Berlaku)_
 - [Peraturan Menteri Dalam Negeri Nomor 17 Tahun 2026 tentang Pedoman Penyusunan Anggaran Pendapatan dan Belanja Daerah Tahun Anggaran 2027](./permendagri-17-2026.md) _(Berlaku)_
@@ -179,6 +180,7 @@ Jumlah peraturan: 198. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 18 Tahun 2019 tentang Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 27 Tahun 2017 tentang Tingkat Mutu Pelayanan dan Biaya yang Terkait dengan Penyaluran Tenaga Listrik oleh PT Perusahaan Listrik Negara (Persero)](./permen-esdm-18-2019.md) _(Berlaku)_
 - [Peraturan Menteri Dalam Negeri Nomor 79 Tahun 2018 tentang Badan Layanan Umum Daerah](./permendagri-79-2018.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 60/PMK.02/2018 tentang Persetujuan Kontrak Tahun Jamak oleh Menteri Keuangan](./pmk-60-2018.md) _(Berlaku dengan perubahan)_
+- [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 22/PRT/M/2018 tentang Pembangunan Bangunan Gedung Negara](./permen-pupr-22-prt-m-2018.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 145/PMK.05/2017 tentang Tata Cara Pembayaran atas Beban Anggaran Pendapatan dan Belanja Negara Sebelum Barang/Jasa Diterima](./pmk-145-2017.md) _(Dicabut sebagian)_
 - [Peraturan Menteri Dalam Negeri Nomor 53 Tahun 2017 tentang Pedoman Pelaksanaan Kegiatan dan Anggaran di Lingkungan Kementerian Dalam Negeri](./permendagri-53-2017.md) _(Berlaku dengan perubahan)_
 - [Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 27 Tahun 2017 tentang Tingkat Mutu Pelayanan dan Biaya yang Terkait dengan Penyaluran Tenaga Listrik oleh PT Perusahaan Listrik Negara (Persero)](./permen-esdm-27-2017.md) _(Berlaku dengan perubahan)_
@@ -190,10 +192,11 @@ Jumlah peraturan: 198. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Keuangan Nomor 113/PMK.05/2012 tentang Perjalanan Dinas Dalam Negeri bagi Pejabat Negara, Pegawai Negeri, dan Pegawai Tidak Tetap](./pmk-113-pmk-05-2012.md) _(Berlaku dengan perubahan)_
 - [Peraturan Menteri Dalam Negeri Nomor 13 Tahun 2006 tentang Pedoman Pengelolaan Keuangan Daerah](./permendagri-13-2006.md) _(Dicabut)_
 
-## Peraturan Lembaga dan Badan (17)
+## Peraturan Lembaga dan Badan (18)
 
 - [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2026 tentang Pedoman Persiapan dan Pelaksanaan Pengadaan Barang/Jasa Pemerintah melalui Penyedia](./peraturan-lkpp-3-2026.md) _(Berlaku)_
 - [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2026 tentang Katalog Elektronik dalam Pengadaan Barang/Jasa Pemerintah](./peraturan-lkpp-2-2026.md) _(Berlaku)_
+- [Peraturan Badan Pengaturan Badan Usaha Milik Negara Nomor 1 Tahun 2026 tentang Penghapusbukuan dan Penghapustagihan Aset Badan Usaha Milik Negara](./peraturan-badan-1-2026.md) _(Berlaku)_
 - [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 6 Tahun 2024 tentang Pengadaan Barang/Jasa dalam Penanganan Keadaan Darurat](./peraturan-lkpp-6-2024.md) _(Berlaku)_
 - [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 4 Tahun 2024 tentang Perubahan atas Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 12 Tahun 2021 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah melalui Penyedia](./peraturan-lkpp-4-2024.md) _(Dicabut)_
 - [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 12 Tahun 2021 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah melalui Penyedia](./peraturan-lkpp-12-2021.md) _(Dicabut)_
@@ -231,6 +234,8 @@ Jumlah peraturan: 198. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Edaran Kepala Badan Kepegawaian Negara Nomor 1/SE/I/2021 tentang Kewenangan Pelaksana Harian dan Pelaksana Tugas dalam Aspek Kepegawaian](./surat-edaran-1-se-i-2021.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 29 Tahun 2020 tentang Panduan Penyusunan Peraturan Pengadaan Barang/Jasa pada Badan Layanan Umum](./surat-edaran-29-2020.md) _(Berlaku)_
 
-## Lainnya (1)
+## Lainnya (3)
 
+- [Keputusan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 943/KPTS/M/2024 tentang Pedoman Perhitungan Standar Harga Satuan Tertinggi dan Tabel Daftar Komponen Biaya Pembangunan Bangunan Gedung Negara](./keputusan-menteri-pekerjaan-umum-dan-perumahan-rakyat-nomor-943-kpts-m-2024-tentang-pedoman-perhitungan-standar-harga-satuan-tertinggi-dan-tabel-daftar-komponen-biaya-pembangunan-bangunan-gedung-negara.md) _(Berlaku)_
+- [Peraturan Menteri Badan Usaha Milik Negara Nomor PER-2/MBU/03/2023 tentang Pedoman Tata Kelola dan Kegiatan Korporasi Signifikan Badan Usaha Milik Negara](./peraturan-menteri-badan-usaha-milik-negara-nomor-per-2-mbu-03-2023-tentang-pedoman-tata-kelola-dan-kegiatan-korporasi-signifikan-badan-usaha-milik-negara.md) _(Dicabut sebagian)_
 - [Peraturan Gubernur Nusa Tenggara Barat Nomor 12 Tahun 2020 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Badan Usaha Milik Daerah](./peraturan-gubernur-nusa-tenggara-barat-nomor-12-tahun-2020-tentang-pedoman-pelaksanaan-pengadaan-barang-jasa-badan-usaha-milik-daerah.md) _(Berlaku)_
