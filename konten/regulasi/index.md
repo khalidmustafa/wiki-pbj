@@ -4,10 +4,10 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 190. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 198. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
-## Undang-Undang (55)
+## Undang-Undang (57)
 
 - [Undang-Undang Nomor 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan](./uu-27-2026.md) _(Berlaku)_
 - [Undang-Undang Nomor 4 Tahun 2026 tentang Perubahan atas Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan](./uu-4-2026.md) _(Berlaku)_
@@ -21,6 +21,7 @@ Jumlah peraturan: 190. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Undang-Undang Nomor 1 Tahun 2022 tentang Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah](./uu-1-2022.md) _(Berlaku)_
 - [Undang-Undang Nomor 7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan](./uu-7-2021.md) _(Berlaku)_
 - [Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja](./uu-11-2020.md) _(Dicabut)_
+- [Undang-Undang Nomor 10 Tahun 2020 tentang Bea Meterai](./uu-10-2020.md) _(Berlaku)_
 - [Undang-Undang Nomor 19 Tahun 2019 tentang Perubahan Kedua atas Undang-Undang Nomor 30 Tahun 2002 tentang Komisi Pemberantasan Tindak Pidana Korupsi](./uu-19-2019.md) _(Berlaku)_
 - [Undang-Undang Nomor 15 Tahun 2019 tentang Perubahan atas Undang-Undang Nomor 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan](./uu-15-2019.md) _(Berlaku)_
 - [Undang-Undang Nomor 2 Tahun 2017 tentang Jasa Konstruksi](./uu-2-2017.md) _(Berlaku dengan perubahan)_
@@ -33,6 +34,7 @@ Jumlah peraturan: 190. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Undang-Undang Nomor 7 Tahun 2014 tentang Perdagangan](./uu-7-2014.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 6 Tahun 2014 tentang Desa](./uu-6-2014.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 5 Tahun 2014 tentang Aparatur Sipil Negara](./uu-5-2014.md) _(Dicabut)_
+- [Undang-Undang Nomor 16 Tahun 2012 tentang Industri Pertahanan](./uu-16-2012.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 2 Tahun 2012 tentang Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum](./uu-2-2012.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 24 Tahun 2011 tentang Badan Penyelenggara Jaminan Sosial](./uu-24-2011.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan](./uu-12-2011.md) _(Berlaku dengan perubahan)_
@@ -65,7 +67,7 @@ Jumlah peraturan: 190. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Undang-Undang Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah](./uu-8-1983.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan](./uu-7-1983.md) _(Berlaku dengan perubahan)_
 
-## Peraturan Pemerintah (32)
+## Peraturan Pemerintah (33)
 
 - [Peraturan Pemerintah Nomor 49 Tahun 2025 tentang Perubahan Kedua atas Peraturan Pemerintah Nomor 36 Tahun 2021 tentang Pengupahan](./pp-49-2025.md) _(Berlaku)_
 - [Peraturan Pemerintah Nomor 28 Tahun 2025 tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko](./pp-28-2025.md) _(Berlaku)_
@@ -86,6 +88,7 @@ Jumlah peraturan: 190. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Pemerintah Nomor 50 Tahun 2018 tentang Perubahan atas Peraturan Pemerintah Nomor 45 Tahun 2013 tentang Tata Cara Pelaksanaan Anggaran Pendapatan dan Belanja Negara](./pp-50-2018.md) _(Berlaku)_
 - [Peraturan Pemerintah Nomor 17 Tahun 2018 tentang Kecamatan](./pp-17-2018.md) _(Dicabut sebagian)_
 - [Peraturan Pemerintah Nomor 54 Tahun 2017 tentang Badan Usaha Milik Daerah](./pp-54-2017.md) _(Berlaku)_
+- [Peraturan Pemerintah Nomor 34 Tahun 2017 tentang Pajak Penghasilan atas Penghasilan dari Persewaan Tanah dan/atau Bangunan](./pp-34-2017.md) _(Berlaku)_
 - [Peraturan Pemerintah Nomor 11 Tahun 2017 tentang Manajemen Pegawai Negeri Sipil](./pp-11-2017.md) _(Berlaku dengan perubahan)_
 - [Peraturan Pemerintah Nomor 38 Tahun 2016 tentang Tata Cara Tuntutan Ganti Kerugian Negara/Daerah terhadap Pegawai Negeri Bukan Bendahara atau Pejabat Lain](./pp-38-2016.md) _(Berlaku)_
 - [Peraturan Pemerintah Nomor 18 Tahun 2016 tentang Perangkat Daerah](./pp-18-2016.md) _(Berlaku dengan perubahan)_
@@ -134,7 +137,7 @@ Jumlah peraturan: 190. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Keputusan Presiden Nomor 14 Tahun 1971 tentang Pedoman Pelaksanaan Anggaran Pendapatan dan Belandja Negara Tahun 1971/1972](./keppres-14-1971.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Keputusan Presiden Nomor 33 Tahun 1969 tentang Pedoman Pelaksanaan Anggaran dan Pendapatan dan Belanja Negara Tahun 1969/1970](./keppres-33-1969.md) _(Tidak berlaku (masa berlaku berakhir))_
 
-## Peraturan Menteri (46)
+## Peraturan Menteri (50)
 
 - [Peraturan Menteri Keuangan Nomor 41 Tahun 2026 tentang Perubahan Kedua atas Peraturan Menteri Keuangan Nomor 62 Tahun 2023 tentang Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan](./pmk-41-2026.md) _(Berlaku)_
 - [Peraturan Menteri Dalam Negeri Nomor 17 Tahun 2026 tentang Pedoman Penyusunan Anggaran Pendapatan dan Belanja Daerah Tahun Anggaran 2027](./permendagri-17-2026.md) _(Berlaku)_
@@ -148,8 +151,10 @@ Jumlah peraturan: 190. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Dalam Negeri Nomor 14 Tahun 2025 tentang Pedoman Penyusunan Anggaran Pendapatan dan Belanja Daerah Tahun Anggaran 2026](./permendagri-14-2025.md) _(Berlaku)_
 - [Peraturan Menteri Pekerjaan Umum Nomor 6 Tahun 2025 tentang Standar Kegiatan Usaha dan/atau Standar Produk/Jasa, Pelaksanaan Pengawasan, dan Pengenaan Sanksi pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Pekerjaan Umum](./permen-pu-6-2025.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 107 Tahun 2024 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 62 Tahun 2023 tentang Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan](./pmk-107-2024.md) _(Berlaku)_
+- [Peraturan Menteri Keuangan Nomor 81 Tahun 2024 tentang Ketentuan Perpajakan dalam rangka Pelaksanaan Sistem Inti Administrasi Perpajakan](./pmk-81-2024.md) _(Berlaku dengan perubahan)_
 - [Peraturan Menteri Dalam Negeri Nomor 7 Tahun 2024 tentang Perubahan atas Peraturan Menteri Dalam Negeri Nomor 19 Tahun 2016 tentang Pedoman Pengelolaan Barang Milik Daerah](./permendagri-7-2024.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 168 Tahun 2023 tentang Petunjuk Pelaksanaan Pemotongan Pajak atas Penghasilan sehubungan dengan Pekerjaan, Jasa, atau Kegiatan Orang Pribadi](./pmk-168-2023.md) _(Berlaku)_
+- [Peraturan Menteri Keuangan Nomor 119 Tahun 2023 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 113/PMK.05/2012 tentang Perjalanan Dinas Dalam Negeri bagi Pejabat Negara, Pegawai Negeri, dan Pegawai Tidak Tetap](./pmk-119-2023.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 109 Tahun 2023 tentang Mekanisme Pelaksanaan Anggaran atas Pekerjaan yang Belum Diselesaikan pada Akhir Tahun Anggaran](./pmk-109-2023.md) _(Dicabut)_
 - [Peraturan Menteri Keuangan Nomor 62 Tahun 2023 tentang Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan](./pmk-62-2023.md) _(Berlaku dengan perubahan)_
 - [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 8 Tahun 2023 tentang Pedoman Penyusunan Perkiraan Biaya Pekerjaan Konstruksi Bidang Pekerjaan Umum dan Perumahan Rakyat](./permen-pupr-8-2023.md) _(Berlaku)_
@@ -181,6 +186,8 @@ Jumlah peraturan: 190. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Dalam Negeri Nomor 108 Tahun 2016 tentang Penggolongan dan Kodefikasi Barang Milik Daerah](./permendagri-108-2016.md) _(Berlaku)_
 - [Peraturan Menteri Dalam Negeri Nomor 19 Tahun 2016 tentang Pedoman Pengelolaan Barang Milik Daerah](./permendagri-19-2016.md) _(Berlaku dengan perubahan)_
 - [Peraturan Menteri Keuangan Nomor 168/PMK.05/2015 tentang Mekanisme Pelaksanaan Anggaran Bantuan Pemerintah pada Kementerian Negara/Lembaga](./pmk-168-2015.md) _(Berlaku dengan perubahan)_
+- [Peraturan Menteri Keuangan Nomor 141/PMK.03/2015 tentang Jenis Jasa Lain sebagaimana dimaksud dalam Pasal 23 Ayat (1) Huruf c Angka 2 Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 36 Tahun 2008](./pmk-141-pmk-03-2015.md) _(Berlaku)_
+- [Peraturan Menteri Keuangan Nomor 113/PMK.05/2012 tentang Perjalanan Dinas Dalam Negeri bagi Pejabat Negara, Pegawai Negeri, dan Pegawai Tidak Tetap](./pmk-113-pmk-05-2012.md) _(Berlaku dengan perubahan)_
 - [Peraturan Menteri Dalam Negeri Nomor 13 Tahun 2006 tentang Pedoman Pengelolaan Keuangan Daerah](./permendagri-13-2006.md) _(Dicabut)_
 
 ## Peraturan Lembaga dan Badan (17)
@@ -208,8 +215,9 @@ Jumlah peraturan: 190. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Direktur Jenderal Pendidikan Vokasi, Pendidikan Khusus, dan Pendidikan Layanan Khusus Nomor 55 Tahun 2025 tentang Petunjuk Teknis Bantuan Pemerintah Revitalisasi Satuan Pendidikan Tahun Anggaran 2026](./peraturan-dirjen-55-2025.md) _(Berlaku)_
 - [Peraturan Direktur Jenderal PAUD, Pendidikan Dasar, dan Pendidikan Menengah Nomor M2400/C/HK.03.01/2025 tentang Petunjuk Teknis Pelaksanaan Program Revitalisasi Satuan Pendidikan Tahun Anggaran 2025](./peraturan-dirjen-m2400-c-hk-03-01-2025.md) _(Tidak berlaku (masa berlaku berakhir))_
 
-## Keputusan (2)
+## Keputusan (3)
 
+- [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 129 Tahun 2026 tentang Kurikulum Pelatihan Kompetensi Pengadaan Barang/Jasa Pemerintah bagi Pejabat Pembuat Komitmen Tipe B (Model Pembelajaran Blended Learning)](./keputusan-kepala-lkpp-129-2026.md) _(Berlaku)_
 - [Keputusan Deputi Bidang Transformasi Pengadaan Digital LKPP Nomor 10 Tahun 2024 tentang Penonaktifan Katalog Elektronik Versi 5](./keputusan-deputi-lkpp-10-2024.md) _(Berlaku)_
 - [Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2022 tentang Sistem Manajemen Mutu Sertifikasi Kompetensi Pengadaan Barang/Jasa Pemerintah](./keputusan-deputi-lkpp-2-2022.md) _(Berlaku)_
 

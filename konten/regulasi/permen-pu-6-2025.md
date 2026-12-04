@@ -25,5 +25,6 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [Lampiran I huruf A A.3 huruf f angka 1 3 dan huruf g](../kutipan/KUT-2358.md)
 - [Lampiran I huruf A A.3 huruf h angka 1 huruf a dan angka 2 huruf b](../kutipan/KUT-2363.md)
 - [Lampiran I huruf A A.3 huruf i angka 1 huruf a b dan angka 2 huruf b](../kutipan/KUT-2364.md)
+- [Lampiran I huruf A KBLI 42204 ruang lingkup dan subklasifikasi BS007](../kutipan/KUT-2419.md)
 - [Lampiran I huruf A standar KBLI 43216 angka 1 dan angka 4 huruf a](../kutipan/KUT-2367.md)
 - [Pasal 1 angka 14](../kutipan/KUT-2362.md)

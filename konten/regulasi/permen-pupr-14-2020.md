@@ -19,3 +19,8 @@ tanggal_cek: '2026-12-03'
 ## Riwayat perubahan
 
 Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+
+## Kutipan pasal
+
+- [Lampiran I huruf A IKP angka 12.4 12.5](../kutipan/KUT-2422.md)
+- [Pasal 3 ayat 1](../kutipan/KUT-2423.md)

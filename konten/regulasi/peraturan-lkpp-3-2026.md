@@ -290,6 +290,7 @@ tanggal_cek: '2026-10-23'
 - [Lampiran II angka 4.2.7 evaluasi kewajaran harga pekerjaan konstruksi huruf e g](../kutipan/KUT-0674.md)
 - [Lampiran II angka 4.2.7 huruf a angka 5 huruf a b](../kutipan/KUT-0534.md)
 - [Lampiran II angka 4.2.7 huruf a b](../kutipan/KUT-0221.md)
+- [Lampiran II angka 4.2.7 huruf b angka 3 jaminan penawaran](../kutipan/KUT-2421.md)
 - [Lampiran II angka 4.2.7 huruf c evaluasi teknis](../kutipan/KUT-0246.md)
 - [Lampiran II angka 4.2.7 huruf c kalimat penutup evaluasi teknis](../kutipan/KUT-0520.md)
 - [Lampiran II angka 4.2.7 huruf d](../kutipan/KUT-0224.md)

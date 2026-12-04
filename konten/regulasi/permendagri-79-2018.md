@@ -27,4 +27,5 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [Pasal 1 angka 3](../kutipan/KUT-1248.md)
 - [Pasal 1 angka 7](../kutipan/KUT-1249.md)
 - [Pasal 9](../kutipan/KUT-2336.md)
+- [Pasal 23 ayat 1 4 dan Pasal 24 ayat 1 2](../kutipan/KUT-2420.md)
 - [Pasal 76 dan 77](../kutipan/KUT-0578.md)

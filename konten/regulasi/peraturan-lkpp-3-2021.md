@@ -28,6 +28,7 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [Lampiran angka 1 Tujuan Swakelola](../kutipan/KUT-0029.md)
 - [Lampiran angka 1.5.2 huruf a](../kutipan/KUT-0030.md)
 - [Lampiran angka 1.5.2 huruf b](../kutipan/KUT-0256.md)
+- [Lampiran angka 1.5.2 huruf c](../kutipan/KUT-2418.md)
 - [Lampiran angka 3 Pelaksanaan huruf b c f](../kutipan/KUT-0200.md)
 - [Lampiran angka 3 Persiapan paragraf akhir Pelaksanaan huruf a dan paragraf pembayaran](../kutipan/KUT-0531.md)
 - [Lampiran angka 3 Swakelola tipe I pelaksanaan huruf d e](../kutipan/KUT-0319.md)

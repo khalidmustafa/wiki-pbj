@@ -44,3 +44,5 @@ tanggal_cek: '2026-10-23'
 - [Lampiran II angka 8.1 huruf a d](../kutipan/KUT-0639.md)
 - [Lampiran II angka 8.1 huruf g](../kutipan/KUT-0274.md)
 - [Lampiran II angka 8.2 huruf a c f g](../kutipan/KUT-0275.md)
+- [Lampiran V MDP PL JKK Perorangan IKP angka 12.2 12.3](../kutipan/KUT-2425.md)
+- [Lampiran V MDP Seleksi JKK Perorangan Kualitas Lumsum IKP angka 28.1](../kutipan/KUT-2426.md)

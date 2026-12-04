@@ -22,6 +22,7 @@ title: 'Kategori: Swakelola'
 - [Lanjutan TJ-0512: bila kegiatan revitalisasi dibiayai APBN, apakah aturannya sama dengan daerah atau ada kebijakan khusus untuk pekerjaan yang melewati tahun anggaran](../tanya-jawab/TJ-0519.md)
 - [Material dari Penyedia dan pekerjaan oleh warga dalam PBJ Desa](../tanya-jawab/TJ-0072.md)
 - [Pekerjaan konstruksi desa yang diserahkan kepada kontraktor](../tanya-jawab/TJ-0077.md)
+- [Pelatihan bagi pelaku usaha yang dirangkai pemberian sarana prasarana: Swakelola tipe III atau Pengadaan Langsung](../tanya-jawab/TJ-0779.md)
 - [Pengadaan Langsung untuk tenaga pendamping PPK pada kegiatan Swakelola tipe IV](../tanya-jawab/TJ-0728.md)
 - [Pengadaan material (pasir, batu, besi) untuk pemeliharaan saluran secara swakelola oleh pegawai sendiri](../tanya-jawab/TJ-0224.md)
 - [Pengadaan melalui Penyedia dalam setiap tipe Swakelola](../tanya-jawab/TJ-0183.md)

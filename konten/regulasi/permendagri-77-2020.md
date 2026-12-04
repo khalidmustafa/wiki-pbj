@@ -31,6 +31,7 @@ tanggal_cek: '2026-10-24'
 - [Lampiran BAB I huruf G angka 6 8](../kutipan/KUT-2294.md)
 - [Lampiran BAB I huruf G angka 9 15](../kutipan/KUT-0602.md)
 - [Lampiran BAB II huruf D angka 2 huruf b angka 3 dan 4](../kutipan/KUT-0563.md)
+- [Lampiran BAB V huruf A angka 6 7](../kutipan/KUT-2429.md)
 - [Lampiran BAB V huruf L angka 1 paragraf ketentuan huruf b dan c](../kutipan/KUT-2237.md)
 - [Lampiran BAB V huruf O angka 1 huruf f](../kutipan/KUT-2238.md)
 - [Lampiran BAB V huruf O angka 1 huruf k m](../kutipan/KUT-2318.md)

@@ -27,4 +27,6 @@ tanggal_cek: '2026-11-19'
 
 - [Lampiran I angka 1.1 huruf a c e f](../kutipan/KUT-0592.md)
 - [Lampiran I angka 1.2 1.2.1 1.2.2](../kutipan/KUT-0655.md)
+- [Lampiran I angka 1.4.4](../kutipan/KUT-2427.md)
+- [Lampiran I angka 1.5.1 dan tabel 1.5.1](../kutipan/KUT-2428.md)
 - [Lampiran I tabel angka 1.2.1](../kutipan/KUT-0656.md)

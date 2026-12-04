@@ -41,3 +41,4 @@ tanggal_cek: '2026-10-23'
 - [Pasal 85](../kutipan/KUT-2107.md)
 - [Pasal I angka 1 pengantar dan Pasal 1 angka 10a 16 27](../kutipan/KUT-2291.md)
 - [Pasal I angka 6 Pasal 11 ayat 3 4](../kutipan/KUT-2292.md)
+- [Pasal II angka 3](../kutipan/KUT-2424.md)
