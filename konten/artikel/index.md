@@ -51,6 +51,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 ## M
 
 - [Metode Pemilihan Penyedia](./metode-pemilihan-penyedia.md)
+- [Metode Penyampaian Dokumen Penawaran](./metode-penyampaian-dokumen-penawaran.md)
 - [Model Kematangan UKPBJ](./model-kematangan-ukpbj.md)
 
 ## P

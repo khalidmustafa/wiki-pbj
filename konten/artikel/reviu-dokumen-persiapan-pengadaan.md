@@ -86,7 +86,7 @@ PPK dan Pokja Pemilihan melakukan pembahasan bersama terkait dokumen persiapan p
 
 ### Hasil reviu
 
-Berdasarkan hasil reviu, Pokja Pemilihan menetapkan hal-hal berikut untuk dicantumkan dalam dokumen pemilihan: metode pemilihan Penyedia, metode kualifikasi, persyaratan Penyedia, metode evaluasi penawaran, metode penyampaian dokumen penawaran, jadwal pemilihan, dan dokumen pemilihan.[^2] Pokja Pemilihan/Pejabat Pengadaan kemudian menyusun dokumen pemilihan berdasarkan dokumen persiapan pengadaan yang ditetapkan oleh PPK dan telah direviu.[^9] Lihat [Dokumen Pemilihan dan Pemberian Penjelasan](../artikel/dokumen-pemilihan-dan-pemberian-penjelasan.md) dan Metode Penyampaian Dokumen Penawaran.
+Berdasarkan hasil reviu, Pokja Pemilihan menetapkan hal-hal berikut untuk dicantumkan dalam dokumen pemilihan: metode pemilihan Penyedia, metode kualifikasi, persyaratan Penyedia, metode evaluasi penawaran, metode penyampaian dokumen penawaran, jadwal pemilihan, dan dokumen pemilihan.[^2] Pokja Pemilihan/Pejabat Pengadaan kemudian menyusun dokumen pemilihan berdasarkan dokumen persiapan pengadaan yang ditetapkan oleh PPK dan telah direviu.[^9] Lihat [Dokumen Pemilihan dan Pemberian Penjelasan](../artikel/dokumen-pemilihan-dan-pemberian-penjelasan.md) dan [Metode Penyampaian Dokumen Penawaran](../artikel/metode-penyampaian-dokumen-penawaran.md).
 
 ### Reviu oleh Pejabat Pengadaan
 

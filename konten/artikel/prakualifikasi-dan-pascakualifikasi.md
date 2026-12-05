@@ -107,7 +107,7 @@ Lampiran II Peraturan LKPP Nomor 3 Tahun 2026 mengatur pembuktian kualifikasi de
 - [Tender Gagal dan Seleksi Gagal](../artikel/tender-gagal-dan-seleksi-gagal.md)
 - [Pemilik Manfaat dalam Pengadaan Barang/Jasa](../artikel/pemilik-manfaat-dalam-pengadaan.md)
 - [Reviu Dokumen Persiapan Pengadaan](../artikel/reviu-dokumen-persiapan-pengadaan.md)
-- Metode Penyampaian Dokumen Penawaran
+- [Metode Penyampaian Dokumen Penawaran](../artikel/metode-penyampaian-dokumen-penawaran.md)
 
 ## Rujukan
 

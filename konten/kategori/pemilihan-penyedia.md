@@ -12,6 +12,7 @@ title: 'Kategori: Pemilihan Penyedia'
 - [Klarifikasi dan Negosiasi Teknis dan Harga](../artikel/klarifikasi-dan-negosiasi-teknis-dan-harga.md)
 - [Kualifikasi Penyedia](../artikel/kualifikasi-penyedia.md)
 - [Metode Pemilihan Penyedia](../artikel/metode-pemilihan-penyedia.md)
+- [Metode Penyampaian Dokumen Penawaran](../artikel/metode-penyampaian-dokumen-penawaran.md)
 - [Pejabat Pengadaan](../artikel/pejabat-pengadaan.md)
 - [Pekerjaan Konstruksi Terintegrasi Rancang dan Bangun](../artikel/pekerjaan-konstruksi-terintegrasi-rancang-dan-bangun.md)
 - [Pemenang Cadangan](../artikel/pemenang-cadangan.md)
