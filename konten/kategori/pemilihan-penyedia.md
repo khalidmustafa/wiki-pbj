@@ -6,6 +6,7 @@ title: 'Kategori: Pemilihan Penyedia'
 
 - [Belanja Barang/Jasa oleh Satuan Pendidikan](../artikel/belanja-barang-jasa-oleh-satuan-pendidikan.md)
 - [Dokumen Pemilihan dan Pemberian Penjelasan](../artikel/dokumen-pemilihan-dan-pemberian-penjelasan.md)
+- [E-reverse Auction](../artikel/e-reverse-auction.md)
 - [Evaluasi Penawaran](../artikel/evaluasi-penawaran.md)
 - [Kelompok Kerja Pemilihan](../artikel/kelompok-kerja-pemilihan.md)
 - [Kerja Sama Operasi](../artikel/kerja-sama-operasi.md)

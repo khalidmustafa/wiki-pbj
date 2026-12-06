@@ -22,6 +22,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 ## E
 
 - [E-purchasing](./e-purchasing.md)
+- [E-reverse Auction](./e-reverse-auction.md)
 - [Etika Pengadaan](./etika-pengadaan.md)
 - [Evaluasi Penawaran](./evaluasi-penawaran.md)
 

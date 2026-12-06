@@ -105,7 +105,7 @@ Pada pembukaan, Pokja Pemilihan mengunduh file penawaran sesuai waktu yang ditet
 - [Tender](../artikel/tender.md)
 - [Seleksi](../artikel/seleksi.md)
 - [Tender Cepat](../artikel/tender-cepat.md)
-- E-reverse Auction
+- [E-reverse Auction](../artikel/e-reverse-auction.md)
 - [Reviu Dokumen Persiapan Pengadaan](../artikel/reviu-dokumen-persiapan-pengadaan.md)
 - [Prakualifikasi dan Pascakualifikasi](../artikel/prakualifikasi-dan-pascakualifikasi.md)
 
