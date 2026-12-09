@@ -17,14 +17,23 @@ const PUB = new URL("../public/", import.meta.url).pathname
 const NOINDEX = [/^kutipan\//]
 
 // Glosarium tipis: berkas content/glosarium/<slug>.md dengan paling banyak satu definisi (judul ###).
-// Halaman indeks glosarium dan istilah dengan beberapa definisi tetap diindeks.
+// Halaman indeks glosarium, istilah dengan beberapa definisi, dan slug di skrip/glosarium-tetap-diindeks.txt
+// tetap diindeks.
 const ISI = new URL("../content/", import.meta.url).pathname
 const GLOSARIUM_TIPIS = new Set()
+const daftarTetap = new URL("./glosarium-tetap-diindeks.txt", import.meta.url).pathname
+const TETAP = new Set(
+  existsSync(daftarTetap)
+    ? readFileSync(daftarTetap, "utf8").split("\n").map((b) => b.trim().toLowerCase()).filter((b) => b && !b.startsWith("#"))
+    : [],
+)
 if (existsSync(join(ISI, "glosarium"))) {
   for (const nama of readdirSync(join(ISI, "glosarium"))) {
     if (!nama.endsWith(".md") || nama === "index.md") continue
     const md = readFileSync(join(ISI, "glosarium", nama), "utf8")
     const badan = md.startsWith("---") ? md.split("---").slice(2).join("---") : md
+    const slug = nama.slice(0, -3).toLowerCase()
+    if (TETAP.has(slug)) continue
     if ((badan.match(/^### /gm) || []).length <= 1) GLOSARIUM_TIPIS.add(`glosarium/${nama.slice(0, -3).toLowerCase()}`)
   }
 }
