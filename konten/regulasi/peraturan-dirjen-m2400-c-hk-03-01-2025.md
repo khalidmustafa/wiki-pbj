@@ -23,5 +23,7 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 
 ## Kutipan pasal
 
+- [Lampiran Bab I huruf A makna mekanisme swakelola](../kutipan/KUT-2458.md)
 - [Lampiran Bab IV angka 4 huruf a c Bab V huruf A angka 1](../kutipan/KUT-0233.md)
 - [Lampiran Bab IV huruf A angka 4 dan huruf B angka 4 huruf a](../kutipan/KUT-2373.md)
+- [Lampiran Bab IV huruf A angka 5 dan huruf B angka 4 huruf b](../kutipan/KUT-2459.md)

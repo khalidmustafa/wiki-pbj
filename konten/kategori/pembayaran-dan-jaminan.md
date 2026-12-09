@@ -37,6 +37,7 @@ title: 'Kategori: Pembayaran dan Jaminan'
 - [Klausul Kontrak "pembayaran dilakukan berdasarkan kemampuan keuangan daerah" saat efisiensi anggaran](../tanya-jawab/TJ-0776.md)
 - [Konsultan pengawas untuk 8 paket konstruksi, hanya 1 paket terlaksana: kelebihan pembayaran dan TGR](../tanya-jawab/TJ-0765.md)
 - [Konsultan perencana sudah selesai dan dibayar sesuai Kontrak, lalu pekerjaan fisik batal karena efisiensi anggaran dan PPK meminta pembayaran dikembalikan: apakah sesuai](../tanya-jawab/TJ-0431.md)
+- [Kontrak lumsum pekerjaan konstruksi tidak selesai 100% di akhir tahun: dapatkah dibayar sesuai progres](../tanya-jawab/TJ-0844.md)
 - [Lahan pengganti cetak sawah dengan vegetasi lebih berat pada Kontrak lumsum, sudah dikerjakan tanpa MC-0 dan CCO](../tanya-jawab/TJ-0352.md)
 - [Makan minum rapat dan jamuan tamu di bawah Rp50 juta: kuitansi atau SPK, dan NPWP siapa untuk penyetoran serta pelaporan pajaknya](../tanya-jawab/TJ-0762.md)
 - [Mekanisme pembayaran kepada Penyedia pada APBD](../tanya-jawab/TJ-0096.md)

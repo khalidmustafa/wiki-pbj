@@ -40,6 +40,7 @@ tanggal_cek: '2026-10-24'
 - [Lampiran BAB V huruf P angka 1 huruf d f](../kutipan/KUT-2319.md)
 - [Lampiran BAB V huruf P angka 1 huruf e g](../kutipan/KUT-0607.md)
 - [Lampiran BAB V huruf T angka 1 huruf a c f h](../kutipan/KUT-2408.md)
+- [Lampiran BAB V huruf T angka 1 huruf d](../kutipan/KUT-2470.md)
 - [Lampiran BAB VI huruf D angka 1 huruf c h i](../kutipan/KUT-2383.md)
 - [Lampiran BAB VI huruf D angka 1 huruf d g j](../kutipan/KUT-0543.md)
 - [Lampiran BAB VI huruf E huruf c e](../kutipan/KUT-0471.md)

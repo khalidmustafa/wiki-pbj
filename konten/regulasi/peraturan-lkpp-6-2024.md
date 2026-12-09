@@ -23,6 +23,8 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 ## Kutipan pasal
 
 - [Lampiran I cara pengadaan penyedia dan konstruksi permanen](../kutipan/KUT-0322.md)
+- [Lampiran I penyelesaian pembayaran huruf a penandatanganan Kontrak](../kutipan/KUT-2462.md)
+- [Lampiran II huruf A contoh daftar periksa dokumen](../kutipan/KUT-2463.md)
 - [Pasal 1 angka 1](../kutipan/KUT-0911.md)
 - [Pasal 1 angka 2](../kutipan/KUT-0951.md)
 - [Pasal 1 angka 3](../kutipan/KUT-0952.md)
@@ -36,3 +38,4 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [Pasal 4 ayat 1 2 5](../kutipan/KUT-0321.md)
 - [Pasal 4 ayat 3 4](../kutipan/KUT-0540.md)
 - [Pasal 5 ayat 1 3 4 5 7 10 Pasal 7](../kutipan/KUT-2083.md)
+- [Pasal 6](../kutipan/KUT-2461.md)

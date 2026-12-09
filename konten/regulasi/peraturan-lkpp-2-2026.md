@@ -56,6 +56,7 @@ tanggal_cek: '2026-10-23'
 - [Pasal 1 angka 27](../kutipan/KUT-0950.md)
 - [Pasal 3 Pasal 4](../kutipan/KUT-1280.md)
 - [Pasal 5 ayat 4 huruf d e](../kutipan/KUT-0435.md)
+- [Pasal 5 ayat 5 huruf d f Pasal 7 ayat 3 huruf f Pasal 21 ayat 2 4](../kutipan/KUT-2456.md)
 - [Pasal 6 ayat 1 5 6 Pasal 7 ayat 1 Pasal 8 ayat 1 4](../kutipan/KUT-0487.md)
 - [Pasal 10 Pasal 11 ayat 1 3 4 5](../kutipan/KUT-1281.md)
 - [Pasal 11 ayat 2 6](../kutipan/KUT-0530.md)

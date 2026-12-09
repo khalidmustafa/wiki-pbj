@@ -85,11 +85,11 @@ Pihak yang melakukan klarifikasi dan negosiasi harga serta peran PPK dibahas dal
 
 ### Negosiasi dalam E-purchasing
 
-Pilihan antara negosiasi dan mini kompetisi untuk E-purchasing di atas Rp200 juta dibahas dalam [TJ-0334](../tanya-jawab/TJ-0334.md), TJ-0401, dan [TJ-0456](../tanya-jawab/TJ-0456.md). Negosiasi harga oleh PPK pada E-purchasing senilai Rp250 juta dibahas dalam [TJ-0221](../tanya-jawab/TJ-0221.md). Negosiasi untuk pengadaan di bawah Rp50 juta melalui Katalog Elektronik dibahas dalam TJ-0393. E-purchasing jasa konsultansi dan jasa lainnya melalui negosiasi dari sisi penyedia dibahas dalam TJ-0353.
+Pilihan antara negosiasi dan mini kompetisi untuk E-purchasing di atas Rp200 juta dibahas dalam [TJ-0334](../tanya-jawab/TJ-0334.md), TJ-0401, dan [TJ-0456](../tanya-jawab/TJ-0456.md). Negosiasi harga oleh PPK pada E-purchasing senilai Rp250 juta dibahas dalam [TJ-0221](../tanya-jawab/TJ-0221.md). Negosiasi untuk pengadaan di bawah Rp50 juta melalui Katalog Elektronik dibahas dalam TJ-0393. E-purchasing jasa konsultansi dan jasa lainnya melalui negosiasi dari sisi penyedia dibahas dalam [TJ-0353](../tanya-jawab/TJ-0353.md).
 
 ### Peralihan dari mini kompetisi ke negosiasi
 
-Mini kompetisi dengan satu penawar yang beralih ke negosiasi dibahas dalam TJ-0056. Mini kompetisi yang gagal lalu dilanjutkan dengan negosiasi harga dibahas dalam TJ-0398.
+Mini kompetisi dengan satu penawar yang beralih ke negosiasi dibahas dalam [TJ-0056](../tanya-jawab/TJ-0056.md). Mini kompetisi yang gagal lalu dilanjutkan dengan negosiasi harga dibahas dalam TJ-0398.
 
 ### Hasil negosiasi
 
@@ -97,8 +97,10 @@ Pembulatan nilai hasil negosiasi yang memuat sen dalam Kontrak dibahas dalam [TJ
 
 ## Pertanyaan terkait
 
+- [Mini kompetisi dengan satu penawar beralih ke negosiasi](../tanya-jawab/TJ-0056.md)
 - [PPK menegosiasi harga e-purchasing membran RO rumah sakit senilai Rp250 juta](../tanya-jawab/TJ-0221.md)
 - [E-purchasing obat di atas Rp200 juta: wajib mini kompetisi atau boleh langsung negosiasi dengan penyedia termurah dan TKDN tertinggi](../tanya-jawab/TJ-0334.md)
+- [E-purchasing jasa konsultansi dan jasa lainnya melalui negosiasi dan mini kompetisi dari sisi penyedia, serta kurasi produk katalog](../tanya-jawab/TJ-0353.md)
 - [Bolehkah nilai hasil negosiasi yang memuat sen dibulatkan dalam Kontrak](../tanya-jawab/TJ-0363.md)
 - [Pokja Pemilihan memproses e-purchasing bed 3 crank rumah sakit di atas Rp1 miliar dengan negosiasi harga: boleh dan apa dasar pertimbangannya](../tanya-jawab/TJ-0456.md)
 
