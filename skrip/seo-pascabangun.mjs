@@ -3,8 +3,10 @@
 //   - <link rel="canonical"> di setiap halaman
 //   - judul tab "Judul – Wiki PBJ"
 //   - noindex untuk halaman kutipan (tetap bisa dibuka dan ditautkan) dan halaman 404
+//   - noindex untuk glosarium tipis (hanya satu definisi), agar Google memprioritaskan artikel,
+//     tanya jawab, dan regulasi (Search Console 4 Des 2026: 561 glosarium "ditemukan, belum diindeks")
 //   - data terstruktur schema.org (WebSite di beranda, Article di artikel)
-//   - sitemap.xml tanpa halaman kutipan
+//   - sitemap.xml tanpa halaman yang diberi noindex
 //   - robots.txt yang menunjuk ke sitemap
 import { readFileSync, writeFileSync, readdirSync, statSync, existsSync } from "node:fs"
 import { join } from "node:path"
@@ -13,6 +15,23 @@ const SITUS = "https://wiki.pengadaan.id"
 const NAMA = "Wiki PBJ"
 const PUB = new URL("../public/", import.meta.url).pathname
 const NOINDEX = [/^kutipan\//]
+
+// Glosarium tipis: berkas content/glosarium/<slug>.md dengan paling banyak satu definisi (judul ###).
+// Halaman indeks glosarium dan istilah dengan beberapa definisi tetap diindeks.
+const ISI = new URL("../content/", import.meta.url).pathname
+const GLOSARIUM_TIPIS = new Set()
+if (existsSync(join(ISI, "glosarium"))) {
+  for (const nama of readdirSync(join(ISI, "glosarium"))) {
+    if (!nama.endsWith(".md") || nama === "index.md") continue
+    const md = readFileSync(join(ISI, "glosarium", nama), "utf8")
+    const badan = md.startsWith("---") ? md.split("---").slice(2).join("---") : md
+    if ((badan.match(/^### /gm) || []).length <= 1) GLOSARIUM_TIPIS.add(`glosarium/${nama.slice(0, -3).toLowerCase()}`)
+  }
+}
+const diNoindex = (rel) => {
+  const tanpaAkhiran = rel.replace(/\.html$/, "").replace(/\/$/, "")
+  return NOINDEX.some((r) => r.test(rel)) || GLOSARIUM_TIPIS.has(tanpaAkhiran.toLowerCase())
+}
 
 function semuaHtml(dir) {
   const hasil = []
@@ -50,7 +69,7 @@ for (const berkas of semuaHtml(PUB)) {
   const is404 = relatif === "404.html"
   const url = urlDari(relatif)
 
-  if (is404 || NOINDEX.some((r) => r.test(relatif))) {
+  if (is404 || diNoindex(relatif)) {
     if (!html.includes('name="robots"')) tambahan.push('<meta name="robots" content="noindex, follow"/>')
     nNoindex++
   }
@@ -111,7 +130,7 @@ if (existsSync(peta)) {
   const baru = xml.replace(/<url>[\s\S]*?<\/url>/g, (u) => {
     const loc = (u.match(/<loc>([^<]*)<\/loc>/) || [])[1] || ""
     const rel = loc.replace(`${SITUS}/`, "")
-    if (NOINDEX.some((r) => r.test(rel))) {
+    if (diNoindex(rel)) {
       nBuang++
       return ""
     }
@@ -121,4 +140,4 @@ if (existsSync(peta)) {
 }
 
 writeFileSync(join(PUB, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITUS}/sitemap.xml\n`)
-console.log(`seo-pascabangun: ${n} halaman, ${nNoindex} noindex, ${nBuang} URL dibuang dari sitemap, robots.txt ditulis`)
+console.log(`seo-pascabangun: ${n} halaman, ${nNoindex} noindex (${GLOSARIUM_TIPIS.size} glosarium tipis), ${nBuang} URL dibuang dari sitemap, robots.txt ditulis`)
