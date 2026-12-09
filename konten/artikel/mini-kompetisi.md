@@ -104,7 +104,7 @@ Surat Direktur Pasar Digital Pengadaan LKPP Nomor 18634/D.2.3/08/2025 menyatakan
 
 - [E-purchasing](../artikel/e-purchasing.md)
 - [Katalog Elektronik](../artikel/katalog-elektronik.md)
-- Negosiasi Harga dalam E-purchasing
+- [Negosiasi Harga dalam E-purchasing](../artikel/negosiasi-harga-e-purchasing.md)
 - [Penggunaan Produk Dalam Negeri](../artikel/penggunaan-produk-dalam-negeri.md)
 - [Kelompok Kerja Pemilihan](../artikel/kelompok-kerja-pemilihan.md)
 

@@ -7,6 +7,7 @@ title: 'Kategori: E-purchasing dan Katalog'
 - [E-purchasing](../artikel/e-purchasing.md)
 - [Katalog Elektronik](../artikel/katalog-elektronik.md)
 - [Mini Kompetisi](../artikel/mini-kompetisi.md)
+- [Negosiasi Harga dalam E-purchasing](../artikel/negosiasi-harga-e-purchasing.md)
 
 ## Tanya jawab
 

@@ -7,7 +7,7 @@ title: Kategori
 - [Perencanaan](./perencanaan.md) (3 artikel, 93 tanya jawab)
 - [Persiapan Pengadaan](./persiapan-pengadaan.md) (3 artikel, 102 tanya jawab)
 - [Pemilihan Penyedia](./pemilihan-penyedia.md) (30 artikel, 179 tanya jawab)
-- [E-purchasing dan Katalog](./e-purchasing-dan-katalog.md) (3 artikel, 101 tanya jawab)
+- [E-purchasing dan Katalog](./e-purchasing-dan-katalog.md) (4 artikel, 101 tanya jawab)
 - [Swakelola](./swakelola.md) (2 artikel, 33 tanya jawab)
 - [Kontrak](./kontrak.md) (15 artikel, 135 tanya jawab)
 - [Pelaksanaan dan Serah Terima](./pelaksanaan-dan-serah-terima.md) (7 artikel, 68 tanya jawab)

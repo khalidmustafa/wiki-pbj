@@ -56,6 +56,10 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 - [Mini Kompetisi](./mini-kompetisi.md)
 - [Model Kematangan UKPBJ](./model-kematangan-ukpbj.md)
 
+## N
+
+- [Negosiasi Harga dalam E-purchasing](./negosiasi-harga-e-purchasing.md)
+
 ## P
 
 - [Pejabat Pelaksana Teknis Kegiatan](./pejabat-pelaksana-teknis-kegiatan.md)
