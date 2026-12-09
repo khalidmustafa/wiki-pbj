@@ -1,0 +1,29 @@
+# Glosarium satu definisi yang tetap diindeks karena sudah mendatangkan klik, atau tampil >=10 kali di posisi rata-rata <=10
+# (Search Console, 28 hari s.d. 9 Des 2026). Satu slug per baris; baris berawalan # diabaikan.
+berita-acara-penyelesaian-pekerjaan
+kantor-pelayanan-pemenuhan-gizi
+bendahara
+badan-pemeriksa-keuangan
+keadaan-kahar
+rencana-pemantauan-lingkungan-hidup
+daftar-barang-kuasa-pengguna
+konselor
+analisis-harga-satuan-pekerjaan
+unit-organisasi-teknis
+petunjuk-operasional-kegiatan
+barang-milik-daerah
+evaluasi-kinerja-periodik-pegawai
+jabatan-fungsional-pengelola-pengadaan-barang-jasa
+bendahara-umum-daerah
+pejabat-penatausahaan-pengguna-barang
+badan-atau-pejabat-tata-usaha-negara
+dana-cadangan
+bendahara-umum-negara
+pejabat-penilai-kinerja
+badan-layanan-umum-daerah
+ppk-negara-tersertifikasi
+delegasi
+bantuan-pemerintah
+anggaran-kas
+surat-permintaan-pembayaran-tambahan-uang-persediaan
+penggantian
