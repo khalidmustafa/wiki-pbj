@@ -22,4 +22,8 @@ Sebagian ketentuan peraturan ini telah dicabut; periksa naskah resmi untuk bagia
 
 ## Kutipan pasal
 
+- [Pasal 145](../kutipan/KUT-2500.md)
+- [Pasal 147](../kutipan/KUT-2503.md)
+- [Pasal 152 ayat 1 2](../kutipan/KUT-2501.md)
+- [Pasal 153 ayat 1 2](../kutipan/KUT-2502.md)
 - [Pasal 154 ayat 1](../kutipan/KUT-2394.md)

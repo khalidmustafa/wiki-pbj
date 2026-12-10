@@ -54,3 +54,7 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [Pasal 1 angka 30](../kutipan/KUT-1026.md)
 - [Pasal 1 angka 31](../kutipan/KUT-1027.md)
 - [Pasal 1 angka 32](../kutipan/KUT-1028.md)
+- [Pasal 2 ayat 1 3 4 11](../kutipan/KUT-2496.md)
+- [Pasal 13 dan Pasal 14 ayat 1](../kutipan/KUT-2497.md)
+- [Pasal 20 ayat 1 Pasal 21 ayat 1 3 8](../kutipan/KUT-2498.md)
+- [Pasal 22](../kutipan/KUT-2499.md)

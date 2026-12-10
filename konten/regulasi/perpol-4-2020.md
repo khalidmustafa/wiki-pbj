@@ -19,7 +19,7 @@ tanggal_cek: '2026-11-13'
 
 **Diubah dengan:**
 
-- Peraturan Kepolisian Negara Republik Indonesia Nomor 1 Tahun 2023 tentang Perubahan atas Peraturan Kepolisian Negara Republik Indonesia Nomor 4 Tahun 2020 tentang Pengamanan Swakarsa
+- [Peraturan Kepolisian Negara Republik Indonesia Nomor 1 Tahun 2023 tentang Perubahan atas Peraturan Kepolisian Negara Republik Indonesia Nomor 4 Tahun 2020 tentang Pengamanan Swakarsa](../regulasi/perpol-1-2023.md)
 
 ## Kutipan pasal
 

@@ -72,6 +72,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 - [Pembayaran Prestasi Pekerjaan](./pembayaran-prestasi-pekerjaan.md)
 - [Pemberian Kesempatan](./pemberian-kesempatan.md)
 - [Pemenang Cadangan](./pemenang-cadangan.md)
+- [Pemilihan Penyedia Mendahului Tahun Anggaran](./pemilihan-mendahului-tahun-anggaran.md)
 - [Pemilik Manfaat dalam Pengadaan Barang/Jasa](./pemilik-manfaat-dalam-pengadaan.md)
 - [Pemutusan Kontrak](./pemutusan-kontrak.md)
 - [Penelitian dalam Pengadaan Barang/Jasa](./penelitian-dalam-pengadaan-barang-jasa.md)

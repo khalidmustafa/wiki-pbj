@@ -84,11 +84,12 @@ Sanksi administratif dalam Pengadaan Barang/Jasa berupa sanksi digugurkan dalam 
 
 ## Permasalahan dalam praktik
 
-Alasan HPS tidak menjadi dasar perhitungan kerugian negara, sementara jaminan penawaran dan jaminan sanggah banding dihitung dari HPS, dibahas dalam [TJ-0477](../tanya-jawab/TJ-0477.md). Kewenangan pemeriksa eksternal menyatakan HPS terlalu tinggi dibahas dalam [TJ-0493](../tanya-jawab/TJ-0493.md). Pekerjaan yang sudah dibayar penuh tetapi belum selesai dibahas dalam TJ-0308, dan bangunan selesai yang belum dimanfaatkan dalam [TJ-0357](../tanya-jawab/TJ-0357.md). Pemotongan kerugian hasil pemeriksaan pada pembayaran dibahas dalam [TJ-0515](../tanya-jawab/TJ-0515.md). Perlindungan hukum atas penilaian profesional PPK dan Pokja Pemilihan dibahas dalam TJ-0423.
+Alasan HPS tidak menjadi dasar perhitungan kerugian negara, sementara jaminan penawaran dan jaminan sanggah banding dihitung dari HPS, dibahas dalam [TJ-0477](../tanya-jawab/TJ-0477.md). Kewenangan pemeriksa eksternal menyatakan HPS terlalu tinggi dibahas dalam [TJ-0493](../tanya-jawab/TJ-0493.md). Pekerjaan yang sudah dibayar penuh tetapi belum selesai dibahas dalam TJ-0308, dan bangunan selesai yang belum dimanfaatkan dalam [TJ-0357](../tanya-jawab/TJ-0357.md). Pemotongan kerugian hasil pemeriksaan pada pembayaran dibahas dalam [TJ-0515](../tanya-jawab/TJ-0515.md). Perlindungan hukum atas penilaian profesional PPK dan Pokja Pemilihan dibahas dalam [TJ-0423](../tanya-jawab/TJ-0423.md).
 
 ## Pertanyaan terkait
 
 - [Bangunan konstruksi sudah selesai dan diresmikan tetapi tidak dimanfaatkan (dianggap mangkrak): apakah otomatis pidana](../tanya-jawab/TJ-0357.md)
+- [Sejauh mana penilaian profesional (diskresi) PPK dan Pokja dilindungi hukum?](../tanya-jawab/TJ-0423.md)
 - [HPS tidak menjadi dasar perhitungan kerugian negara, tetapi mengapa jaminan penawaran dan jaminan sanggah banding dihitung dari HPS; berlaku untuk APBN atau APBD](../tanya-jawab/TJ-0477.md)
 - [Apakah pemeriksa eksternal seperti BPK berwenang menyatakan HPS terlalu tinggi atau terdapat mark up harga pada HPS](../tanya-jawab/TJ-0493.md)
 - [Pekerjaan (candi) sudah diserahterimakan sebagian lalu diperiksa APH dan ditemukan kerugian: dapatkah kerugian itu dipotongkan pada pembayaran akhir](../tanya-jawab/TJ-0515.md)

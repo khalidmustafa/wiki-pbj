@@ -86,7 +86,7 @@ Dalam persyaratan kualifikasi teknis, pengalaman yang diperhitungkan termasuk pe
 
 ### Mengalihkan pekerjaan kepada pihak lain
 
-Pengalihan Kontrak berjalan kepada Penyedia lain dibahas dalam [TJ-0082](../tanya-jawab/TJ-0082.md). Pengalihan pesanan dari satu perusahaan kepada perusahaan lain milik pemilik yang sama dibahas dalam TJ-0389. Pemutusan Kontrak konstruksi karena pekerjaan dialihkan ke pihak lain dibahas dalam [TJ-0301](../tanya-jawab/TJ-0301.md).
+Pengalihan Kontrak berjalan kepada Penyedia lain dibahas dalam [TJ-0082](../tanya-jawab/TJ-0082.md). Pengalihan pesanan dari satu perusahaan kepada perusahaan lain milik pemilik yang sama dibahas dalam [TJ-0389](../tanya-jawab/TJ-0389.md). Pemutusan Kontrak konstruksi karena pekerjaan dialihkan ke pihak lain dibahas dalam [TJ-0301](../tanya-jawab/TJ-0301.md).
 
 ### Subkontrak oleh usaha kecil dan subkontrak lokal
 
@@ -98,6 +98,7 @@ Subkontrak oleh Penyedia usaha kecil konstruksi dibahas dalam [TJ-0055](../tanya
 - [Mengalihkan Kontrak berjalan kepada Penyedia lain](../tanya-jawab/TJ-0082.md)
 - [Tender pekerjaan konstruksi di atas Rp7,5 miliar: batas domisili, segmentasi kualifikasi, dan subkontrak lokal](../tanya-jawab/TJ-0240.md)
 - [Pemutusan Kontrak konstruksi karena pekerjaan dialihkan ke pihak lain, permintaan uang muka di luar Kontrak, dan penunjukan pemenang cadangan](../tanya-jawab/TJ-0301.md)
+- [Pemilik yang sama punya PT dan CV; pesanan CV dialihkan ke PT karena KBLI CV tidak sesuai. Bolehkah?](../tanya-jawab/TJ-0389.md)
 
 ## Lihat juga
 

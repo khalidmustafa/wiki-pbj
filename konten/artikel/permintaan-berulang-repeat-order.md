@@ -83,7 +83,7 @@ Pemberlakuan permintaan berulang berdasarkan Peraturan LKPP Nomor 3 Tahun 2026 d
 
 ### Syarat dan dasar pekerjaan pertama
 
-Pekerjaan hasil mini kompetisi sebagai dasar permintaan berulang dibahas dalam TJ-0400. Syarat permintaan berulang jasa konsultansi konstruksi dan alasan waktu seleksi yang tidak cukup dibahas dalam TJ-0309. Makna ketua tim "sama/tetap" dalam permintaan berulang jasa konsultansi dibahas dalam [TJ-0229](../tanya-jawab/TJ-0229.md).
+Pekerjaan hasil mini kompetisi sebagai dasar permintaan berulang dibahas dalam [TJ-0400](../tanya-jawab/TJ-0400.md). Syarat permintaan berulang jasa konsultansi konstruksi dan alasan waktu seleksi yang tidak cukup dibahas dalam TJ-0309. Makna ketua tim "sama/tetap" dalam permintaan berulang jasa konsultansi dibahas dalam [TJ-0229](../tanya-jawab/TJ-0229.md).
 
 ### Persyaratan kinerja
 
@@ -91,12 +91,14 @@ Keberlakuan syarat kinerja, termasuk kinerja "sangat baik" untuk permintaan beru
 
 ### Banyak paket untuk satu Penyedia
 
-Satu konsultan yang memperoleh banyak paket dibahas dalam TJ-0154.
+Satu konsultan yang memperoleh banyak paket dibahas dalam [TJ-0154](../tanya-jawab/TJ-0154.md).
 
 ## Pertanyaan terkait
 
+- [Satu konsultan memenangkan banyak paket](../tanya-jawab/TJ-0154.md)
 - [Makna ketua tim "sama/tetap" dalam repeat order jasa konsultansi](../tanya-jawab/TJ-0229.md)
 - [Repeat order: Penyedia sudah dinilai sangat baik, kemudian audit BPK/Inspektorat menemukan temuan besar](../tanya-jawab/TJ-0335.md)
+- [Apakah hasil mini kompetisi dapat dilanjutkan dengan repeat order?](../tanya-jawab/TJ-0400.md)
 
 ## Lihat juga
 

@@ -131,6 +131,7 @@ tanggal_cek: '2026-10-23'
 - [Pasal 38 ayat 7](../kutipan/KUT-0467.md)
 - [Pasal 39](../kutipan/KUT-1272.md)
 - [Pasal 41 ayat 1 dan 3](../kutipan/KUT-0582.md)
+- [Pasal 41 ayat 2](../kutipan/KUT-2488.md)
 - [Pasal 41 ayat 4 6](../kutipan/KUT-0379.md)
 - [Pasal 41 ayat 5](../kutipan/KUT-1268.md)
 - [Pasal 41 ayat 7](../kutipan/KUT-0660.md)

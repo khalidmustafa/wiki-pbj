@@ -97,6 +97,7 @@ Lampiran II Peraturan LKPP Nomor 3 Tahun 2026 mengatur pembuktian kualifikasi de
 
 - [Prakualifikasi ulang dan dasar Penunjukan Langsung](../tanya-jawab/TJ-0099.md)
 - [Menentukan daftar pendek seleksi jasa konsultansi konstruksi bila nilai teknis kualifikasi peserta sama](../tanya-jawab/TJ-0360.md)
+- [Daftar pendek seleksi konsultansi maksimal 7. Bagaimana bila beberapa perusahaan (termasuk perusahaan baru) bernilai sama?](../tanya-jawab/TJ-0409.md)
 - [Cara Pokja Pemilihan mengevaluasi pemilik manfaat](../tanya-jawab/TJ-0195.md)
 
 ## Lihat juga

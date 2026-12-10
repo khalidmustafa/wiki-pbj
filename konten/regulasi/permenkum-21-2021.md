@@ -21,4 +21,4 @@ tanggal_cek: '2026-11-06'
 
 **Dicabut dengan:**
 
-- Peraturan Menteri Hukum Nomor 49 Tahun 2025 tentang Syarat dan Tata Cara Pendirian, Perubahan, dan Pembubaran Badan Hukum Perseroan Terbatas
+- [Peraturan Menteri Hukum Nomor 49 Tahun 2025 tentang Syarat dan Tata Cara Pendirian, Perubahan, dan Pembubaran Badan Hukum Perseroan Terbatas](../regulasi/permenkum-49-2025.md)

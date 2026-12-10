@@ -26,6 +26,7 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 
 - [Angka 9 huruf d kalimat pembuka](../kutipan/KUT-1298.md)
 - [angka 5 dan angka 7](../kutipan/KUT-2040.md)
+- [angka 5 huruf b dan angka 6 huruf b](../kutipan/KUT-2560.md)
 - [angka 6 huruf a dan angka 9](../kutipan/KUT-0287.md)
 - [angka 8](../kutipan/KUT-2464.md)
 - [angka 9 huruf a](../kutipan/KUT-2342.md)
@@ -36,6 +37,7 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [angka 10 huruf a c](../kutipan/KUT-0178.md)
 - [angka 10 huruf d e](../kutipan/KUT-0217.md)
 - [angka 11 huruf a angka 1 huruf a d](../kutipan/KUT-0179.md)
+- [angka 11 huruf a angka 2](../kutipan/KUT-2565.md)
 - [angka 11 huruf b angka 1 huruf a b](../kutipan/KUT-0220.md)
 - [angka 11 huruf b angka 1 huruf c d](../kutipan/KUT-2371.md)
 - [angka 11 huruf d angka 1 3 kalimat pembuka](../kutipan/KUT-2162.md)
@@ -44,4 +46,5 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [angka 14 huruf a](../kutipan/KUT-0545.md)
 - [angka 14 huruf b](../kutipan/KUT-0399.md)
 - [angka 14 huruf e](../kutipan/KUT-0573.md)
+- [angka 14 huruf g](../kutipan/KUT-2570.md)
 - [angka 14 huruf h i](../kutipan/KUT-2372.md)

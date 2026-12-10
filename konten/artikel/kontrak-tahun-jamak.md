@@ -92,11 +92,12 @@ Penyesuaian harga diberlakukan terhadap Kontrak Tahun Jamak dengan jenis Kontrak
 
 ## Permasalahan dalam praktik
 
-Dasar penandatanganan Kontrak tahun jamak setelah persetujuan pejabat berwenang dibahas dalam [TJ-0276](../tanya-jawab/TJ-0276.md). Kontrak yang ditandatangani menjelang akhir tahun dan batas tahun anggaran dibahas dalam [TJ-0026](../tanya-jawab/TJ-0026.md). Kegiatan tahun jamak daerah yang tendernya bergeser ke tahun berikutnya dibahas dalam TJ-0269. Swakelola tipe IV yang pelaksanaannya melewati tahun anggaran dibahas dalam [TJ-0512](../tanya-jawab/TJ-0512.md), dan kegiatan serupa yang dibiayai APBN dalam [TJ-0519](../tanya-jawab/TJ-0519.md).
+Dasar penandatanganan Kontrak tahun jamak setelah persetujuan pejabat berwenang dibahas dalam [TJ-0276](../tanya-jawab/TJ-0276.md). Kontrak yang ditandatangani menjelang akhir tahun dan batas tahun anggaran dibahas dalam [TJ-0026](../tanya-jawab/TJ-0026.md). Kegiatan tahun jamak daerah yang tendernya bergeser ke tahun berikutnya dibahas dalam [TJ-0269](../tanya-jawab/TJ-0269.md). Swakelola tipe IV yang pelaksanaannya melewati tahun anggaran dibahas dalam [TJ-0512](../tanya-jawab/TJ-0512.md), dan kegiatan serupa yang dibiayai APBN dalam [TJ-0519](../tanya-jawab/TJ-0519.md).
 
 ## Pertanyaan terkait
 
 - [Bolehkah Kontrak ditandatangani November dengan waktu pelaksanaan sampai Desember](../tanya-jawab/TJ-0026.md)
+- [Kegiatan tahun jamak: RAB berubah dan tender baru selesai 2027, nasib anggaran 2026 dan persetujuan DPRD](../tanya-jawab/TJ-0269.md)
 - [Dasar aturan penandatanganan Kontrak tahun jamak setelah persetujuan pejabat berwenang](../tanya-jawab/TJ-0276.md)
 - [Swakelola tipe IV dengan Kontrak November 2026 selama 120 hari sehingga selesai Maret 2027: adakah aturan tahun jamak dan amankah pelaksanaan fisik melewati tahun anggaran](../tanya-jawab/TJ-0512.md)
 - [Lanjutan TJ-0512: bila kegiatan revitalisasi dibiayai APBN, apakah aturannya sama dengan daerah atau ada kebijakan khusus untuk pekerjaan yang melewati tahun anggaran](../tanya-jawab/TJ-0519.md)

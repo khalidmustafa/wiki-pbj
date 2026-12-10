@@ -22,6 +22,7 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 
 ## Kutipan pasal
 
+- [Diktum KEDUA](../kutipan/KUT-2568.md)
 - [Diktum KEEMPAT KELIMA](../kutipan/KUT-0424.md)
 - [Diktum KETUJUH KEDELAPAN](../kutipan/KUT-0425.md)
 - [Lampiran I huruf A angka 3 dan huruf B angka 1 huruf b angka 3 4 8](../kutipan/KUT-0490.md)

@@ -81,15 +81,15 @@ Negosiasi harga merupakan salah satu metode E-purchasing di samping pembelian la
 
 ### Pelaksana negosiasi
 
-Pihak yang melakukan klarifikasi dan negosiasi harga serta peran PPK dibahas dalam TJ-0395. PPK yang bernegosiasi langsung dengan penyedia layanan internet dibahas dalam TJ-0397.
+Pihak yang melakukan klarifikasi dan negosiasi harga serta peran PPK dibahas dalam TJ-0395. PPK yang bernegosiasi langsung dengan penyedia layanan internet dibahas dalam [TJ-0397](../tanya-jawab/TJ-0397.md).
 
 ### Negosiasi dalam E-purchasing
 
-Pilihan antara negosiasi dan mini kompetisi untuk E-purchasing di atas Rp200 juta dibahas dalam [TJ-0334](../tanya-jawab/TJ-0334.md), TJ-0401, dan [TJ-0456](../tanya-jawab/TJ-0456.md). Negosiasi harga oleh PPK pada E-purchasing senilai Rp250 juta dibahas dalam [TJ-0221](../tanya-jawab/TJ-0221.md). Negosiasi untuk pengadaan di bawah Rp50 juta melalui Katalog Elektronik dibahas dalam TJ-0393. E-purchasing jasa konsultansi dan jasa lainnya melalui negosiasi dari sisi penyedia dibahas dalam [TJ-0353](../tanya-jawab/TJ-0353.md).
+Pilihan antara negosiasi dan mini kompetisi untuk E-purchasing di atas Rp200 juta dibahas dalam [TJ-0334](../tanya-jawab/TJ-0334.md), [TJ-0401](../tanya-jawab/TJ-0401.md), dan [TJ-0456](../tanya-jawab/TJ-0456.md). Negosiasi harga oleh PPK pada E-purchasing senilai Rp250 juta dibahas dalam [TJ-0221](../tanya-jawab/TJ-0221.md). Negosiasi untuk pengadaan di bawah Rp50 juta melalui Katalog Elektronik dibahas dalam [TJ-0393](../tanya-jawab/TJ-0393.md). E-purchasing jasa konsultansi dan jasa lainnya melalui negosiasi dari sisi penyedia dibahas dalam [TJ-0353](../tanya-jawab/TJ-0353.md).
 
 ### Peralihan dari mini kompetisi ke negosiasi
 
-Mini kompetisi dengan satu penawar yang beralih ke negosiasi dibahas dalam [TJ-0056](../tanya-jawab/TJ-0056.md). Mini kompetisi yang gagal lalu dilanjutkan dengan negosiasi harga dibahas dalam TJ-0398.
+Mini kompetisi dengan satu penawar yang beralih ke negosiasi dibahas dalam [TJ-0056](../tanya-jawab/TJ-0056.md). Mini kompetisi yang gagal lalu dilanjutkan dengan negosiasi harga dibahas dalam [TJ-0398](../tanya-jawab/TJ-0398.md).
 
 ### Hasil negosiasi
 
@@ -102,6 +102,10 @@ Pembulatan nilai hasil negosiasi yang memuat sen dalam Kontrak dibahas dalam [TJ
 - [E-purchasing obat di atas Rp200 juta: wajib mini kompetisi atau boleh langsung negosiasi dengan penyedia termurah dan TKDN tertinggi](../tanya-jawab/TJ-0334.md)
 - [E-purchasing jasa konsultansi dan jasa lainnya melalui negosiasi dan mini kompetisi dari sisi penyedia, serta kurasi produk katalog](../tanya-jawab/TJ-0353.md)
 - [Bolehkah nilai hasil negosiasi yang memuat sen dibulatkan dalam Kontrak](../tanya-jawab/TJ-0363.md)
+- [Pengadaan di bawah Rp50 juta: bolehkah membeli di Katalog Elektronik melalui negosiasi, bukan pembelian langsung?](../tanya-jawab/TJ-0393.md)
+- [Bolehkah PPK bernegosiasi langsung dengan penyedia internet (ISP) karena kualitas layanan di dusun diragukan?](../tanya-jawab/TJ-0397.md)
+- [Mini kompetisi barang gagal karena tidak ada penyedia yang memenuhi syarat. Bolehkah dilanjutkan dengan negosiasi harga?](../tanya-jawab/TJ-0398.md)
+- [Sewa mesin fotokopi Rp1 miliar untuk banyak satuan kerja: bolehkah e-purchasing dengan negosiasi?](../tanya-jawab/TJ-0401.md)
 - [Pokja Pemilihan memproses e-purchasing bed 3 crank rumah sakit di atas Rp1 miliar dengan negosiasi harga: boleh dan apa dasar pertimbangannya](../tanya-jawab/TJ-0456.md)
 
 ## Lihat juga

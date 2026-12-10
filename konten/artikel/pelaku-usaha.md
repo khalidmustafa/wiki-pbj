@@ -95,6 +95,7 @@ Ruang lingkup afirmasi pelaku usaha lokal per metode dan per jenis pengadaan dib
 ## Pertanyaan terkait
 
 - [Perusahaan baru mengikuti Tender dan batas nilainya](../tanya-jawab/TJ-0089.md)
+- [PT perorangan sebagai penyedia: susunan pemilik-direktur dan pergantian pemilik](../tanya-jawab/TJ-0314.md)
 - [Ruang lingkup afirmasi pelaku usaha lokal: semua metode untuk pekerjaan konstruksi, semua jenis untuk pengadaan langsung](../tanya-jawab/TJ-0292.md)
 
 ## Lihat juga
