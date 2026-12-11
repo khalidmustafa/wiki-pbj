@@ -7,6 +7,7 @@ title: 'Kategori: Pelaksanaan dan Serah Terima'
 - [Belanja Barang/Jasa oleh Satuan Pendidikan](../artikel/belanja-barang-jasa-oleh-satuan-pendidikan.md)
 - [Kegagalan Bangunan](../artikel/kegagalan-bangunan.md)
 - [Kontrak Kritis](../artikel/kontrak-kritis.md)
+- [Pekerjaan pada Akhir Tahun Anggaran](../artikel/pekerjaan-akhir-tahun-anggaran.md)
 - [Pemberian Kesempatan](../artikel/pemberian-kesempatan.md)
 - [Pengawasan Pekerjaan Konstruksi](../artikel/pengawasan-pekerjaan-konstruksi.md)
 - [Serah Terima Hasil Pekerjaan](../artikel/serah-terima-hasil-pekerjaan.md)

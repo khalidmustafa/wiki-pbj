@@ -5,6 +5,7 @@ title: 'Kategori: Pembayaran dan Jaminan'
 ## Artikel
 
 - [Jaminan Pengadaan Barang/Jasa](../artikel/jaminan-pengadaan-barang-jasa.md)
+- [Pekerjaan pada Akhir Tahun Anggaran](../artikel/pekerjaan-akhir-tahun-anggaran.md)
 - [Pembayaran Prestasi Pekerjaan](../artikel/pembayaran-prestasi-pekerjaan.md)
 - [Uang Muka](../artikel/uang-muka.md)
 

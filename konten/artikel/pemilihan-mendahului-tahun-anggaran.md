@@ -83,7 +83,7 @@ Untuk pekerjaan konstruksi dan jasa konsultansi konstruksi, Kontrak ditandatanga
 - [Reviu Dokumen Persiapan Pengadaan](../artikel/reviu-dokumen-persiapan-pengadaan.md)
 - [Tender Gagal dan Seleksi Gagal](../artikel/tender-gagal-dan-seleksi-gagal.md)
 - [Surat Penunjukan Penyedia dan Penandatanganan Kontrak](../artikel/surat-penunjukan-penyedia-dan-penandatanganan-kontrak.md)
-- Pekerjaan pada Akhir Tahun Anggaran
+- [Pekerjaan pada Akhir Tahun Anggaran](../artikel/pekerjaan-akhir-tahun-anggaran.md)
 
 ## Rujukan
 

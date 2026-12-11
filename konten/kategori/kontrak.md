@@ -11,6 +11,7 @@ title: 'Kategori: Kontrak'
 - [Kontrak Tahun Jamak](../artikel/kontrak-tahun-jamak.md)
 - [Pejabat Pembuat Komitmen](../artikel/pejabat-pembuat-komitmen.md)
 - [Pekerjaan Konstruksi Terintegrasi Rancang dan Bangun](../artikel/pekerjaan-konstruksi-terintegrasi-rancang-dan-bangun.md)
+- [Pekerjaan pada Akhir Tahun Anggaran](../artikel/pekerjaan-akhir-tahun-anggaran.md)
 - [Pemutusan Kontrak](../artikel/pemutusan-kontrak.md)
 - [Penilaian Kinerja Penyedia](../artikel/penilaian-kinerja-penyedia.md)
 - [Penyelesaian Sengketa Kontrak](../artikel/penyelesaian-sengketa-kontrak.md)
