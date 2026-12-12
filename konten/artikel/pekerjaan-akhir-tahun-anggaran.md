@@ -80,7 +80,7 @@ Pembayaran pekerjaan yang belum selesai 100% pada saat batas akhir pengajuan pem
 
 ### Masa pemeliharaan
 
-Masa pemeliharaan dapat melampaui tahun anggaran.[^12] Lihat Masa Pemeliharaan dan Retensi.
+Masa pemeliharaan dapat melampaui tahun anggaran.[^12] Lihat [Masa Pemeliharaan dan Retensi](../artikel/masa-pemeliharaan-dan-retensi.md).
 
 ## Permasalahan dalam praktik
 

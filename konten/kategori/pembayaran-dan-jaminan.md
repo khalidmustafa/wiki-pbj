@@ -5,12 +5,14 @@ title: 'Kategori: Pembayaran dan Jaminan'
 ## Artikel
 
 - [Jaminan Pengadaan Barang/Jasa](../artikel/jaminan-pengadaan-barang-jasa.md)
+- [Masa Pemeliharaan dan Retensi](../artikel/masa-pemeliharaan-dan-retensi.md)
 - [Pekerjaan pada Akhir Tahun Anggaran](../artikel/pekerjaan-akhir-tahun-anggaran.md)
 - [Pembayaran Prestasi Pekerjaan](../artikel/pembayaran-prestasi-pekerjaan.md)
 - [Uang Muka](../artikel/uang-muka.md)
 
 ## Tanya jawab
 
+- [Adakah batas waktu pembayaran kepada Penyedia setelah barang diterima dan BAST ditandatangani](../tanya-jawab/TJ-0864.md)
 - [Apa yang dibahas dalam rapat persiapan (PCM) dan apa inti RMPK](../tanya-jawab/TJ-0021.md)
 - [Apakah jaminan pelaksanaan wajib diterbitkan bank atau boleh dari perusahaan asuransi](../tanya-jawab/TJ-0025.md)
 - [Apakah jaminan penawaran wajib diterbitkan oleh bank](../tanya-jawab/TJ-0256.md)
@@ -18,13 +20,16 @@ title: 'Kategori: Pembayaran dan Jaminan'
 - [Apakah surat pernyataan wanprestasi dikenal dalam Kontrak PBJ Pemerintah, dan apa kedudukannya terhadap pemutusan Kontrak, pengembalian uang muka, dan klaim jaminan](../tanya-jawab/TJ-0472.md)
 - [Arahan membayar pekerjaan sesuai bobot memakai Kontrak 2025, SIPD wajib mengisi tanggal mulai dan berakhir pekerjaan, OPD menolak](../tanya-jawab/TJ-0813.md)
 - [Bangunan pasar selesai dan PHO sudah diajukan, lalu habis terbakar sebelum diperiksa PPK: bisakah dibayar 100%](../tanya-jawab/TJ-0337.md)
+- [Batas 80% HPS pada pekerjaan konstruksi: dasarnya, kenapa harga total, dan modus harga satuan awal tinggi](../tanya-jawab/TJ-0877.md)
 - [Belanja modal Rp7 juta: SPM LS nonkontrak dan pembayaran talangan kepada pihak yang menalangi](../tanya-jawab/TJ-0657.md)
 - [Besaran dan syarat uang muka, termasuk pengadaan barang melalui e-purchasing](../tanya-jawab/TJ-0312.md)
 - [Biaya non personel konsultan dapat diminta dikembalikan meski sesuai KAK/BoQ](../tanya-jawab/TJ-0216.md)
 - [Biaya penginapan hotel dalam rincian biaya perjalanan dinas yang dilaksanakan melalui pihak ketiga: apakah tetap dikenai pajak](../tanya-jawab/TJ-0768.md)
 - [Bolehkah jaminan pelaksanaan diterbitkan perusahaan asuransi di luar daerah domisili Penyedia](../tanya-jawab/TJ-0295.md)
+- [Bolehkah PPK mewajibkan Penyedia mengambil uang muka dan memberi sanksi bila tidak diambil](../tanya-jawab/TJ-0878.md)
 - [Bolehkah uang muka dicairkan bersamaan dengan pembayaran termin 1](../tanya-jawab/TJ-0029.md)
 - [Dasar aturan uang muka pekerjaan konstruksi pada Pemda DKI dan dokumen pertanggungjawaban pembayarannya](../tanya-jawab/TJ-0333.md)
+- [Dokumen apa yang menjadi dasar Penyedia membuat jaminan pelaksanaan pada e-purchasing yang tidak menggunakan SPPBJ](../tanya-jawab/TJ-0886.md)
 - [E-purchasing sudah BAST di sistem, tetapi saat menyusun SPJ ternyata spesifikasi dan harga satuan barang tidak sesuai DPA: dapatkah dibatalkan atau diubah](../tanya-jawab/TJ-0450.md)
 - [HPS tidak menjadi dasar perhitungan kerugian negara, tetapi mengapa jaminan penawaran dan jaminan sanggah banding dihitung dari HPS; berlaku untuk APBN atau APBD](../tanya-jawab/TJ-0477.md)
 - [Isian "telah terima dari" pada kuitansi pembayaran LS: Bendahara Pengeluaran, PA/KPA, atau PPK](../tanya-jawab/TJ-0668.md)

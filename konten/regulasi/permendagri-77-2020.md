@@ -45,6 +45,8 @@ tanggal_cek: '2026-10-24'
 - [Lampiran BAB V huruf P angka 1 huruf e g](../kutipan/KUT-0607.md)
 - [Lampiran BAB V huruf P angka 1 pembuka dan ketentuan Permendagri huruf a b h](../kutipan/KUT-2519.md)
 - [Lampiran BAB V huruf P angka 2 huruf b angka 1 4](../kutipan/KUT-2520.md)
+- [Lampiran BAB V huruf P angka 2 huruf d angka 1](../kutipan/KUT-2599.md)
+- [Lampiran BAB V huruf P angka 2 huruf d angka 2 4](../kutipan/KUT-2533.md)
 - [Lampiran BAB V huruf Q angka 2 huruf a c](../kutipan/KUT-2521.md)
 - [Lampiran BAB V huruf T angka 1 huruf a c f h](../kutipan/KUT-2408.md)
 - [Lampiran BAB V huruf T angka 1 huruf d](../kutipan/KUT-2470.md)

@@ -51,6 +51,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 
 ## M
 
+- [Masa Pemeliharaan dan Retensi](./masa-pemeliharaan-dan-retensi.md)
 - [Metode Pemilihan Penyedia](./metode-pemilihan-penyedia.md)
 - [Metode Penyampaian Dokumen Penawaran](./metode-penyampaian-dokumen-penawaran.md)
 - [Mini Kompetisi](./mini-kompetisi.md)

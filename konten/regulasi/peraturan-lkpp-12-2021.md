@@ -32,8 +32,10 @@ tanggal_cek: '2026-10-23'
 
 ## Kutipan pasal
 
+- [Lampiran I angka 7.5.1](../kutipan/KUT-2504.md)
 - [Lampiran II angka 2.3.2.5 sifat jaminan huruf a angka 1 2 5 huruf b angka 1](../kutipan/KUT-0584.md)
 - [Lampiran II angka 7.3.3 paragraf pihak berwenang menandatangani](../kutipan/KUT-0250.md)
+- [Lampiran II angka 7.5](../kutipan/KUT-2505.md)
 - [Lampiran II angka 7.10](../kutipan/KUT-0675.md)
 - [Lampiran II angka 7.11 paragraf SCM SP](../kutipan/KUT-0361.md)
 - [Lampiran II angka 7.14](../kutipan/KUT-0638.md)

@@ -72,6 +72,7 @@ title: 'Kategori: Asas dan Kebijakan'
 - [Mengapa pengelolaan Dana BOS sering menjadi temuan dan bagaimana mengelolanya sesuai peraturan](../tanya-jawab/TJ-0481.md)
 - [Menjelaskan pengaturan pinjam bendera kepada media](../tanya-jawab/TJ-0053.md)
 - [Mulai berlakunya Peraturan LKPP 3/2026 untuk pemilihan Penyedia](../tanya-jawab/TJ-0125.md)
+- [PA bertindak sebagai PPK: benturan kepentingan, kriteria pelimpahan ke KPA, dan batas pagu](../tanya-jawab/TJ-0885.md)
 - [Pajak atas belanja cabang olahraga dari dana hibah KONI untuk keperluan atlet](../tanya-jawab/TJ-0362.md)
 - [Paket e-purchasing Rp8,18 miliar tercatat di INAPROC atas nama satuan kerja dengan status pengiriman dan penerimaan, tetapi satuan kerja menyatakan tidak mengetahui: bagaimana membacanya](../tanya-jawab/TJ-0586.md)
 - [Paket LPJU sederhana Dishub (tiang ornamen, box controller, kabel LVTC, pasang KWH meter, tambah daya): pekerjaan konstruksi atau barang termasuk pemasangan](../tanya-jawab/TJ-0781.md)

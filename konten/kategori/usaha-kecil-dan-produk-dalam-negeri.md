@@ -27,6 +27,7 @@ title: 'Kategori: Usaha Kecil dan Produk Dalam Negeri'
 - [Haruskah ambulans desa di atas Rp200 juta dibeli melalui lelang bila penyedianya jauh](../tanya-jawab/TJ-0031.md)
 - [Jalan sah bagi perusahaan konstruksi daerah yang terbentur segmentasi, SBU, dan kemampuan dasar](../tanya-jawab/TJ-0015.md)
 - [Ketentuan uang muka mengikuti Perpres sebagaimana ditegaskan SE Kepala LKPP 3/2026](../tanya-jawab/TJ-0697.md)
+- [Memecah paket pekerjaan sejenis agar dapat dikerjakan usaha kecil (UMKM)](../tanya-jawab/TJ-0882.md)
 - [PA/KPA tidak menetapkan afirmasi: Pokja Pemilihan tidak dapat mensyaratkan domisili atas inisiatif sendiri (FAQ Kring 27 November 2026)](../tanya-jawab/TJ-0701.md)
 - [Paket barang untuk UMK dimenangkan non-UMK](../tanya-jawab/TJ-0045.md)
 - [Paket konstruksi K1 pagu Rp1,5 miliar dikerjakan Penyedia dari luar provinsi walaupun syarat lain terpenuhi](../tanya-jawab/TJ-0665.md)
