@@ -97,6 +97,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 - [Peran Usaha Mikro, Usaha Kecil, dan Koperasi](./peran-usaha-mikro-usaha-kecil-dan-koperasi.md)
 - [Permintaan Berulang (Repeat Order)](./permintaan-berulang-repeat-order.md)
 - [Persekongkolan dalam Tender](./persekongkolan-dalam-tender.md)
+- [Personel Manajerial dan Tenaga Ahli](./personel-manajerial-dan-tenaga-ahli.md)
 - [Perubahan Kontrak](./perubahan-kontrak.md)
 - [Pinjam Bendera Perusahaan](./pinjam-bendera-perusahaan.md)
 - [Prakualifikasi dan Pascakualifikasi](./prakualifikasi-dan-pascakualifikasi.md)

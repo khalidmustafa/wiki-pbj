@@ -27,6 +27,7 @@ title: 'Kategori: Pemilihan Penyedia'
 - [Penunjukan Langsung](../artikel/penunjukan-langsung.md)
 - [Permintaan Berulang (Repeat Order)](../artikel/permintaan-berulang-repeat-order.md)
 - [Persekongkolan dalam Tender](../artikel/persekongkolan-dalam-tender.md)
+- [Personel Manajerial dan Tenaga Ahli](../artikel/personel-manajerial-dan-tenaga-ahli.md)
 - [Pinjam Bendera Perusahaan](../artikel/pinjam-bendera-perusahaan.md)
 - [Prakualifikasi dan Pascakualifikasi](../artikel/prakualifikasi-dan-pascakualifikasi.md)
 - [Reviu Dokumen Persiapan Pengadaan](../artikel/reviu-dokumen-persiapan-pengadaan.md)

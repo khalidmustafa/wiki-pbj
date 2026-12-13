@@ -4,7 +4,7 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 235. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 236. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
 ## Undang-Undang (58)
@@ -265,9 +265,10 @@ Jumlah peraturan: 235. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Edaran Kepala Badan Kepegawaian Negara Nomor 1/SE/I/2021 tentang Kewenangan Pelaksana Harian dan Pelaksana Tugas dalam Aspek Kepegawaian](./surat-edaran-1-se-i-2021.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 29 Tahun 2020 tentang Panduan Penyusunan Peraturan Pengadaan Barang/Jasa pada Badan Layanan Umum](./surat-edaran-29-2020.md) _(Berlaku)_
 
-## Lainnya (4)
+## Lainnya (5)
 
 - [Keputusan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 943/KPTS/M/2024 tentang Pedoman Perhitungan Standar Harga Satuan Tertinggi dan Tabel Daftar Komponen Biaya Pembangunan Bangunan Gedung Negara](./keputusan-menteri-pekerjaan-umum-dan-perumahan-rakyat-nomor-943-kpts-m-2024-tentang-pedoman-perhitungan-standar-harga-satuan-tertinggi-dan-tabel-daftar-komponen-biaya-pembangunan-bangunan-gedung-negara.md) _(Berlaku)_
 - [Peraturan Menteri Badan Usaha Milik Negara Nomor PER-2/MBU/03/2023 tentang Pedoman Tata Kelola dan Kegiatan Korporasi Signifikan Badan Usaha Milik Negara](./peraturan-menteri-badan-usaha-milik-negara-nomor-per-2-mbu-03-2023-tentang-pedoman-tata-kelola-dan-kegiatan-korporasi-signifikan-badan-usaha-milik-negara.md) _(Dicabut sebagian)_
+- [Peraturan Bupati Jombang Nomor 68 Tahun 2022 tentang Pedoman Kerjasama Publikasi Pemerintah Kabupaten Jombang dengan Media Massa](./peraturan-bupati-jombang-nomor-68-tahun-2022-tentang-pedoman-kerjasama-publikasi-pemerintah-kabupaten-jombang-dengan-media-massa.md) _(Berlaku)_
 - [Peraturan Otoritas Jasa Keuangan Nomor 9/POJK.05/2022 tentang Pengawasan Lembaga Pembiayaan Ekspor Indonesia](./peraturan-otoritas-jasa-keuangan-nomor-9-pojk-05-2022-tentang-pengawasan-lembaga-pembiayaan-ekspor-indonesia.md) _(Berlaku)_
 - [Peraturan Gubernur Nusa Tenggara Barat Nomor 12 Tahun 2020 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Badan Usaha Milik Daerah](./peraturan-gubernur-nusa-tenggara-barat-nomor-12-tahun-2020-tentang-pedoman-pelaksanaan-pengadaan-barang-jasa-badan-usaha-milik-daerah.md) _(Berlaku)_

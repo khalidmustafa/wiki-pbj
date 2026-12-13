@@ -16,6 +16,7 @@ title: 'Kategori: Kontrak'
 - [Penilaian Kinerja Penyedia](../artikel/penilaian-kinerja-penyedia.md)
 - [Penyelesaian Sengketa Kontrak](../artikel/penyelesaian-sengketa-kontrak.md)
 - [Penyesuaian Harga](../artikel/penyesuaian-harga.md)
+- [Personel Manajerial dan Tenaga Ahli](../artikel/personel-manajerial-dan-tenaga-ahli.md)
 - [Perubahan Kontrak](../artikel/perubahan-kontrak.md)
 - [Subkontrak](../artikel/subkontrak.md)
 - [Surat Penunjukan Penyedia dan Penandatanganan Kontrak](../artikel/surat-penunjukan-penyedia-dan-penandatanganan-kontrak.md)
