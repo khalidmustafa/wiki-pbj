@@ -58,6 +58,7 @@ title: 'Kategori: Sanksi dan Pengawasan'
 - [Kontraktor tidak mengembalikan retensi yang sudah dicairkan dan tidak memelihara: apakah FHO tetap ditahan](../tanya-jawab/TJ-0245.md)
 - [Lanjutan tender ulang penawar tunggal: satu perusahaan menang empat paket, tender diulang tiga kali, dan alasan gugur yang tidak seragam](../tanya-jawab/TJ-0433.md)
 - [Lanjutan TJ-0454: bila pekerjaan tetap dibayar tanpa perubahan rincian DPA, apakah akan menjadi temuan saat audit](../tanya-jawab/TJ-0520.md)
+- [Material tanah urug, pasir, dan batu dari sumber tak berizin untuk pekerjaan konstruksi APBD](../tanya-jawab/TJ-0900.md)
 - [Mengapa pengelolaan Dana BOS sering menjadi temuan dan bagaimana mengelolanya sesuai peraturan](../tanya-jawab/TJ-0481.md)
 - [Nasib kontrak konsultan pengawas ketika kontrak konstruksi diputus karena kesalahan penyedia](../tanya-jawab/TJ-0263.md)
 - [Pasal 7 menyebut konsultan pengawas bertanggung jawab atas hasil pekerjaan. Apakah PPK yang menandatangani SPTJM lepas tanggung jawab?](../tanya-jawab/TJ-0414.md)

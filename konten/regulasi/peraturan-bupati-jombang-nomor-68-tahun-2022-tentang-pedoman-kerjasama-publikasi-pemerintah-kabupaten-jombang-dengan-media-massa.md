@@ -19,3 +19,7 @@ tanggal_cek: '2026-12-13'
 ## Riwayat perubahan
 
 Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+
+## Kutipan pasal
+
+- [Pasal 16 huruf f dan Pasal 19 ayat 1 huruf b c](../kutipan/KUT-2609.md)

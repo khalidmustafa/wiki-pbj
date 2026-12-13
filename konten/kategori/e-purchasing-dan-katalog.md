@@ -78,6 +78,7 @@ title: 'Kategori: E-purchasing dan Katalog'
 - [Kewajiban e-purchasing pekerjaan konstruksi setelah Perlem 2/2026](../tanya-jawab/TJ-0081.md)
 - [Kewajiban e-purchasing pekerjaan konstruksi yang tersedia di Katalog](../tanya-jawab/TJ-0113.md)
 - [Kompensasi PKWT dalam HPS jasa alih daya (mini kompetisi): bolehkah, dan apa yang dilakukan Pokja setelah ada temuan Itjen](../tanya-jawab/TJ-0889.md)
+- [Lanjutan TJ-0895: makan minum pasien rumah sakit melalui e-katalog, dan mekanisme persetujuan tahun jamak](../tanya-jawab/TJ-0896.md)
 - [Masa berlaku Kontrak di SSKK Surat Pesanan dimulai setelah jadwal pelaksanaan selesai: perlukah adendum](../tanya-jawab/TJ-0851.md)
 - [Menambah item baru pada Surat Pesanan e-purchasing](../tanya-jawab/TJ-0042.md)
 - [Meneruskan langganan lisensi aplikasi radiologi sekitar Rp1 miliar yang dibayar bulanan dan tersedia di Katalog Elektronik](../tanya-jawab/TJ-0881.md)

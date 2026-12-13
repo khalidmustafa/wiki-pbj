@@ -37,6 +37,7 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [Lampiran I huruf B angka 2 huruf b angka 6 papan peringkat non itemized](../kutipan/KUT-2588.md)
 - [Lampiran I huruf C angka 1 dan angka 2 huruf a angka 10](../kutipan/KUT-0648.md)
 - [Lampiran I huruf C angka 2 angka 4](../kutipan/KUT-0480.md)
+- [Lampiran I huruf C angka 2 huruf g angka 2 evaluasi teknis pekerjaan konstruksi](../kutipan/KUT-2613.md)
 - [Lampiran I huruf C angka 2 huruf g angka 3 evaluasi kewajaran harga](../kutipan/KUT-0588.md)
 - [Lampiran I huruf C angka 2 huruf g evaluasi penawaran klarifikasi dan gugur](../kutipan/KUT-0533.md)
 - [Lampiran II huruf B angka 9 10](../kutipan/KUT-0427.md)

@@ -303,6 +303,7 @@ tanggal_cek: '2026-10-23'
 - [Lampiran II angka 3.5.4.2 evaluasi bukti peralatan](../kutipan/KUT-0245.md)
 - [Lampiran II angka 3.5.4.2 evaluasi bukti peralatan huruf c d](../kutipan/KUT-2553.md)
 - [Lampiran II angka 3.5.4.2 jumlah peralatan utama](../kutipan/KUT-2544.md)
+- [Lampiran II angka 3.5.4.3 evaluasi pengalaman personel manajerial](../kutipan/KUT-2606.md)
 - [Lampiran II angka 3.5.4.3 huruf a dan f](../kutipan/KUT-2370.md)
 - [Lampiran II angka 3.5.4.3 huruf b](../kutipan/KUT-0596.md)
 - [Lampiran II angka 3.5.4.4 evaluasi huruf a pakta komitmen keselamatan](../kutipan/KUT-0309.md)

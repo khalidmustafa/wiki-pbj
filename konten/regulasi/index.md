@@ -4,10 +4,10 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 236. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 239. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
-## Undang-Undang (58)
+## Undang-Undang (59)
 
 - [Undang-Undang Nomor 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan](./uu-27-2026.md) _(Berlaku)_
 - [Undang-Undang Nomor 4 Tahun 2026 tentang Perubahan atas Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan](./uu-4-2026.md) _(Berlaku)_
@@ -22,6 +22,7 @@ Jumlah peraturan: 236. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Undang-Undang Nomor 7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan](./uu-7-2021.md) _(Berlaku)_
 - [Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja](./uu-11-2020.md) _(Dicabut)_
 - [Undang-Undang Nomor 10 Tahun 2020 tentang Bea Meterai](./uu-10-2020.md) _(Berlaku)_
+- [Undang-Undang Nomor 3 Tahun 2020 tentang Perubahan atas Undang-Undang Nomor 4 Tahun 2009 tentang Pertambangan Mineral dan Batubara](./uu-3-2020.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 19 Tahun 2019 tentang Perubahan Kedua atas Undang-Undang Nomor 30 Tahun 2002 tentang Komisi Pemberantasan Tindak Pidana Korupsi](./uu-19-2019.md) _(Berlaku)_
 - [Undang-Undang Nomor 15 Tahun 2019 tentang Perubahan atas Undang-Undang Nomor 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan](./uu-15-2019.md) _(Berlaku)_
 - [Undang-Undang Nomor 2 Tahun 2017 tentang Jasa Konstruksi](./uu-2-2017.md) _(Berlaku dengan perubahan)_
@@ -235,7 +236,7 @@ Jumlah peraturan: 236. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Direktur Jenderal Pendidikan Vokasi, Pendidikan Khusus, dan Pendidikan Layanan Khusus Nomor 55 Tahun 2025 tentang Petunjuk Teknis Bantuan Pemerintah Revitalisasi Satuan Pendidikan Tahun Anggaran 2026](./peraturan-dirjen-55-2025.md) _(Berlaku)_
 - [Peraturan Direktur Jenderal PAUD, Pendidikan Dasar, dan Pendidikan Menengah Nomor M2400/C/HK.03.01/2025 tentang Petunjuk Teknis Pelaksanaan Program Revitalisasi Satuan Pendidikan Tahun Anggaran 2025](./peraturan-dirjen-m2400-c-hk-03-01-2025.md) _(Tidak berlaku (masa berlaku berakhir))_
 
-## Keputusan (14)
+## Keputusan (15)
 
 - [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 129 Tahun 2026 tentang Kurikulum Pelatihan Kompetensi Pengadaan Barang/Jasa Pemerintah bagi Pejabat Pembuat Komitmen Tipe B (Model Pembelajaran Blended Learning)](./keputusan-kepala-lkpp-129-2026.md) _(Berlaku)_
 - [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 126 Tahun 2026 tentang Standar Kompetensi bagi Kepala Unit Kerja Pengadaan Barang/Jasa](./keputusan-kepala-lkpp-126-2026.md) _(Berlaku)_
@@ -247,12 +248,13 @@ Jumlah peraturan: 236. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Keputusan Deputi Bidang Transformasi Pengadaan Digital Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 11 Tahun 2026 tentang Penetapan Kategori Produk Katalog Elektronik Sektoral pada Kementerian Kesehatan](./keputusan-deputi-lkpp-11-2026.md) _(Berlaku)_
 - [Keputusan Kepala Pusat Pelatihan Sumber Daya Manusia Pengadaan Barang/Jasa Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2026 tentang Panduan Penyelenggaraan Pelatihan Kompetensi Pengadaan Barang/Jasa Pemerintah bagi Pejabat Pembuat Komitmen Tipe C (Model Pembelajaran Blended Learning)](./keputusan-kepala-pusat-lkpp-1-2026.md) _(Berlaku)_
 - [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 93 Tahun 2025 tentang Pelaksanaan E-purchasing Katalog Elektronik melalui Metode Mini-Kompetisi](./keputusan-kepala-lkpp-93-2025.md) _(Berlaku)_
+- [Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 8 Tahun 2025 tentang Sertifikasi Kompetensi Pejabat Pembuat Komitmen Tipe C](./keputusan-deputi-lkpp-8-2025.md) _(Berlaku)_
 - [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 292 Tahun 2024 tentang Penetapan Pengelolaan Katalog Elektronik Sektoral pada Kementerian Kesehatan untuk Mengelola Kategori Produk](./keputusan-kepala-lkpp-292-2024.md) _(Berlaku)_
 - [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 177 Tahun 2024 tentang Penyelenggaraan Katalog Elektronik](./keputusan-kepala-lkpp-177-2024.md) _(Berlaku)_
 - [Keputusan Deputi Bidang Transformasi Pengadaan Digital LKPP Nomor 10 Tahun 2024 tentang Penonaktifan Katalog Elektronik Versi 5](./keputusan-deputi-lkpp-10-2024.md) _(Berlaku)_
 - [Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2022 tentang Sistem Manajemen Mutu Sertifikasi Kompetensi Pengadaan Barang/Jasa Pemerintah](./keputusan-deputi-lkpp-2-2022.md) _(Berlaku)_
 
-## Surat Edaran (10)
+## Surat Edaran (11)
 
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 6 Tahun 2026 tentang Percepatan Pelaksanaan Pengadaan Barang/Jasa Pemerintah Tahun Anggaran 2027](./surat-edaran-6-2026.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 5 Tahun 2026 tentang Penjelasan atas Pelaksanaan Kontrak Pengadaan Barang/Jasa yang Terdampak Perubahan Harga Bahan Bakar Minyak, Barang dan/atau Material Tahun Anggaran 2026](./surat-edaran-5-2026.md) _(Berlaku)_
@@ -261,6 +263,7 @@ Jumlah peraturan: 236. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Direktur Pasar Digital Pengadaan LKPP Nomor 18634/D.2.3/08/2025 tanggal 29 Agustus 2025 hal Pemberitahuan Kewajiban Mini Kompetisi untuk Proses Purchasing Katalog Elektronik Sektor Konstruksi](./surat-edaran-18634-d-2-3-08-2025.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2025 tentang Penjelasan atas Pelaksanaan Peraturan Presiden Nomor 46 Tahun 2025 tentang Perubahan Kedua atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah pada Masa Transisi](./surat-edaran-1-2025.md) _(Berlaku)_
 - [Surat Edaran Bersama Kepala LKPP dan Menteri Dalam Negeri Nomor 2 Tahun 2024 / Nomor 000.3.3.2/2067/SJ tentang Pedoman Penyusunan Peraturan Kepala Daerah tentang PBJ Pemerintah di BLUD dan Pedoman Penyusunan Peraturan Pemimpin BLUD Sektor Kesehatan tentang PBJ melalui Penyedia](./surat-edaran-bersama-2-2024.md) _(Berlaku)_
+- [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2024 tentang Pemenuhan Kebutuhan Jabatan Fungsional Pengelola Pengadaan Barang/Jasa, Personel Lainnya Bersertifikat Kompetensi, dan Pejabat Pembuat Komitmen Bersertifikat Kompetensi Tahun 2024](./surat-edaran-1-2024.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Surat Edaran Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2023 tentang Sertifikasi Kompetensi Pengadaan Barang/Jasa Pemerintah bagi Personel Lainnya](./surat-edaran-2-2023.md) _(Berlaku)_
 - [Surat Edaran Kepala Badan Kepegawaian Negara Nomor 1/SE/I/2021 tentang Kewenangan Pelaksana Harian dan Pelaksana Tugas dalam Aspek Kepegawaian](./surat-edaran-1-se-i-2021.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 29 Tahun 2020 tentang Panduan Penyusunan Peraturan Pengadaan Barang/Jasa pada Badan Layanan Umum](./surat-edaran-29-2020.md) _(Berlaku)_
