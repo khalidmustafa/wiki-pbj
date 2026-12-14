@@ -102,15 +102,15 @@ Peraturan LKPP Nomor 5 Tahun 2021, yang ditetapkan pada masa Peraturan Presiden 
 
 ### Sewa gedung dan bangunan
 
-Proses pengadaan sewa gedung kantor dibahas dalam TJ-0039. Pelaksana pemilihan sewa gedung di atas Rp200 juta dibahas dalam TJ-0043, dan sewa gedung di bawah Rp200 juta dari pemilik perorangan dibahas dalam TJ-0346.
+Proses pengadaan sewa gedung kantor dibahas dalam [TJ-0039](../tanya-jawab/TJ-0039.md). Pelaksana pemilihan sewa gedung di atas Rp200 juta dibahas dalam [TJ-0043](../tanya-jawab/TJ-0043.md), dan sewa gedung di bawah Rp200 juta dari pemilik perorangan dibahas dalam [TJ-0346](../tanya-jawab/TJ-0346.md).
 
 ### Jasa profesi dan karya seni
 
-Pengadaan jasa artis/pekerja seni sebagai pengadaan yang dikecualikan dibahas dalam [TJ-0471](../tanya-jawab/TJ-0471.md). Proses pengadaan jasa notaris dibahas dalam TJ-0525.
+Pengadaan jasa artis/pekerja seni sebagai pengadaan yang dikecualikan dibahas dalam [TJ-0471](../tanya-jawab/TJ-0471.md). Proses pengadaan jasa notaris dibahas dalam [TJ-0525](../tanya-jawab/TJ-0525.md).
 
 ### Batas golongan praktik bisnis yang sudah mapan
 
-Maksud dan kriteria praktik bisnis yang sudah mapan dibahas dalam TJ-0364. Sewa helikopter dibahas dalam TJ-0097. Perpanjangan lisensi perangkat lunak yang tidak otomatis termasuk pengadaan yang dikecualikan dibahas dalam TJ-0222, dan pembelian alat kesehatan dengan merek pilihan pengguna dibahas dalam TJ-0509.
+Maksud dan kriteria praktik bisnis yang sudah mapan dibahas dalam [TJ-0364](../tanya-jawab/TJ-0364.md). Sewa helikopter dibahas dalam [TJ-0097](../tanya-jawab/TJ-0097.md). Perpanjangan lisensi perangkat lunak yang tidak otomatis termasuk pengadaan yang dikecualikan dibahas dalam [TJ-0222](../tanya-jawab/TJ-0222.md), dan pembelian alat kesehatan dengan merek pilihan pengguna dibahas dalam [TJ-0509](../tanya-jawab/TJ-0509.md).
 
 ### Pelaksanaan oleh Pokja Pemilihan
 
@@ -118,8 +118,16 @@ Dokumen persiapan dan tahapan pemilihan oleh Pokja Pemilihan pada pengadaan yang
 
 ## Pertanyaan terkait
 
+- [Proses pengadaan sewa gedung kantor](../tanya-jawab/TJ-0039.md)
+- [Pelaksana pemilihan sewa gedung di atas Rp200 juta](../tanya-jawab/TJ-0043.md)
+- [Sewa helikopter sebagai pengadaan dikecualikan](../tanya-jawab/TJ-0097.md)
+- [Perpanjangan lisensi software tidak otomatis termasuk pengadaan yang dikecualikan](../tanya-jawab/TJ-0222.md)
 - [Dokumen persiapan dan tahapan pemilihan oleh Pokja Pemilihan pada pengadaan yang dikecualikan di atas Rp200 juta (sewa gudang, iklan sosialisasi/kampanye)](../tanya-jawab/TJ-0345.md)
+- [Sewa gedung kantor di bawah Rp200 juta dari pemilik perorangan: wajib Pengadaan Langsung di SPSE transaksional atau sewa langsung](../tanya-jawab/TJ-0346.md)
+- [Maksud dan kriteria praktik bisnis yang sudah mapan dalam pengadaan dikecualikan: apakah benih padi dan pupuk NPK termasuk](../tanya-jawab/TJ-0364.md)
 - [Pengadaan jasa artis/pekerja seni sebagai pengadaan dikecualikan: wajib lewat sistem atau tidak, dan mengundang manajemen atau IO](../tanya-jawab/TJ-0471.md)
+- [USG dengan merek pilihan dokter yang di katalog hanya ditayangkan pemilik merek: termasuk praktik bisnis yang sudah mapan sehingga e-purchasing dapat dinegosiasi PPK?](../tanya-jawab/TJ-0509.md)
+- [Proses pengadaan jasa notaris (akta perjanjian) senilai sekitar Rp125 juta](../tanya-jawab/TJ-0525.md)
 
 ## Lihat juga
 

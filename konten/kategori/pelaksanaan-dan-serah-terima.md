@@ -72,6 +72,7 @@ title: 'Kategori: Pelaksanaan dan Serah Terima'
 - [Pengadaan pasir pasang baru 40% karena pemerintah daerah menutup semua tambang galian C: dapatkah diperlakukan sebagai keadaan kahar dan dibayar sesuai prestasi](../tanya-jawab/TJ-0841.md)
 - [Penggantian personel kontraktor: dievaluasi konsultan supervisi atau diputuskan PPK](../tanya-jawab/TJ-0482.md)
 - [Penilaian kinerja penyedia: perlukah dimuat dalam klausul Kontrak, dan dapatkah dilakukan pada Kontrak yang sudah berjalan](../tanya-jawab/TJ-0809.md)
+- [Penyedia dikenai sanksi karena kekurangan volume atau mutu pekerjaan tidak sesuai: apakah otomatis masuk daftar hitam](../tanya-jawab/TJ-0517.md)
 - [Penyedia jasa berhenti di tengah pelaksanaan pekerjaan karena anggaran tidak ada: apakah dibenarkan](../tanya-jawab/TJ-0743.md)
 - [Penyedia yang beberapa kali pernah dikenai sanksi daftar hitam tetapi sanksinya sudah tidak tayang: mekanisme pengendalian agar tidak lolos](../tanya-jawab/TJ-0793.md)
 - [Peralatan sudah didatangkan dan bekerja ketika tender masih berproses dan pemenang belum ditetapkan: bolehkah](../tanya-jawab/TJ-0539.md)

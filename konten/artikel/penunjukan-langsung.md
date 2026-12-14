@@ -3,8 +3,8 @@ title: Penunjukan Langsung
 id: ART-0010
 kategori:
 - Pemilihan Penyedia
-tanggal_acuan: '2026-11-25'
-tanggal_reviu: '2026-11-25'
+tanggal_acuan: '2026-12-13'
+tanggal_reviu: '2026-12-13'
 ---
 
 > [!infobox] Penunjukan Langsung
@@ -27,7 +27,7 @@ tanggal_reviu: '2026-11-25'
 >
 > **Kategori:** [Pemilihan Penyedia](../kategori/pemilihan-penyedia.md)
 >
-> **Status ketentuan per:** 2026-11-25
+> **Status ketentuan per:** 2026-12-13
 
 **Penunjukan Langsung** adalah metode pemilihan untuk mendapatkan Penyedia Barang/Pekerjaan Konstruksi/Jasa Konsultansi/Jasa Lainnya dalam keadaan tertentu.[^1] Penunjukan Langsung dilakukan dengan mengundang satu Pelaku Usaha yang dipilih, disertai negosiasi teknis maupun harga.[^2]
 
@@ -40,6 +40,7 @@ Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah, sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([Perpres 16/2018](../regulasi/perpres-16-2018.md), [Perpres 46/2025](../regulasi/perpres-46-2025.md)): Pasal 1 angka 39, Pasal 12, Pasal 38 ayat (4) dan ayat (5), Pasal 41 ayat (4) dan ayat (5), Pasal 50 ayat (6), dan Pasal 51 ayat (6) dan ayat (10).
 - Peraturan LKPP Nomor 3 Tahun 2026 ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Lampiran I angka 5.2.1 dan angka 5.2.2; Lampiran II angka 5.2, angka 5.2.1, dan angka 5.2.5.
 - Surat Edaran Kepala LKPP Nomor 3 Tahun 2026 ([lihat peraturan](../regulasi/surat-edaran-3-2026.md)): angka 9.
+- Peraturan Presiden Nomor 21 Tahun 2026 tentang Penugasan Khusus dalam Rangka Percepatan Pelaksanaan Pembangunan Infrastruktur ([lihat peraturan](../regulasi/perpres-21-2026.md)): Pasal 1 ayat (3) dan ayat (4), dan Pasal 8.
 
 ## Riwayat pengaturan
 
@@ -68,6 +69,10 @@ Kriteria keadaan tertentu meliputi:[^3]
 ### Keadaan tertentu untuk Jasa Konsultansi
 
 Kriteria keadaan tertentu untuk Jasa Konsultansi meliputi program prioritas pemerintah berdasarkan arahan Presiden; jasa yang hanya dapat dilakukan oleh satu Pelaku Usaha yang mampu atau oleh satu pemegang hak cipta terdaftar; jasa konsultansi hukum atau arbiter yang tidak direncanakan untuk menghadapi gugatan atau tuntutan yang harus segera ditangani; Jasa Konsultansi Konstruksi lanjutan yang tidak dapat dipecah dari pekerjaan sebelumnya; permintaan berulang; Seleksi ulang yang gagal; kelanjutan pekerjaan setelah pemutusan Kontrak; jasa yang bersifat rahasia; dan jasa ahli dewan sengketa konstruksi.[^4]
+
+### Penugasan khusus Kementerian Pekerjaan Umum
+
+Peraturan Presiden Nomor 21 Tahun 2026 menyatakan bahwa dalam pelaksanaan penugasan khusus percepatan pembangunan infrastruktur, Menteri Pekerjaan Umum dapat melakukan penunjukan langsung dalam proses pengadaan barang/jasa pemerintah sesuai dengan ketentuan peraturan perundang-undangan.[^15] Arahan Presiden yang menjadi dasar penugasan itu tercantum dalam risalah rapat/sidang kabinet tertentu, memorandum, atau dokumen lainnya; bila arahan diberikan secara lisan, Menteri Pekerjaan Umum meminta konfirmasi tertulis kepada Menteri Sekretaris Negara bahwa kegiatan tersebut merupakan arahan Presiden.[^16]
 
 ### Pelaksana
 
@@ -134,5 +139,7 @@ Penunjukan langsung setelah Kontrak konstruksi diputus dan nasib kontrak konsult
 [^12]: Surat Edaran Kepala LKPP Nomor 3 Tahun 2026, angka 9 huruf e dan huruf f ([Surat Edaran 3/2026, angka 9 huruf c e f](../kutipan/KUT-0384.md)).
 [^13]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 51 ayat (6) dan ayat (10) ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 51](../kutipan/KUT-1270.md)).
 [^14]: Peraturan LKPP Nomor 3 Tahun 2026, Lampiran II angka 5.2.5 ([Peraturan LKPP 3/2026, Lampiran II angka 5.2.5](../kutipan/KUT-0290.md)).
+[^15]: Peraturan Presiden Nomor 21 Tahun 2026, Pasal 8 ([Perpres 21/2026, Pasal 8](../kutipan/KUT-2631.md)).
+[^16]: Peraturan Presiden Nomor 21 Tahun 2026, Pasal 1 ayat (3) dan ayat (4) ([Perpres 21/2026, Pasal 1 ayat 3 4](../kutipan/KUT-2630.md)).
 
-> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.
+> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-13. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

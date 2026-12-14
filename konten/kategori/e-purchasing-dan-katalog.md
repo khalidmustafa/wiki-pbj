@@ -67,6 +67,7 @@ title: 'Kategori: E-purchasing dan Katalog'
 - [Harga satuan satu item pekerjaan di atas Rp1 miliar tidak dapat diinput di aplikasi: tidak ada batas dalam regulasi, tempuh jalur kendala teknis (FAQ Kring 27 November 2026)](../tanya-jawab/TJ-0712.md)
 - [Haruskah ambulans desa di atas Rp200 juta dibeli melalui lelang bila penyedianya jauh](../tanya-jawab/TJ-0031.md)
 - [Hasil tender jalan dan jembatan dibatalkan sepihak oleh kepala dinas karena pemenang dinilai tidak berkompeten, lalu pengadaan dilanjutkan melalui e-purchasing](../tanya-jawab/TJ-0453.md)
+- [Internet dedicated pagu Rp2,26 miliar: bukan PBJ dikecualikan berbasis tarif; e-purchasing bila tayang di Katalog](../tanya-jawab/TJ-0645.md)
 - [IPAL rumah sakit satu set dengan pemasangan dan pondasi kecil untuk dudukan chamber: pengadaan barang termasuk instalasi atau pekerjaan konstruksi](../tanya-jawab/TJ-0459.md)
 - [Jalan sah bagi perusahaan konstruksi daerah yang terbentur segmentasi, SBU, dan kemampuan dasar](../tanya-jawab/TJ-0015.md)
 - [Kalah mini kompetisi karena Pokja menilai harga penawaran lebih tinggi, padahal harga penawaran sama dengan harga tayang: apa yang dapat dilakukan](../tanya-jawab/TJ-0444.md)
@@ -157,4 +158,5 @@ title: 'Kategori: E-purchasing dan Katalog'
 - [Surat Pesanan, kontrak, dan SPM uang muka e-purchasing sudah terbit, tetapi kepala dinas baru menyatakan kegiatannya tidak ada: mengapa bisa berproses di e-katalog](../tanya-jawab/TJ-0735.md)
 - [Swakelola tipe I: bolehkah memakai e-purchasing atau menyerahkan pekerjaan berbobot tertinggi (pekerjaan mayor) kepada Penyedia](../tanya-jawab/TJ-0593.md)
 - [Transaksi e-purchasing kedua untuk tambahan jam sewa alat berat oleh Pejabat Pengadaan: pemecahan paket atau tidak](../tanya-jawab/TJ-0847.md)
+- [USG dengan merek pilihan dokter yang di katalog hanya ditayangkan pemilik merek: termasuk praktik bisnis yang sudah mapan sehingga e-purchasing dapat dinegosiasi PPK?](../tanya-jawab/TJ-0509.md)
 - [Wajarkah evaluasi mini kompetisi 37 hari, dan bolehkah pekerjaan dikerjakan sebelum Kontrak (surat pesanan) ditandatangani](../tanya-jawab/TJ-0524.md)

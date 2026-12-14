@@ -82,4 +82,5 @@ tanggal_cek: '2026-10-23'
 - [Pasal 20 ayat 1](../kutipan/KUT-0241.md)
 - [Pasal 20 ayat 2 Pasal 21 ayat 1 3 5 Pasal 23 huruf a b](../kutipan/KUT-0489.md)
 - [Pasal 22](../kutipan/KUT-0509.md)
+- [Pasal 23 huruf c d](../kutipan/KUT-2623.md)
 - [Pasal 24](../kutipan/KUT-1284.md)

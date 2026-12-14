@@ -89,10 +89,11 @@ Sumber daya pengelola fungsi Pengadaan Barang/Jasa diberikan penghargaan dan pen
 
 ### Sertifikat
 
-Kewajiban sertifikat kompetensi bagi PPK dan kecukupan sertifikat PBJ level-1 dibahas dalam TJ-0033. Masa berlaku sertifikat kompetensi PBJ dibahas dalam TJ-0178. Penunjukan PPK yang belum bersertifikat kompetensi sesuai tipologi pada tahun anggaran 2027 dibahas dalam [TJ-0251](../tanya-jawab/TJ-0251.md).
+Kewajiban sertifikat kompetensi bagi PPK dan kecukupan sertifikat PBJ level-1 dibahas dalam TJ-0033. Masa berlaku sertifikat kompetensi PBJ dibahas dalam [TJ-0178](../tanya-jawab/TJ-0178.md). Penunjukan PPK yang belum bersertifikat kompetensi sesuai tipologi pada tahun anggaran 2027 dibahas dalam [TJ-0251](../tanya-jawab/TJ-0251.md).
 
 ## Pertanyaan terkait
 
+- [Kapan sertifikat kompetensi PBJ tidak berlaku lagi](../tanya-jawab/TJ-0178.md)
 - [Bolehkah pegawai yang belum bersertifikat kompetensi PPK sesuai tipologi ditunjuk menjadi PPK pada TA 2027](../tanya-jawab/TJ-0251.md)
 
 ## Lihat juga

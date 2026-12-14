@@ -86,6 +86,7 @@ title: 'Kategori: Kontrak'
 - [Kesempatan kedua berjalan tetapi progres tidak signifikan: tunggu sampai berakhir atau putus Kontrak](../tanya-jawab/TJ-0758.md)
 - [Keterlambatan Kontrak konstruksi APBD karena perubahan volume, hujan, dan jalan umum rusak: perpanjangan waktu atau pemberian kesempatan dengan denda](../tanya-jawab/TJ-0845.md)
 - [Klausul Kontrak "pembayaran dilakukan berdasarkan kemampuan keuangan daerah" saat efisiensi anggaran](../tanya-jawab/TJ-0776.md)
+- [Konsultan pengawas B yang menandatangani Kontrak, tetapi di lapangan pengawasan dikerjakan konsultan perencana A](../tanya-jawab/TJ-0518.md)
 - [Konsultan pengawas mengusulkan adendum: penugasan tenaga K3 yang tidak hadir dikurangi dari 5 menjadi 3 bulan dan anggarannya dialihkan ke team leader dan ahli struktur](../tanya-jawab/TJ-0570.md)
 - [Konsultan pengawas untuk 8 paket konstruksi, hanya 1 paket terlaksana: kelebihan pembayaran dan TGR](../tanya-jawab/TJ-0765.md)
 - [Konsultan perencana sudah selesai dan dibayar sesuai Kontrak, lalu pekerjaan fisik batal karena efisiensi anggaran dan PPK meminta pembayaran dikembalikan: apakah sesuai](../tanya-jawab/TJ-0431.md)

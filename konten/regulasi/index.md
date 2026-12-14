@@ -4,7 +4,7 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 239. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 249. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
 ## Undang-Undang (59)
@@ -106,9 +106,11 @@ Jumlah peraturan: 239. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Pemerintah Nomor 55 Tahun 1957 tentang Perubahan Peraturan Pemerintah No. 7 Tahun 1952 (Lembaran-Negara Tahun 1952 No. 11) tentang Pembelian Barang-Barang untuk Perlengkapan Jawatan-Jawatan dan Organisasi-Organisasi Pemerintah](./pp-55-1957.md) _(Dicabut)_
 - [Peraturan Pemerintah Nomor 7 Tahun 1952 tentang Pembelian Barang-Barang untuk Perlengkapan Jawatan-Jawatan dan Organisasi-Organisasi Pemerintah](./pp-7-1952.md) _(Dicabut)_
 
-## Peraturan Presiden (21)
+## Peraturan Presiden (23)
 
 - [Peraturan Presiden Nomor 26 Tahun 2026 tentang Pengadaan Minyak Bumi, Bahan Bakar Minyak, dan/atau Liquefied Petroleum Gas untuk Ketahanan Energi Nasional](./perpres-26-2026.md) _(Berlaku)_
+- [Peraturan Presiden Nomor 21 Tahun 2026 tentang Penugasan Khusus dalam Rangka Percepatan Pelaksanaan Pembangunan Infrastruktur](./perpres-21-2026.md) _(Berlaku)_
+- [Peraturan Presiden Nomor 14 Tahun 2026 tentang Percepatan Pelaksanaan Penyediaan Infrastruktur Pascapanen dalam rangka Ketahanan Pangan Nasional](./perpres-14-2026.md) _(Berlaku)_
 - [Peraturan Presiden Nomor 115 Tahun 2025 tentang Tata Kelola Penyelenggaraan Program Makan Bergizi Gratis](./perpres-115-2025.md) _(Berlaku)_
 - [Peraturan Presiden Nomor 108 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah dalam rangka Percepatan Pembangunan di Papua](./perpres-108-2025.md) _(Berlaku)_
 - [Peraturan Presiden Nomor 72 Tahun 2025 tentang Standar Harga Satuan Regional](./perpres-72-2025.md) _(Berlaku)_
@@ -145,7 +147,7 @@ Jumlah peraturan: 239. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Keputusan Presiden Nomor 14 Tahun 1971 tentang Pedoman Pelaksanaan Anggaran Pendapatan dan Belandja Negara Tahun 1971/1972](./keppres-14-1971.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Keputusan Presiden Nomor 33 Tahun 1969 tentang Pedoman Pelaksanaan Anggaran dan Pendapatan dan Belanja Negara Tahun 1969/1970](./keppres-33-1969.md) _(Tidak berlaku (masa berlaku berakhir))_
 
-## Peraturan Menteri (58)
+## Peraturan Menteri (66)
 
 - [Peraturan Menteri Keuangan Nomor 54 Tahun 2026 tentang Standar Biaya Masukan](./pmk-54-2026.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 41 Tahun 2026 tentang Perubahan Kedua atas Peraturan Menteri Keuangan Nomor 62 Tahun 2023 tentang Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan](./pmk-41-2026.md) _(Berlaku)_
@@ -153,6 +155,7 @@ Jumlah peraturan: 239. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Dalam Negeri Nomor 17 Tahun 2026 tentang Pedoman Penyusunan Anggaran Pendapatan dan Belanja Daerah Tahun Anggaran 2027](./permendagri-17-2026.md) _(Berlaku)_
 - [Peraturan Menteri Pendidikan Dasar dan Menengah Nomor 15 Tahun 2026 tentang Tata Cara Belanja Barang/Jasa oleh Satuan Pendidikan](./permendikdasmen-15-2026.md) _(Berlaku)_
 - [Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 10 Tahun 2026 tentang Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 5 Tahun 2022 tentang Organisasi dan Tata Kerja Balai Besar Pengujian Minyak dan Gas Bumi](./permen-esdm-10-2026.md) _(Berlaku)_
+- [Peraturan Menteri Pekerjaan Umum Nomor 10 Tahun 2026 tentang Penggunaan Aspal Buton Olahan untuk Pembangunan dan Preservasi Jalan](./permen-pu-10-2026.md) _(Berlaku)_
 - [Peraturan Menteri Pendidikan Dasar dan Menengah Nomor 8 Tahun 2026 tentang Petunjuk Teknis Pengelolaan Dana Bantuan Operasional Satuan Pendidikan](./permendikdasmen-8-2026.md) _(Berlaku)_
 - [Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 6 Tahun 2026 tentang Jabatan Fungsional Pengelola Pengadaan Barang/Jasa](./permen-panrb-6-2026.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 116 Tahun 2025 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 84 Tahun 2025 tentang Mekanisme Pelaksanaan Anggaran atas Pekerjaan yang Belum Diselesaikan pada Akhir Tahun Anggaran melalui Rekening Penampungan](./pmk-116-2025.md) _(Berlaku)_
@@ -160,6 +163,7 @@ Jumlah peraturan: 239. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Keuangan Nomor 84 Tahun 2025 tentang Mekanisme Pelaksanaan Anggaran atas Pekerjaan yang Belum Diselesaikan pada Akhir Tahun Anggaran melalui Rekening Penampungan](./pmk-84-2025.md) _(Berlaku dengan perubahan)_
 - [Peraturan Menteri Keuangan Nomor 76 Tahun 2025 tentang Perubahan Kedua atas Peraturan Menteri Keuangan Nomor 129/PMK.05/2020 tentang Pedoman Pengelolaan Badan Layanan Umum](./pmk-76-2025.md) _(Berlaku)_
 - [Peraturan Menteri Hukum Nomor 49 Tahun 2025 tentang Syarat dan Tata Cara Pendirian, Perubahan, dan Pembubaran Badan Hukum Perseroan Terbatas](./permenkum-49-2025.md) _(Dicabut)_
+- [Peraturan Menteri Perindustrian Nomor 35 Tahun 2025 tentang Ketentuan dan Tata Cara Sertifikasi Tingkat Komponen Dalam Negeri dan Bobot Manfaat Perusahaan](./permenperin-35-2025.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 32 Tahun 2025 tentang Standar Biaya Masukan Tahun Anggaran 2026](./pmk-32-2025.md) _(Berlaku)_
 - [Peraturan Menteri Dalam Negeri Nomor 14 Tahun 2025 tentang Pedoman Penyusunan Anggaran Pendapatan dan Belanja Daerah Tahun Anggaran 2026](./permendagri-14-2025.md) _(Berlaku)_
 - [Peraturan Menteri Pekerjaan Umum Nomor 6 Tahun 2025 tentang Standar Kegiatan Usaha dan/atau Standar Produk/Jasa, Pelaksanaan Pengawasan, dan Pengenaan Sanksi pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Pekerjaan Umum](./permen-pu-6-2025.md) _(Berlaku)_
@@ -173,6 +177,7 @@ Jumlah peraturan: 239. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Keuangan Nomor 62 Tahun 2023 tentang Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan](./pmk-62-2023.md) _(Berlaku dengan perubahan)_
 - [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 8 Tahun 2023 tentang Pedoman Penyusunan Perkiraan Biaya Pekerjaan Konstruksi Bidang Pekerjaan Umum dan Perumahan Rakyat](./permen-pupr-8-2023.md) _(Berlaku)_
 - [Peraturan Menteri Dalam Negeri Nomor 4 Tahun 2023 tentang Penjabat Gubernur, Penjabat Bupati, dan Penjabat Wali Kota](./permendagri-4-2023.md) _(Berlaku)_
+- [Peraturan Menteri Badan Usaha Milik Negara Nomor PER-2/MBU/03/2023 tentang Pedoman Tata Kelola dan Kegiatan Korporasi Signifikan Badan Usaha Milik Negara](./permen-bumn-per-2-mbu-03-2023.md) _(Dicabut sebagian)_
 - [Peraturan Menteri Keuangan Nomor 202/PMK.05/2022 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 129/PMK.05/2020 tentang Pedoman Pengelolaan Badan Layanan Umum](./pmk-202-2022.md) _(Berlaku)_
 - [Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 6 Tahun 2022 tentang Pengelolaan Kinerja Pegawai Aparatur Sipil Negara](./permen-panrb-6-2022.md) _(Berlaku)_
 - [Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 5 Tahun 2022 tentang Organisasi dan Tata Kerja Balai Besar Pengujian Minyak dan Gas Bumi](./permen-esdm-5-2022.md) _(Berlaku dengan perubahan)_
@@ -192,6 +197,8 @@ Jumlah peraturan: 239. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Keuangan Nomor 211/PMK.05/2019 tentang Tata Cara Penilaian Kompetensi bagi Pejabat Pembuat Komitmen dan Pejabat Penanda Tangan Surat Perintah Membayar pada Satuan Kerja Pengelola Anggaran Pendapatan dan Belanja Negara](./pmk-211-2019.md) _(Berlaku)_
 - [Peraturan Menteri Dalam Negeri Nomor 90 Tahun 2019 tentang Klasifikasi, Kodefikasi, dan Nomenklatur Perencanaan Pembangunan dan Keuangan Daerah](./permendagri-90-2019.md) _(Berlaku)_
 - [Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 18 Tahun 2019 tentang Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 27 Tahun 2017 tentang Tingkat Mutu Pelayanan dan Biaya yang Terkait dengan Penyaluran Tenaga Listrik oleh PT Perusahaan Listrik Negara (Persero)](./permen-esdm-18-2019.md) _(Berlaku)_
+- [Peraturan Menteri Badan Usaha Milik Negara Nomor PER-08/MBU/12/2019 tentang Pedoman Umum Pelaksanaan Pengadaan Barang dan Jasa Badan Usaha Milik Negara](./permen-bumn-per-08-mbu-12-2019.md) _(Dicabut)_
+- [Peraturan Menteri Dalam Negeri Nomor 118 Tahun 2018 tentang Rencana Bisnis, Rencana Kerja dan Anggaran, Kerja Sama, Pelaporan dan Evaluasi Badan Usaha Milik Daerah](./permendagri-118-2018.md) _(Berlaku)_
 - [Peraturan Menteri Dalam Negeri Nomor 79 Tahun 2018 tentang Badan Layanan Umum Daerah](./permendagri-79-2018.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 60/PMK.02/2018 tentang Persetujuan Kontrak Tahun Jamak oleh Menteri Keuangan](./pmk-60-2018.md) _(Berlaku dengan perubahan)_
 - [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 22/PRT/M/2018 tentang Pembangunan Bangunan Gedung Negara](./permen-pupr-22-prt-m-2018.md) _(Berlaku)_
@@ -204,6 +211,9 @@ Jumlah peraturan: 239. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Keuangan Nomor 168/PMK.05/2015 tentang Mekanisme Pelaksanaan Anggaran Bantuan Pemerintah pada Kementerian Negara/Lembaga](./pmk-168-2015.md) _(Berlaku dengan perubahan)_
 - [Peraturan Menteri Keuangan Nomor 141/PMK.03/2015 tentang Jenis Jasa Lain sebagaimana dimaksud dalam Pasal 23 Ayat (1) Huruf c Angka 2 Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 36 Tahun 2008](./pmk-141-pmk-03-2015.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 113/PMK.05/2012 tentang Perjalanan Dinas Dalam Negeri bagi Pejabat Negara, Pegawai Negeri, dan Pegawai Tidak Tetap](./pmk-113-pmk-05-2012.md) _(Berlaku dengan perubahan)_
+- [Peraturan Menteri Badan Usaha Milik Negara Nomor PER-15/MBU/2012 tentang Perubahan atas Peraturan Menteri Negara Badan Usaha Milik Negara Nomor PER-05/MBU/2008 tentang Pedoman Umum Pelaksanaan Pengadaan Barang dan Jasa Badan Usaha Milik Negara](./permen-bumn-per-15-mbu-2012.md) _(Dicabut)_
+- [Peraturan Menteri Perindustrian Nomor 16/M-IND/PER/2/2011 tentang Ketentuan dan Tata Cara Penghitungan Tingkat Komponen Dalam Negeri](./permenperin-16-m-ind-per-2-2011.md) _(Dicabut)_
+- [Peraturan Menteri Negara Badan Usaha Milik Negara Nomor PER-05/MBU/2008 tentang Pedoman Umum Pelaksanaan Pengadaan Barang dan Jasa Badan Usaha Milik Negara](./permen-bumn-per-05-mbu-2008.md) _(Dicabut)_
 - [Peraturan Menteri Dalam Negeri Nomor 13 Tahun 2006 tentang Pedoman Pengelolaan Keuangan Daerah](./permendagri-13-2006.md) _(Dicabut)_
 
 ## Peraturan Lembaga dan Badan (22)
@@ -236,8 +246,9 @@ Jumlah peraturan: 239. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Direktur Jenderal Pendidikan Vokasi, Pendidikan Khusus, dan Pendidikan Layanan Khusus Nomor 55 Tahun 2025 tentang Petunjuk Teknis Bantuan Pemerintah Revitalisasi Satuan Pendidikan Tahun Anggaran 2026](./peraturan-dirjen-55-2025.md) _(Berlaku)_
 - [Peraturan Direktur Jenderal PAUD, Pendidikan Dasar, dan Pendidikan Menengah Nomor M2400/C/HK.03.01/2025 tentang Petunjuk Teknis Pelaksanaan Program Revitalisasi Satuan Pendidikan Tahun Anggaran 2025](./peraturan-dirjen-m2400-c-hk-03-01-2025.md) _(Tidak berlaku (masa berlaku berakhir))_
 
-## Keputusan (15)
+## Keputusan (16)
 
+- [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 132 Tahun 2026 tentang Pedoman Pengelolaan Pendapatan Negara Bukan Pajak yang Bersumber dari Layanan Pemilihan Penyedia Barang/Jasa dalam Sistem Pengadaan Secara Elektronik](./keputusan-kepala-lkpp-132-2026.md) _(Berlaku)_
 - [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 129 Tahun 2026 tentang Kurikulum Pelatihan Kompetensi Pengadaan Barang/Jasa Pemerintah bagi Pejabat Pembuat Komitmen Tipe B (Model Pembelajaran Blended Learning)](./keputusan-kepala-lkpp-129-2026.md) _(Berlaku)_
 - [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 126 Tahun 2026 tentang Standar Kompetensi bagi Kepala Unit Kerja Pengadaan Barang/Jasa](./keputusan-kepala-lkpp-126-2026.md) _(Berlaku)_
 - [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 123 Tahun 2026 tentang Kurikulum Pelatihan Kompetensi Pengadaan Barang/Jasa Pemerintah bagi Kuasa Pengguna Anggaran (Model Pembelajaran Blended Learning)](./keputusan-kepala-lkpp-123-2026.md) _(Berlaku)_
@@ -268,10 +279,9 @@ Jumlah peraturan: 239. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Edaran Kepala Badan Kepegawaian Negara Nomor 1/SE/I/2021 tentang Kewenangan Pelaksana Harian dan Pelaksana Tugas dalam Aspek Kepegawaian](./surat-edaran-1-se-i-2021.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 29 Tahun 2020 tentang Panduan Penyusunan Peraturan Pengadaan Barang/Jasa pada Badan Layanan Umum](./surat-edaran-29-2020.md) _(Berlaku)_
 
-## Lainnya (5)
+## Lainnya (4)
 
 - [Keputusan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 943/KPTS/M/2024 tentang Pedoman Perhitungan Standar Harga Satuan Tertinggi dan Tabel Daftar Komponen Biaya Pembangunan Bangunan Gedung Negara](./keputusan-menteri-pekerjaan-umum-dan-perumahan-rakyat-nomor-943-kpts-m-2024-tentang-pedoman-perhitungan-standar-harga-satuan-tertinggi-dan-tabel-daftar-komponen-biaya-pembangunan-bangunan-gedung-negara.md) _(Berlaku)_
-- [Peraturan Menteri Badan Usaha Milik Negara Nomor PER-2/MBU/03/2023 tentang Pedoman Tata Kelola dan Kegiatan Korporasi Signifikan Badan Usaha Milik Negara](./peraturan-menteri-badan-usaha-milik-negara-nomor-per-2-mbu-03-2023-tentang-pedoman-tata-kelola-dan-kegiatan-korporasi-signifikan-badan-usaha-milik-negara.md) _(Dicabut sebagian)_
 - [Peraturan Bupati Jombang Nomor 68 Tahun 2022 tentang Pedoman Kerjasama Publikasi Pemerintah Kabupaten Jombang dengan Media Massa](./peraturan-bupati-jombang-nomor-68-tahun-2022-tentang-pedoman-kerjasama-publikasi-pemerintah-kabupaten-jombang-dengan-media-massa.md) _(Berlaku)_
 - [Peraturan Otoritas Jasa Keuangan Nomor 9/POJK.05/2022 tentang Pengawasan Lembaga Pembiayaan Ekspor Indonesia](./peraturan-otoritas-jasa-keuangan-nomor-9-pojk-05-2022-tentang-pengawasan-lembaga-pembiayaan-ekspor-indonesia.md) _(Berlaku)_
 - [Peraturan Gubernur Nusa Tenggara Barat Nomor 12 Tahun 2020 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Badan Usaha Milik Daerah](./peraturan-gubernur-nusa-tenggara-barat-nomor-12-tahun-2020-tentang-pedoman-pelaksanaan-pengadaan-barang-jasa-badan-usaha-milik-daerah.md) _(Berlaku)_

@@ -9,7 +9,7 @@ tanggal_cek: '2026-12-04'
 
 > **Status hukum: Dicabut sebagian; periksa bagian yang masih berlaku.** Diperiksa terhadap sumber resmi per 2026-12-04.
 
-- **Jenis:** PERMEN_BUMN
+- **Jenis:** Permen BUMN
 - **Nomor:** PER-2/MBU/03/2023
 - **Tahun:** 2023
 - **Berlaku sejak:** 2023-03-24
@@ -17,6 +17,10 @@ tanggal_cek: '2026-12-04'
 - **Naskah resmi:** <https://jdih.bumn.go.id/peraturan/PER-2-MBU-03-2023>
 
 ## Riwayat perubahan
+
+**Mencabut:**
+
+- [Peraturan Menteri Badan Usaha Milik Negara Nomor PER-08/MBU/12/2019 tentang Pedoman Umum Pelaksanaan Pengadaan Barang dan Jasa Badan Usaha Milik Negara](../regulasi/permen-bumn-per-08-mbu-12-2019.md)
 
 Sebagian ketentuan peraturan ini telah dicabut; periksa naskah resmi untuk bagian yang masih berlaku.
 

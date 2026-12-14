@@ -87,6 +87,7 @@ title: 'Kategori: Persiapan Pengadaan'
 - [Menentukan daftar pendek seleksi jasa konsultansi konstruksi bila nilai teknis kualifikasi peserta sama](../tanya-jawab/TJ-0360.md)
 - [Mensyaratkan ahli K3 umum di luar personel keselamatan konstruksi](../tanya-jawab/TJ-0103.md)
 - [Menyusun HPS dengan meminta penawaran harga ke beberapa penyedia di Katalog Elektronik](../tanya-jawab/TJ-0725.md)
+- [Menyusun perkiraan harga event dan jasa artis](../tanya-jawab/TJ-0052.md)
 - [Merevisi spesifikasi teknis pada e-purchasing metode pembelian langsung](../tanya-jawab/TJ-0797.md)
 - [Metode pengadaan tenaga alih daya (security dan pramubakti) senilai sekitar Rp400 juta dan kemungkinan melalui Katalog Elektronik](../tanya-jawab/TJ-0497.md)
 - [Mini kompetisi rehab gedung Rp200 juta dibatalkan karena semua peserta gugur padahal persyaratan personel dan peralatan tidak ditetapkan: cara mengadu](../tanya-jawab/TJ-0682.md)

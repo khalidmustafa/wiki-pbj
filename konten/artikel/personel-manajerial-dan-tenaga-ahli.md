@@ -98,7 +98,7 @@ Perubahan personel manajerial dan/atau peralatan utama merupakan salah satu seba
 - [Seleksi](../artikel/seleksi.md)
 - [Perubahan Kontrak](../artikel/perubahan-kontrak.md)
 - [Tim Teknis, Tim Ahli, dan Tim Pendukung](../artikel/tim-teknis-tim-ahli-dan-tim-pendukung.md)
-- Sisa Kemampuan Paket dan Kemampuan Dasar
+- [Sisa Kemampuan Paket dan Kemampuan Dasar](../artikel/sisa-kemampuan-paket-dan-kemampuan-dasar.md)
 
 ## Rujukan
 
