@@ -119,6 +119,7 @@ title: 'Kategori: Kontrak'
 - [PBJ di Papua dengan penyedia non-OAP: tetap kekhususan Papua, dan kewajiban kerja sama operasi/subkontrak dengan OAP bila OAP di bidang yang sama tidak ada](../tanya-jawab/TJ-0822.md)
 - [Pekerjaan konstruksi selesai 100% sebelum masa Kontrak berakhir: serah terima dan perlukah adendum Kontrak konsultan pengawas](../tanya-jawab/TJ-0811.md)
 - [Pekerjaan tambah atas perintah lisan PPK](../tanya-jawab/TJ-0093.md)
+- [Pekerjaan tertinggal 18%: dibayar 100% dengan garansi bank?](../tanya-jawab/TJ-0199.md)
 - [Pekerjaan tetap tidak selesai setelah kesempatan 50 hari, dan adendum belum dibuat sebelum waktunya lewat](../tanya-jawab/TJ-0022.md)
 - [Pembangunan gedung bertahap (lantai 1 lalu lantai 2) dengan Penyedia yang sama: metode pemilihannya](../tanya-jawab/TJ-0879.md)
 - [Pembayaran jasa konsultansi perencanaan ditolak karena BAST bertanggal satu hari setelah Kontrak berakhir](../tanya-jawab/TJ-0484.md)

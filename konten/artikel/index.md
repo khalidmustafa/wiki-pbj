@@ -45,6 +45,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 - [Kerja Sama Operasi](./kerja-sama-operasi.md)
 - [Kerugian Negara/Daerah dalam Pengadaan Barang/Jasa](./kerugian-negara-daerah-dalam-pengadaan.md)
 - [Klarifikasi dan Negosiasi Teknis dan Harga](./klarifikasi-dan-negosiasi-teknis-dan-harga.md)
+- [Konflik Kepentingan dalam Pengadaan Barang/Jasa](./konflik-kepentingan-dalam-pengadaan-barang-jasa.md)
 - [Kontrak Kritis](./kontrak-kritis.md)
 - [Kontrak Tahun Jamak](./kontrak-tahun-jamak.md)
 - [Kualifikasi Penyedia](./kualifikasi-penyedia.md)

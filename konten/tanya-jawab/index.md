@@ -2,7 +2,7 @@
 title: Tanya jawab
 ---
 
-Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 776. Satu tanya jawab dapat muncul di lebih dari satu kategori.
+Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 777. Satu tanya jawab dapat muncul di lebih dari satu kategori.
 
 **Kategori:** [Asas dan Kebijakan](#asas-dan-kebijakan) · [Pelaku PBJ](#pelaku-pbj) · [Perencanaan](#perencanaan) · [Persiapan Pengadaan](#persiapan-pengadaan) · [Pemilihan Penyedia](#pemilihan-penyedia) · [E-purchasing dan Katalog](#e-purchasing-dan-katalog) · [Swakelola](#swakelola) · [Kontrak](#kontrak) · [Pelaksanaan dan Serah Terima](#pelaksanaan-dan-serah-terima) · [Pembayaran dan Jaminan](#pembayaran-dan-jaminan) · [Sanksi dan Pengawasan](#sanksi-dan-pengawasan) · [Usaha Kecil dan Produk Dalam Negeri](#usaha-kecil-dan-produk-dalam-negeri)
 
@@ -1133,6 +1133,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [PBJ di Papua dengan penyedia non-OAP: tetap kekhususan Papua, dan kewajiban kerja sama operasi/subkontrak dengan OAP bila OAP di bidang yang sama tidak ada](./TJ-0822.md)
 - [Pekerjaan konstruksi selesai 100% sebelum masa Kontrak berakhir: serah terima dan perlukah adendum Kontrak konsultan pengawas](./TJ-0811.md)
 - [Pekerjaan tambah atas perintah lisan PPK](./TJ-0093.md)
+- [Pekerjaan tertinggal 18%: dibayar 100% dengan garansi bank?](./TJ-0199.md)
 - [Pekerjaan tetap tidak selesai setelah kesempatan 50 hari, dan adendum belum dibuat sebelum waktunya lewat](./TJ-0022.md)
 - [Pembangunan gedung bertahap (lantai 1 lalu lantai 2) dengan Penyedia yang sama: metode pemilihannya](./TJ-0879.md)
 - [Pembayaran jasa konsultansi perencanaan ditolak karena BAST bertanggal satu hari setelah Kontrak berakhir](./TJ-0484.md)
@@ -1325,6 +1326,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Pajak atas belanja cabang olahraga dari dana hibah KONI untuk keperluan atlet](./TJ-0362.md)
 - [Pekerjaan (candi) sudah diserahterimakan sebagian lalu diperiksa APH dan ditemukan kerugian: dapatkah kerugian itu dipotongkan pada pembayaran akhir](./TJ-0515.md)
 - [Pekerjaan tambah atas perintah lisan PPK](./TJ-0093.md)
+- [Pekerjaan tertinggal 18%: dibayar 100% dengan garansi bank?](./TJ-0199.md)
 - [Pembayaran jasa konsultansi perencanaan ditolak karena BAST bertanggal satu hari setelah Kontrak berakhir](./TJ-0484.md)
 - [Pembayaran konsultan pengawas Kontrak waktu penugasan ketika Kontrak pelaksana konstruksi diputus](./TJ-0693.md)
 - [Pembayaran konsultan perencana saat konstruksi dihentikan](./TJ-0107.md)

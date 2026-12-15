@@ -56,6 +56,7 @@ title: 'Kategori: Pembayaran dan Jaminan'
 - [Pajak atas belanja cabang olahraga dari dana hibah KONI untuk keperluan atlet](../tanya-jawab/TJ-0362.md)
 - [Pekerjaan (candi) sudah diserahterimakan sebagian lalu diperiksa APH dan ditemukan kerugian: dapatkah kerugian itu dipotongkan pada pembayaran akhir](../tanya-jawab/TJ-0515.md)
 - [Pekerjaan tambah atas perintah lisan PPK](../tanya-jawab/TJ-0093.md)
+- [Pekerjaan tertinggal 18%: dibayar 100% dengan garansi bank?](../tanya-jawab/TJ-0199.md)
 - [Pembayaran jasa konsultansi perencanaan ditolak karena BAST bertanggal satu hari setelah Kontrak berakhir](../tanya-jawab/TJ-0484.md)
 - [Pembayaran konsultan pengawas Kontrak waktu penugasan ketika Kontrak pelaksana konstruksi diputus](../tanya-jawab/TJ-0693.md)
 - [Pembayaran konsultan perencana saat konstruksi dihentikan](../tanya-jawab/TJ-0107.md)
