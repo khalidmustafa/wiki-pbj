@@ -216,6 +216,7 @@ plugins:
         KMP: https://kmp.co.id
         Lisensi CC BY 4.0: https://wiki.pengadaan.id/lisensi
         Penafian: https://wiki.pengadaan.id/penafian
+        Privasi: https://wiki.pengadaan.id/privasi
         Usulkan perbaikan: https://wiki.pengadaan.id/usulkan-perbaikan
     layout:
       position: footer
