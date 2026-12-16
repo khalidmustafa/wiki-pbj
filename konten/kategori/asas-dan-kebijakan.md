@@ -11,6 +11,7 @@ title: 'Kategori: Asas dan Kebijakan'
 - [Penelitian dalam Pengadaan Barang/Jasa](../artikel/penelitian-dalam-pengadaan-barang-jasa.md)
 - [Pengadaan Barang/Jasa pada BLU dan BLUD](../artikel/pengadaan-barang-jasa-pada-blu-dan-blud.md)
 - [Pengadaan Barang/Jasa yang Dikecualikan](../artikel/pengadaan-barang-jasa-yang-dikecualikan.md)
+- [Pengadaan Berkelanjutan](../artikel/pengadaan-berkelanjutan.md)
 - [Sistem Pengadaan Secara Elektronik](../artikel/sistem-pengadaan-secara-elektronik.md)
 - [Tujuan, Kebijakan, dan Prinsip Pengadaan Barang/Jasa](../artikel/tujuan-kebijakan-dan-prinsip-pengadaan.md)
 

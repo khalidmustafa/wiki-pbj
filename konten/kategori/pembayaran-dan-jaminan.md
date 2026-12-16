@@ -83,7 +83,6 @@ title: 'Kategori: Pembayaran dan Jaminan'
 - [Satu item barang dalam Kontrak tidak dapat diadakan penyedia: dasar perhitungan denda dan pembayaran barang lain yang sudah diterima](../tanya-jawab/TJ-0802.md)
 - [Satu Kontrak dibiayai dari dua kegiatan sehingga termin 1 dibayar dengan lebih dari satu SPM](../tanya-jawab/TJ-0658.md)
 - [Serah terima sebagian dan jaminan pemeliharaannya](../tanya-jawab/TJ-0085.md)
-- [Sewa bus melalui katalog elektronik belum terbayar karena kendala sistem padahal perjalanan sudah dilaksanakan: bagaimana menyusun SPJ](../tanya-jawab/TJ-0516.md)
 - [Siapa yang memverifikasi keaslian jaminan uang muka: bendahara atau PPK](../tanya-jawab/TJ-0259.md)
 - [SPJ e-purchasing ditolak bagian keuangan karena barang yang dibeli tidak sesuai rincian DPA: dasar pergeseran anggaran dan perubahan DPA-SKPD](../tanya-jawab/TJ-0454.md)
 - [SPPBJ terbit Agustus 2026 tetapi dana tidak tersedia: bisakah Kontrak ditandatangani dengan anggaran 2027](../tanya-jawab/TJ-0023.md)

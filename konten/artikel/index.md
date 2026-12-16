@@ -86,6 +86,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 - [Pengadaan Barang/Jasa Internasional dan Dana Pinjaman atau Hibah Luar Negeri](./pengadaan-barang-jasa-internasional.md)
 - [Pengadaan Barang/Jasa pada BLU dan BLUD](./pengadaan-barang-jasa-pada-blu-dan-blud.md)
 - [Pengadaan Barang/Jasa yang Dikecualikan](./pengadaan-barang-jasa-yang-dikecualikan.md)
+- [Pengadaan Berkelanjutan](./pengadaan-berkelanjutan.md)
 - [Pengadaan Langsung](./pengadaan-langsung.md)
 - [Pengawasan dan Pengaduan Pengadaan Barang/Jasa](./pengawasan-dan-pengaduan-pengadaan.md)
 - [Pengawasan Pekerjaan Konstruksi](./pengawasan-pekerjaan-konstruksi.md)

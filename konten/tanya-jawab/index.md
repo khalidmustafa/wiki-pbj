@@ -2,7 +2,7 @@
 title: Tanya jawab
 ---
 
-Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 798. Satu tanya jawab dapat muncul di lebih dari satu kategori.
+Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 797. Satu tanya jawab dapat muncul di lebih dari satu kategori.
 
 **Kategori:** [Asas dan Kebijakan](#asas-dan-kebijakan) · [Pelaku PBJ](#pelaku-pbj) · [Perencanaan](#perencanaan) · [Persiapan Pengadaan](#persiapan-pengadaan) · [Pemilihan Penyedia](#pemilihan-penyedia) · [E-purchasing dan Katalog](#e-purchasing-dan-katalog) · [Swakelola](#swakelola) · [Kontrak](#kontrak) · [Pelaksanaan dan Serah Terima](#pelaksanaan-dan-serah-terima) · [Pembayaran dan Jaminan](#pembayaran-dan-jaminan) · [Sanksi dan Pengawasan](#sanksi-dan-pengawasan) · [Usaha Kecil dan Produk Dalam Negeri](#usaha-kecil-dan-produk-dalam-negeri)
 
@@ -1012,7 +1012,6 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Sanksi bagi Penyedia Katalog yang menayangkan produk dengan KBLI/SBU tidak sesuai produk yang dijual](./TJ-0830.md)
 - [Satker madrasah tanpa Pejabat Pengadaan: dokumen pengadaan barang kecil (laptop) sampai Rp50 juta](./TJ-0734.md)
 - [Sejak kapan mini kompetisi berlaku dalam e-purchasing](./TJ-0828.md)
-- [Sewa bus melalui katalog elektronik belum terbayar karena kendala sistem padahal perjalanan sudah dilaksanakan: bagaimana menyusun SPJ](./TJ-0516.md)
 - [Sewa mesin fotokopi Rp1 miliar untuk banyak satuan kerja: bolehkah e-purchasing dengan negosiasi?](./TJ-0401.md)
 - [Siapa yang menandatangani syarat tambahan (surat dukungan izin galian) pada mini kompetisi bahan konstruksi](./TJ-0298.md)
 - [Sisa dana Kontrak pembangunan rumah sakit: adendum untuk menambah AC dan meja kursi kerja](./TJ-0646.md)
@@ -1396,7 +1395,6 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Satu item barang dalam Kontrak tidak dapat diadakan penyedia: dasar perhitungan denda dan pembayaran barang lain yang sudah diterima](./TJ-0802.md)
 - [Satu Kontrak dibiayai dari dua kegiatan sehingga termin 1 dibayar dengan lebih dari satu SPM](./TJ-0658.md)
 - [Serah terima sebagian dan jaminan pemeliharaannya](./TJ-0085.md)
-- [Sewa bus melalui katalog elektronik belum terbayar karena kendala sistem padahal perjalanan sudah dilaksanakan: bagaimana menyusun SPJ](./TJ-0516.md)
 - [Siapa yang memverifikasi keaslian jaminan uang muka: bendahara atau PPK](./TJ-0259.md)
 - [SPJ e-purchasing ditolak bagian keuangan karena barang yang dibeli tidak sesuai rincian DPA: dasar pergeseran anggaran dan perubahan DPA-SKPD](./TJ-0454.md)
 - [SPPBJ terbit Agustus 2026 tetapi dana tidak tersedia: bisakah Kontrak ditandatangani dengan anggaran 2027](./TJ-0023.md)

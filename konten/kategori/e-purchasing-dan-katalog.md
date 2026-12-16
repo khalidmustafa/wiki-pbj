@@ -152,7 +152,6 @@ title: 'Kategori: E-purchasing dan Katalog'
 - [Sanksi bagi Penyedia Katalog yang menayangkan produk dengan KBLI/SBU tidak sesuai produk yang dijual](../tanya-jawab/TJ-0830.md)
 - [Satker madrasah tanpa Pejabat Pengadaan: dokumen pengadaan barang kecil (laptop) sampai Rp50 juta](../tanya-jawab/TJ-0734.md)
 - [Sejak kapan mini kompetisi berlaku dalam e-purchasing](../tanya-jawab/TJ-0828.md)
-- [Sewa bus melalui katalog elektronik belum terbayar karena kendala sistem padahal perjalanan sudah dilaksanakan: bagaimana menyusun SPJ](../tanya-jawab/TJ-0516.md)
 - [Sewa mesin fotokopi Rp1 miliar untuk banyak satuan kerja: bolehkah e-purchasing dengan negosiasi?](../tanya-jawab/TJ-0401.md)
 - [Siapa yang menandatangani syarat tambahan (surat dukungan izin galian) pada mini kompetisi bahan konstruksi](../tanya-jawab/TJ-0298.md)
 - [Sisa dana Kontrak pembangunan rumah sakit: adendum untuk menambah AC dan meja kursi kerja](../tanya-jawab/TJ-0646.md)
