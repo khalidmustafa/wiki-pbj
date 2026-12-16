@@ -91,6 +91,7 @@ title: 'Kategori: Kontrak'
 - [Konsultan pengawas untuk 8 paket konstruksi, hanya 1 paket terlaksana: kelebihan pembayaran dan TGR](../tanya-jawab/TJ-0765.md)
 - [Konsultan perencana sudah selesai dan dibayar sesuai Kontrak, lalu pekerjaan fisik batal karena efisiensi anggaran dan PPK meminta pembayaran dikembalikan: apakah sesuai](../tanya-jawab/TJ-0431.md)
 - [Kontrak harga satuan dengan item satuan LS yang nilainya hanya 50% dari harga aktual: bisakah harganya diadendum](../tanya-jawab/TJ-0562.md)
+- [Kontrak konstruksi diputus karena tidak sesuai spesifikasi dan waktu habis, belum dibayar, lalu bangunannya dilanjutkan Pemda dengan struktur lama: masih adakah hak Penyedia atas pembayaran](../tanya-jawab/TJ-0923.md)
 - [Kontrak konstruksi hasil mini kompetisi dengan DED tidak lengkap: hasil uji CBR tanah dasar di bawah asumsi desain, Penyedia diminta mengerjakan beton tanpa perbaikan tanah dasar](../tanya-jawab/TJ-0568.md)
 - [Kontrak konsultan pengawas berakhir sebelum pekerjaan konstruksi selesai](../tanya-jawab/TJ-0257.md)
 - [Kontrak payung makan minum pasien rumah sakit berakhir 31 Desember: langkah pengadaan untuk tahun berikutnya](../tanya-jawab/TJ-0895.md)

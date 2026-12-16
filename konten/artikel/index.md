@@ -6,6 +6,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 
 ## A
 
+- [Afirmasi Pelaku Usaha Lokal](./afirmasi-pelaku-usaha-lokal.md)
 - [Agen Pengadaan](./agen-pengadaan.md)
 
 ## B

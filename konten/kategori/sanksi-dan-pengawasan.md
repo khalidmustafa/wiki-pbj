@@ -15,6 +15,7 @@ title: 'Kategori: Sanksi dan Pengawasan'
 
 ## Tanya jawab
 
+- [Anomali fitur e-Audit Katalog Elektronik (perubahan harga, transaksi berulang, produk baru tayang, kecepatan persetujuan, kesamaan alamat IP): ketentuan apa yang diuji APIP](../tanya-jawab/TJ-0922.md)
 - [Apakah adendum perpanjangan waktu satu kesatuan dengan Kontrak, dan apakah berlaku denda keterlambatan](../tanya-jawab/TJ-0306.md)
 - [Apakah adendum yang melewati tahun anggaran tetap tidak dikenai denda](../tanya-jawab/TJ-0321.md)
 - [Apakah APH dapat memproses kontraktor yang tidak melaksanakan pemeliharaan sehingga FHO tidak dilaksanakan](../tanya-jawab/TJ-0246.md)
@@ -28,6 +29,7 @@ title: 'Kategori: Sanksi dan Pengawasan'
 - [Bagaimana mengetahui indikasi kecurangan bila pemenang tender hanya menurunkan harga 1–2% dari HPS](../tanya-jawab/TJ-0611.md)
 - [Bagaimana mengetahui pinjam bendera atau perusahaan yang memakai nama orang terdekat dalam akta](../tanya-jawab/TJ-0615.md)
 - [Bangunan konstruksi sudah selesai dan diresmikan tetapi tidak dimanfaatkan (dianggap mangkrak): apakah otomatis pidana](../tanya-jawab/TJ-0357.md)
+- [Barang impor dibeli melalui E-purchasing dengan harga beli riil sekitar 1/7 nilai Kontrak: apakah harga tayang katalog masih dapat kemahalan, adakah tolok ukur keuntungan wajar, dan apa yang perlu digali untuk membuktikan penyimpangan](../tanya-jawab/TJ-0915.md)
 - [Barang tidak ada di katalog elektronik: beli di luar katalog atau pinjam bendera](../tanya-jawab/TJ-0341.md)
 - [Batas fungsi pendampingan ahli pengadaan, ahli hukum kontrak, dan APH dalam PBJ](../tanya-jawab/TJ-0293.md)
 - [Bila diberi kompensasi waktu karena bukan kesalahan Penyedia, apakah tetap didenda untuk hari kompensasi tersebut](../tanya-jawab/TJ-0529.md)
@@ -51,6 +53,7 @@ title: 'Kategori: Sanksi dan Pengawasan'
 - [Kepala subbagian keuangan sebagai PPTK](../tanya-jawab/TJ-0087.md)
 - [Keterlambatan Kontrak konstruksi APBD karena perubahan volume, hujan, dan jalan umum rusak: perpanjangan waktu atau pemberian kesempatan dengan denda](../tanya-jawab/TJ-0845.md)
 - [Keterlibatan Inspektorat pada tahap MC 0](../tanya-jawab/TJ-0177.md)
+- [Konstruksi tahap 2020 sudah PHO dan FHO, lanjutan dibatalkan PPK 2022, BPK 2026 menilai total loss: siapa yang bertanggung jawab dan apakah kontraktor wajib mengembalikan pembayaran](../tanya-jawab/TJ-0913.md)
 - [Konsultan pengawas atau tim teknis tetap wajib mengawasi sesuai spesifikasi walaupun PPK mengatur pelaksanaan](../tanya-jawab/TJ-0687.md)
 - [Konsultan pengawas B yang menandatangani Kontrak, tetapi di lapangan pengawasan dikerjakan konsultan perencana A](../tanya-jawab/TJ-0518.md)
 - [Konsultan pengawas untuk 8 paket konstruksi, hanya 1 paket terlaksana: kelebihan pembayaran dan TGR](../tanya-jawab/TJ-0765.md)

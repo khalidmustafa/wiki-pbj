@@ -4,6 +4,7 @@ title: 'Kategori: Asas dan Kebijakan'
 
 ## Artikel
 
+- [Afirmasi Pelaku Usaha Lokal](../artikel/afirmasi-pelaku-usaha-lokal.md)
 - [Etika Pengadaan](../artikel/etika-pengadaan.md)
 - [Jenis Pengadaan Barang/Jasa](../artikel/jenis-pengadaan-barang-jasa.md)
 - [Konflik Kepentingan dalam Pengadaan Barang/Jasa](../artikel/konflik-kepentingan-dalam-pengadaan-barang-jasa.md)
@@ -16,6 +17,7 @@ title: 'Kategori: Asas dan Kebijakan'
 ## Tanya jawab
 
 - [Adendum Kontrak berbasis diskon atas harga yang ditetapkan pemerintah setelah harga itu tidak ditetapkan lagi, dan penerapannya di BUMN/BUMD](../tanya-jawab/TJ-0318.md)
+- [Anomali fitur e-Audit Katalog Elektronik (perubahan harga, transaksi berulang, produk baru tayang, kecepatan persetujuan, kesamaan alamat IP): ketentuan apa yang diuji APIP](../tanya-jawab/TJ-0922.md)
 - [Apa yang dibahas dalam rapat persiapan (PCM) dan apa inti RMPK](../tanya-jawab/TJ-0021.md)
 - [Apakah afirmasi pelaku usaha lokal SE Kepala LKPP 3/2026 dikecualikan untuk Jasa Lainnya (KJPP/appraisal)](../tanya-jawab/TJ-0242.md)
 - [Apakah BLU/BLUD tetap wajib menggunakan produk dalam negeri dan produk usaha mikro, usaha kecil, dan koperasi walaupun pengadaannya dikecualikan](../tanya-jawab/TJ-0855.md)
@@ -29,6 +31,7 @@ title: 'Kategori: Asas dan Kebijakan'
 - [Bagaimana menindaklanjuti peserta dengan IP address yang sama?](../tanya-jawab/TJ-0391.md)
 - [BLU/BLUD belum memiliki peraturan pengadaan barang/jasa sendiri: aturan apa yang dipakai](../tanya-jawab/TJ-0854.md)
 - [BLU/BLUD yang memakai peraturan pengadaan sendiri: apakah tetap wajib mengumumkan RUP di SIRUP dan menyampaikan data kontrak di SPSE](../tanya-jawab/TJ-0856.md)
+- [BLUD RSUD: ke mana berkoordinasi untuk kajian jenjang nilai pengadaan dan pendampingan tenaga ahli](../tanya-jawab/TJ-0927.md)
 - [Bolehkah CV yang sama ditunjuk sebagai konsultan perencana dan pengawas dengan tenaga ahli berbeda, dan apakah itu pinjam bendera](../tanya-jawab/TJ-0470.md)
 - [Bolehkah pengadaan BLUD yang dananya dari APBD memakai peraturan pengadaan BLUD berdasarkan kajian internal](../tanya-jawab/TJ-0858.md)
 - [Bolehkah peraturan pimpinan BLU/BLUD menetapkan batas nilai metode pemilihan dan kriteria penunjukan langsung yang berbeda dari Perpres](../tanya-jawab/TJ-0857.md)
