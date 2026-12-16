@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Menyusun folder content/ untuk Quartz dari:
 #   konten/     isi hasil ekspor otomatis dari repository KMP (jangan disunting di sini)
-#   halaman/    halaman situs (beranda, penafian, usulan perbaikan)
+#   halaman/    halaman situs (beranda, penafian, privasi, usulan perbaikan)
 #   LISENSI.md  teks lisensi hasil ekspor, ditayangkan sebagai /lisensi
 set -euo pipefail
 cd "$(dirname "$0")/.."
