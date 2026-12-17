@@ -8,6 +8,7 @@ title: 'Kategori: Kontrak'
 - [Denda Keterlambatan](../artikel/denda-keterlambatan.md)
 - [Jenis Kontrak](../artikel/jenis-kontrak.md)
 - [Keadaan Kahar](../artikel/keadaan-kahar.md)
+- [Kontrak Payung](../artikel/kontrak-payung.md)
 - [Kontrak Tahun Jamak](../artikel/kontrak-tahun-jamak.md)
 - [Pejabat Pembuat Komitmen](../artikel/pejabat-pembuat-komitmen.md)
 - [Pekerjaan Konstruksi Terintegrasi Rancang dan Bangun](../artikel/pekerjaan-konstruksi-terintegrasi-rancang-dan-bangun.md)

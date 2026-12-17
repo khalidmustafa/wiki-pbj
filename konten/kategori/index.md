@@ -9,7 +9,7 @@ title: Kategori
 - [Pemilihan Penyedia](./pemilihan-penyedia.md) (34 artikel, 271 tanya jawab)
 - [E-purchasing dan Katalog](./e-purchasing-dan-katalog.md) (4 artikel, 155 tanya jawab)
 - [Swakelola](./swakelola.md) (2 artikel, 39 tanya jawab)
-- [Kontrak](./kontrak.md) (17 artikel, 156 tanya jawab)
+- [Kontrak](./kontrak.md) (18 artikel, 156 tanya jawab)
 - [Pelaksanaan dan Serah Terima](./pelaksanaan-dan-serah-terima.md) (9 artikel, 91 tanya jawab)
 - [Pembayaran dan Jaminan](./pembayaran-dan-jaminan.md) (5 artikel, 87 tanya jawab)
 - [Sanksi dan Pengawasan](./sanksi-dan-pengawasan.md) (8 artikel, 96 tanya jawab)
