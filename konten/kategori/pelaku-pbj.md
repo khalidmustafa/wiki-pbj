@@ -16,6 +16,7 @@ title: 'Kategori: Pelaku PBJ'
 - [Pengadaan Barang/Jasa pada BLU dan BLUD](../artikel/pengadaan-barang-jasa-pada-blu-dan-blud.md)
 - [Pengguna Anggaran dan Kuasa Pengguna Anggaran](../artikel/pengguna-anggaran-dan-kuasa-pengguna-anggaran.md)
 - [Penyedia Barang/Jasa Pemerintah](../artikel/penyedia-barang-jasa-pemerintah.md)
+- [Sertifikasi Kompetensi Pengadaan Barang/Jasa](../artikel/sertifikasi-kompetensi-pengadaan-barang-jasa.md)
 - [Sumber Daya Manusia Pengadaan Barang/Jasa](../artikel/sumber-daya-manusia-pengadaan-barang-jasa.md)
 - [Tim Teknis, Tim Ahli, dan Tim Pendukung](../artikel/tim-teknis-tim-ahli-dan-tim-pendukung.md)
 - [Unit Kerja Pengadaan Barang/Jasa](../artikel/unit-kerja-pengadaan-barang-jasa.md)

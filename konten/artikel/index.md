@@ -119,6 +119,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 - [Sejarah Regulasi Pengadaan Barang/Jasa Pemerintah](./sejarah-regulasi-pengadaan-barang-jasa-pemerintah.md)
 - [Seleksi](./seleksi.md)
 - [Serah Terima Hasil Pekerjaan](./serah-terima-hasil-pekerjaan.md)
+- [Sertifikasi Kompetensi Pengadaan Barang/Jasa](./sertifikasi-kompetensi-pengadaan-barang-jasa.md)
 - [Sisa Kemampuan Paket dan Kemampuan Dasar](./sisa-kemampuan-paket-dan-kemampuan-dasar.md)
 - [Sistem Pengadaan Secara Elektronik](./sistem-pengadaan-secara-elektronik.md)
 - [Spesifikasi Teknis dan Kerangka Acuan Kerja](./spesifikasi-teknis-dan-kerangka-acuan-kerja.md)
