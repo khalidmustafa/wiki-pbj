@@ -2,7 +2,7 @@
 title: Tanya jawab
 ---
 
-Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 797. Satu tanya jawab dapat muncul di lebih dari satu kategori.
+Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 813. Satu tanya jawab dapat muncul di lebih dari satu kategori.
 
 **Kategori:** [Asas dan Kebijakan](#asas-dan-kebijakan) · [Pelaku PBJ](#pelaku-pbj) · [Perencanaan](#perencanaan) · [Persiapan Pengadaan](#persiapan-pengadaan) · [Pemilihan Penyedia](#pemilihan-penyedia) · [E-purchasing dan Katalog](#e-purchasing-dan-katalog) · [Swakelola](#swakelola) · [Kontrak](#kontrak) · [Pelaksanaan dan Serah Terima](#pelaksanaan-dan-serah-terima) · [Pembayaran dan Jaminan](#pembayaran-dan-jaminan) · [Sanksi dan Pengawasan](#sanksi-dan-pengawasan) · [Usaha Kecil dan Produk Dalam Negeri](#usaha-kecil-dan-produk-dalam-negeri)
 
@@ -363,6 +363,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Dua paket laptop (masing-masing 1 unit, di bawah Rp50 juta) tercantum e-purchasing di SiRUP: bolehkah dieksekusi dengan Pengadaan Langsung](./TJ-0838.md)
 - [E-purchasing dengan anggaran tahun jamak dalam satu kali pesanan (satu Surat Pesanan)](./TJ-0917.md)
 - [E-purchasing komputer dengan spesifikasi di atas DPA karena spesifikasi DPA tidak tersedia, harga tayang di atas DPA tetapi dapat dinegosiasi](./TJ-0684.md)
+- [E-purchasing laptop di atas Rp300 miliar dengan anggaran 2026 diklik pertengahan Desember 2026 dan durasi 120 hari sampai 2027: masuk akal atau penipuan?](./TJ-0930.md)
 - [E-purchasing pekerjaan konstruksi: pemilihan Penyedia Desember 2026, surat pesanan Januari 2027 (semacam tender dini)](./TJ-0764.md)
 - [Film promosi wisata daerah melalui Swakelola tipe III kepada ormas yang dimasuki calon pelaksana pilihan kepala daerah, di luar Renja dan KUA-PPAS, dengan SPJ tidak sesuai penerimaan riil: bagian mana yang berpotensi pidana](./TJ-0848.md)
 - [Hanggar pesawat milik daerah diminati dua operator penerbangan padahal hanya muat satu: cara menentukan pemakainya](./TJ-0759.md)
@@ -410,6 +411,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Pemberian kesempatan lewat akhir tahun anggaran ketika progres belum 75%, meskipun Penyedia bersedia dikenai denda](./TJ-0763.md)
 - [Pembuatan kanopi Rp32 juta: harga pasar di atas SSH, bolehkah memakai harga pemborong, dan dokumen persiapan yang diperlukan](./TJ-0715.md)
 - [Pemeliharaan dan pengembangan aplikasi dalam satu paket, dan apakah HPS-nya dihitung persentase dari nilai aplikasi](./TJ-0893.md)
+- [Pemeliharaan rutin gedung kantor yang kerusakannya belum diketahui (Rp5–10 juta per kerusakan), OPD tidak mampu swakelola: bolehkah melalui Penyedia tanpa paket pengadaan](./TJ-0934.md)
 - [Pengadaan AC central disatukan dalam satu paket dengan pekerjaan konstruksi](./TJ-0892.md)
 - [Pengadaan alat dan bahan di atas Rp100 juta dari beberapa toko karena barang tidak tersedia di satu penyedia](./TJ-0796.md)
 - [Pengadaan barang ekstrakomptabel: apakah wajib melalui e-purchasing](./TJ-0805.md)
@@ -427,6 +429,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [PPK pada APBD dirangkap PA/KPA dan tidak ada honor PPK dalam Perpres 72/2025: bagaimana bila PPK dari luar OPD atau fungsional PBJ](./TJ-0579.md)
 - [PPK perencanaan berbeda dengan PPK pelaksanaan fisik](./TJ-0157.md)
 - [PPK sudah ditetapkan tetapi belum memiliki Sertifikat Kompetensi PPK (hanya sertifikat pelatihan) saat input RUP di SIRUP](./TJ-0331.md)
+- [PPK tidak menyusun perencanaan pengadaan dan langsung input di SIRUP; tidak ada klausul 'menyusun RUP' dan tidak ada penetapan RUP di SIRUP: apakah peran PA/KPA menetapkan RUP terlewat](./TJ-0931.md)
 - [PPK yang ditetapkan KPA: apakah harus pejabat satu tingkat di bawahnya](./TJ-0756.md)
 - [PPK yang sudah menerima honorarium pengelola keuangan: bolehkah dibayar honor kegiatan](./TJ-0566.md)
 - [RUP baru diumumkan menjelang tender: melanggar atau tidak, dan adakah sanksinya](./TJ-0348.md)
@@ -467,6 +470,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Apakah pekerjaan dudukan dan rumah trafo disatukan dengan pengadaan tambah daya PLN atau dipisah](./TJ-0297.md)
 - [Apakah pembangunan MCK boleh tanpa konsultan perencana dan pengawas karena tidak ada anggaran](./TJ-0606.md)
 - [Apakah pemeriksa eksternal seperti BPK berwenang menyatakan HPS terlalu tinggi atau terdapat mark up harga pada HPS](./TJ-0493.md)
+- [Apakah pengadaan jasa konsultansi harus memakai HPS](./TJ-0946.md)
 - [Apakah pengadaan tenaga kebersihan setahun yang direncanakan, dilaksanakan, dan diawasi pemerintah termasuk Swakelola Tipe I](./TJ-0614.md)
 - [Apakah rincian HPS rahasia juga bagi pihak internal, atau hanya bagi Penyedia](./TJ-0745.md)
 - [Apakah satu BUJK boleh memiliki SBU K1, K2, dan K3 sekaligus](./TJ-0679.md)
@@ -519,8 +523,10 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Kelanjutan Kontrak alih daya satpam dan pengemudi di atas Rp200 juta: apakah PPK yang melaksanakan pemilihan](./TJ-0801.md)
 - [Kerahasiaan HPS pada e-purchasing dan mini kompetisi](./TJ-0260.md)
 - [Kesalahan persyaratan teknis dokumen mini kompetisi diketahui PPK setelah Kontrak ditandatangani](./TJ-0829.md)
+- [Ketentuan over dimension over loading (ODOL) pada mobilisasi dan demobilisasi: dicantumkan di KAK/spesifikasi PPK atau di dokumen pemilihan](./TJ-0944.md)
 - [Keuntungan Penyedia dalam HPS dan besaran persentasenya](./TJ-0696.md)
 - [Klarifikasi bukti sewa peralatan utama yang tidak atas nama pemberi sewa tanpa mengubah substansi penawaran](./TJ-0225.md)
+- [Klausul MDP peralatan utama dan peralatan cadangan: cara Pokja mengetahui peralatan utama bila format daftar peralatan masih format lama](./TJ-0933.md)
 - [Kompensasi PKWT dalam HPS jasa alih daya (mini kompetisi): bolehkah, dan apa yang dilakukan Pokja setelah ada temuan Itjen](./TJ-0889.md)
 - [Konstruksi tahap 2020 sudah PHO dan FHO, lanjutan dibatalkan PPK 2022, BPK 2026 menilai total loss: siapa yang bertanggung jawab dan apakah kontraktor wajib mengembalikan pembayaran](./TJ-0913.md)
 - [Konsultan pengawas atau tim teknis tetap wajib mengawasi sesuai spesifikasi walaupun PPK mengatur pelaksanaan](./TJ-0687.md)
@@ -558,6 +564,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Pemegang sertifikat PPK Tipe C sebagai PPK paket konstruksi Tipe B setelah kelonggaran Keputusan Deputi III LKPP 8/2025 berakhir](./TJ-0902.md)
 - [Pemeliharaan dan pengembangan aplikasi dalam satu paket, dan apakah HPS-nya dihitung persentase dari nilai aplikasi](./TJ-0893.md)
 - [Pemeliharaan gedung kantor satker APBN: termasuk pekerjaan konstruksi, dan pengawasan bila tidak ada anggaran konsultan pengawas maupun personel teknis](./TJ-0814.md)
+- [Pemeliharaan rutin gedung kantor yang kerusakannya belum diketahui (Rp5–10 juta per kerusakan), OPD tidak mampu swakelola: bolehkah melalui Penyedia tanpa paket pengadaan](./TJ-0934.md)
 - [Pemenang menawarkan peralatan dengan surat dukungan pihak A, tetapi di lapangan memakai alat berat milik Pemkab: apa konsekuensinya](./TJ-0329.md)
 - [Penambahan dana dan waktu pelaksanaan saat Kontrak berjalan: cukup adendum KAK/spesifikasi teknis atau wajib adendum Kontrak](./TJ-0332.md)
 - [Penawaran jauh di bawah HPS pada tender barang harga terendah: bolehkah Pokja menggugurkan karena mutu produk lain lebih baik](./TJ-0271.md)
@@ -574,6 +581,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Penyusunan dan penetapan HPS oleh PPTK](./TJ-0122.md)
 - [Peralatan utama yang sudah disepakati sesuai kualifikasi ternyata tidak digunakan Penyedia di lapangan](./TJ-0575.md)
 - [Petugas pemadam kebakaran pemerintah daerah dipekerjakan melalui Penyedia jasa alih daya (outsourcing): saran](./TJ-0584.md)
+- [PHO sumur bor yang terpasang sesuai Kontrak tetapi listriknya tegangan drop karena jarak ke jaringan PLN, dengan genset sementara dari Penyedia](./TJ-0929.md)
 - [Pokja Pemilihan menyusun HPS atas penugasan PPK: HPS tugas PPK, Pokja mereviu HPS](./TJ-0627.md)
 - [PPK pengganti mengubah spesifikasi barang e-katalog dari perencanaan PPK lama, user menolak saat serah terima: siapa penanggung jawab](./TJ-0722.md)
 - [Produk ber-TKDN di katalog tidak sesuai kebutuhan dan lebih mahal dari produk tanpa TKDN](./TJ-0230.md)
@@ -710,10 +718,12 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Kalah mini kompetisi karena Pokja menilai harga penawaran lebih tinggi, padahal harga penawaran sama dengan harga tayang: apa yang dapat dilakukan](./TJ-0444.md)
 - [Kekeliruan pada berita acara reviu dokumen persiapan ditemukan setelah berita acara hasil pemilihan terbit](./TJ-0791.md)
 - [Kepala dinas sebagai sumber modal dan pengendali perusahaan yang tidak tercantum di akta](./TJ-0635.md)
+- [Kertas kerja evaluasi diunggah lewat menu Berita Acara Lainnya di SPSE?](./TJ-0947.md)
 - [Keterangan PPK yang bertentangan tentang kinerja Penyedia](./TJ-0058.md)
 - [Kewajiban data pemilik manfaat pada seleksi dan non-tender jasa konsultansi badan usaha](./TJ-0190.md)
 - [Klarifikasi bukti sewa peralatan utama yang tidak atas nama pemberi sewa tanpa mengubah substansi penawaran](./TJ-0225.md)
 - [Klarifikasi ke PPK paket lain tentang personel yang diusulkan](./TJ-0064.md)
+- [Klausul MDP peralatan utama dan peralatan cadangan: cara Pokja mengetahui peralatan utama bila format daftar peralatan masih format lama](./TJ-0933.md)
 - [Konsultan pengawas B yang menandatangani Kontrak, tetapi di lapangan pengawasan dikerjakan konsultan perencana A](./TJ-0518.md)
 - [KSO jasa konsultansi antara badan usaha menengah dan badan usaha kecil yang direkturnya orang yang sama](./TJ-0284.md)
 - [KSO jasa konsultansi berdana pinjaman Bank Dunia: anggota KSO tidak ikut bekerja dan seluruh operasional serta permodalan dijalankan lead firm, apakah melanggar hukum](./TJ-0442.md)
@@ -804,6 +814,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Penyedia barang (elektronik, obat) tidak ada di kabupaten, adanya di kota lain atau ibu kota provinsi](./TJ-0223.md)
 - [Penyedia berasal dari lokasi pekerjaan, tetapi NIB-nya berdomisili di provinsi lain. Apakah termasuk lokal?](./TJ-0379.md)
 - [Penyedia Pengadaan Langsung di bawah Rp200 juta berkinerja dan bersikap buruk: setelah tidak dipilih lagi, masih bisakah dipilih di instansi lain](./TJ-0591.md)
+- [Penyedia tanpa modal yang mengandalkan uang muka: memutuskan uang muka tidak diberikan sebelum tender, dan larangan mengubah ketentuan uang muka setelah pemilihan](./TJ-0932.md)
 - [Penyedia tidak melengkapi syarat dalam dokumen kompetisi format lama](./TJ-0211.md)
 - [Penyedia yang beberapa kali pernah dikenai sanksi daftar hitam tetapi sanksinya sudah tidak tayang: mekanisme pengendalian agar tidak lolos](./TJ-0793.md)
 - [Peralatan sudah didatangkan dan bekerja ketika tender masih berproses dan pemenang belum ditetapkan: bolehkah](./TJ-0539.md)
@@ -918,6 +929,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [E-purchasing jasa lainnya dengan negosiasi harga (angkutan perintis bersubsidi) tidak wajib afirmasi lokal (FAQ Kring 27 November 2026)](./TJ-0705.md)
 - [E-purchasing jasa penyelenggaraan acara yang tayang di kategori akomodasi](./TJ-0674.md)
 - [E-purchasing komputer dengan spesifikasi di atas DPA karena spesifikasi DPA tidak tersedia, harga tayang di atas DPA tetapi dapat dinegosiasi](./TJ-0684.md)
+- [E-purchasing laptop di atas Rp300 miliar dengan anggaran 2026 diklik pertengahan Desember 2026 dan durasi 120 hari sampai 2027: masuk akal atau penipuan?](./TJ-0930.md)
 - [E-purchasing makan minum: memilih negosiasi harga, bukan mini kompetisi, karena ada surat edaran kepala daerah untuk mengutamakan penyedia katalog lokal](./TJ-0761.md)
 - [E-purchasing obat di atas Rp200 juta: wajib mini kompetisi atau boleh langsung negosiasi dengan penyedia termurah dan TKDN tertinggi](./TJ-0334.md)
 - [E-purchasing obat di Katalog Elektronik: perlukah membandingkan harga dengan harga di luar katalog](./TJ-0870.md)
@@ -1024,6 +1036,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Surat Pesanan, kontrak, dan SPM uang muka e-purchasing sudah terbit, tetapi kepala dinas baru menyatakan kegiatannya tidak ada: mengapa bisa berproses di e-katalog](./TJ-0735.md)
 - [Swakelola tipe I: bolehkah memakai e-purchasing atau menyerahkan pekerjaan berbobot tertinggi (pekerjaan mayor) kepada Penyedia](./TJ-0593.md)
 - [Transaksi e-purchasing kedua untuk tambahan jam sewa alat berat oleh Pejabat Pengadaan: pemecahan paket atau tidak](./TJ-0847.md)
+- [UMKM ingin menjadi reseller laptop dan komputer di Katalog Elektronik tetapi sulit mendapat penunjukan pemegang merek: bagaimana aturannya](./TJ-0940.md)
 - [USG dengan merek pilihan dokter yang di katalog hanya ditayangkan pemilik merek: termasuk praktik bisnis yang sudah mapan sehingga e-purchasing dapat dinegosiasi PPK?](./TJ-0509.md)
 - [Wajarkah evaluasi mini kompetisi 37 hari, dan bolehkah pekerjaan dikerjakan sebelum Kontrak (surat pesanan) ditandatangani](./TJ-0524.md)
 
@@ -1062,6 +1075,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Swakelola tipe I: bolehkah memakai e-purchasing atau menyerahkan pekerjaan berbobot tertinggi (pekerjaan mayor) kepada Penyedia](./TJ-0593.md)
 - [Swakelola tipe II dengan BLU/BLUD sebagai pelaksana: pengadaan barang/jasa di dalamnya memakai aturan siapa](./TJ-0860.md)
 - [Swakelola tipe II oleh perguruan tinggi negeri: syarat, batas nilai, dan pertanggungjawaban](./TJ-0231.md)
+- [Swakelola tipe III: calon pelaksana diundang langsung oleh PPK atau mengajukan permohonan lalu diseleksi Tim Persiapan dan PPK](./TJ-0945.md)
 - [Swakelola tipe IV dengan Kontrak November 2026 selama 120 hari sehingga selesai Maret 2027: adakah aturan tahun jamak dan amankah pelaksanaan fisik melewati tahun anggaran](./TJ-0512.md)
 - [Swakelola tipe IV: bila KPA menerbitkan SK penetapan per individu, apakah termasuk Kelompok Masyarakat](./TJ-0527.md)
 - [Tanggung jawab atas hasil pekerjaan Swakelola tipe IV (contoh pembangunan gudang)](./TJ-0279.md)
@@ -1074,6 +1088,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Adendum Kontrak berbasis diskon atas harga yang ditetapkan pemerintah setelah harga itu tidak ditetapkan lagi, dan penerapannya di BUMN/BUMD](./TJ-0318.md)
 - [Adendum Kontrak bila item pekerjaan di RAB tidak sesuai dengan kondisi di lapangan](./TJ-0267.md)
 - [Adendum Kontrak tenaga alih daya (outsourcing): menambah personel dari 320 menjadi 360 orang](./TJ-0546.md)
+- [Adendum perpanjangan waktu karena kelangkaan pasokan dan stok di lapangan: bolehkah, dan apa syaratnya](./TJ-0941.md)
 - [Adendum volume Surat Pesanan setelah BAST](./TJ-0632.md)
 - [Adendum waktu karena keadaan kahar](./TJ-0161.md)
 - [Adendum yang mengharuskan justifikasi teknis: di aturan apa dan pasal berapa](./TJ-0533.md)
@@ -1121,6 +1136,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Format SPK tenaga ahli dan tenaga pendukung perorangan dalam pengadaan keadaan darurat (di bawah Rp100 juta) dan lampiran data dukungnya](./TJ-0834.md)
 - [Format surat perjanjian setelah Peraturan LKPP 12/2021 dicabut: acuan yang dipakai](./TJ-0876.md)
 - [Isian "telah terima dari" pada kuitansi pembayaran LS: Bendahara Pengeluaran, PA/KPA, atau PPK](./TJ-0668.md)
+- [Item pekerjaan pemeliharaan MCK tidak dilaksanakan saat PHO setelah masa kesempatan berakhir: adendum CCO bertanggal mundur atau final quantity (adendum final)](./TJ-0938.md)
 - [Jalan rigid beton 2025: pekerjaan tidak dikerjakan di ruas yang tayang (276 m), penyedia mengklaim ruas lain usulan kades (451 m) sebagai pekerjaan Kontrak tanpa adendum](./TJ-0536.md)
 - [Jasa tenaga kerja masyarakat untuk kegiatan rehabilitasi hutan dan lahan di atas Rp200 juta: SPK atau Kontrak dengan masyarakat](./TJ-0795.md)
 - [Kapan suatu pekerjaan harus memakai Kontrak dan kenapa](./TJ-0576.md)
@@ -1141,6 +1157,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Kontrak konstruksi diputus karena tidak sesuai spesifikasi dan waktu habis, belum dibayar, lalu bangunannya dilanjutkan Pemda dengan struktur lama: masih adakah hak Penyedia atas pembayaran](./TJ-0923.md)
 - [Kontrak konstruksi hasil mini kompetisi dengan DED tidak lengkap: hasil uji CBR tanah dasar di bawah asumsi desain, Penyedia diminta mengerjakan beton tanpa perbaikan tanah dasar](./TJ-0568.md)
 - [Kontrak konsultan pengawas berakhir sebelum pekerjaan konstruksi selesai](./TJ-0257.md)
+- [Kontrak lumsum tender barang baru 75% saat masa pemberian kesempatan berakhir: dibayar 75% lewat adendum menjadi harga satuan, tidak dibayar, atau bagaimana](./TJ-0943.md)
 - [Kontrak payung makan minum pasien rumah sakit berakhir 31 Desember: langkah pengadaan untuk tahun berikutnya](./TJ-0895.md)
 - [Kriteria perubahan Kontrak (adendum) menurut aturan PBJ](./TJ-0605.md)
 - [KSO jasa konsultansi berdana pinjaman Bank Dunia: anggota KSO tidak ikut bekerja dan seluruh operasional serta permodalan dijalankan lead firm, apakah melanggar hukum](./TJ-0442.md)
@@ -1176,6 +1193,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Pembelian barang bernilai di bawah Rp10 juta: apakah perlu nota pesanan](./TJ-0535.md)
 - [Pembelian langganan aplikasi secara online (AI, ChatGPT, atau sejenisnya): apakah cukup dengan bukti pembayaran online, dan bagaimana pertanggungjawabannya](./TJ-0443.md)
 - [Pemberian kesempatan pekerjaan konstruksi harus tertulis dalam adendum](./TJ-0185.md)
+- [Pemeliharaan rutin gedung kantor yang kerusakannya belum diketahui (Rp5–10 juta per kerusakan), OPD tidak mampu swakelola: bolehkah melalui Penyedia tanpa paket pengadaan](./TJ-0934.md)
 - [Pemenang menawarkan peralatan dengan surat dukungan pihak A, tetapi di lapangan memakai alat berat milik Pemkab: apa konsekuensinya](./TJ-0329.md)
 - [Pemenang tender mengganti direktur (masuk sebagai wakil direktur melalui akta notaris) dan mengganti nomor rekening: bolehkah](./TJ-0538.md)
 - [Pemutusan Kontrak konstruksi karena pekerjaan dialihkan ke pihak lain, permintaan uang muka di luar Kontrak, dan penunjukan pemenang cadangan](./TJ-0301.md)
@@ -1192,6 +1210,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Penggantian personel kontraktor: dievaluasi konsultan supervisi atau diputuskan PPK](./TJ-0482.md)
 - [Penghentian sementara Kontrak konsultansi yang hampir berakhir karena birokrasi pihak ketiga](./TJ-0274.md)
 - [Penyedia sengaja menurunkan mutu pekerjaan karena sejak awal ada indikasi jual beli proyek: bagaimana penanganannya](./TJ-0617.md)
+- [Penyedia tanpa modal yang mengandalkan uang muka: memutuskan uang muka tidak diberikan sebelum tender, dan larangan mengubah ketentuan uang muka setelah pemilihan](./TJ-0932.md)
 - [Penyesuaian harga bahan dalam analisa berdasarkan surat produsen pada rapat persiapan penandatanganan Kontrak](./TJ-0273.md)
 - [Peralatan utama yang sudah disepakati sesuai kualifikasi ternyata tidak digunakan Penyedia di lapangan](./TJ-0575.md)
 - [Perpanjangan masa pelaksanaan yang tidak diajukan Penyedia: perlukah adendum, dan dari kapan denda dihitung](./TJ-0255.md)
@@ -1227,10 +1246,13 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Transaksi e-purchasing kedua untuk tambahan jam sewa alat berat oleh Pejabat Pengadaan: pemecahan paket atau tidak](./TJ-0847.md)
 - [Uang muka 30 persen di rancangan Kontrak tetapi 20 persen di Kontrak yang ditandatangani](./TJ-0698.md)
 - [Uang muka hampir habis: kapan termin ke-1 dapat ditagih, dan apakah termin ke-1 harus menunggu bobot 40 persen](./TJ-0288.md)
+- [Usul klausul rancangan Kontrak: Penyedia menanggung sisa nilai pekerjaan bila Kontrak diputus karena kesalahannya, dan denda dikenakan sejak terjadi keterlambatan tanpa menunggu pemberian kesempatan](./TJ-0935.md)
+- [Waktu pemberian kesempatan berada dalam masa Kontrak, bukan masa pelaksanaan, dan contoh klausul pemberian kesempatan dalam syarat-syarat Kontrak dan adendum](./TJ-0939.md)
 
 ## Pelaksanaan dan Serah Terima
 
 - [Adendum Kontrak tenaga alih daya (outsourcing): menambah personel dari 320 menjadi 360 orang](./TJ-0546.md)
+- [Adendum perpanjangan waktu karena kelangkaan pasokan dan stok di lapangan: bolehkah, dan apa syaratnya](./TJ-0941.md)
 - [Adendum volume Surat Pesanan setelah BAST](./TJ-0632.md)
 - [Adendum yang mengharuskan justifikasi teknis: di aturan apa dan pasal berapa](./TJ-0533.md)
 - [Alih daya (outsourcing) pemda: tenaga pengalihan non-ASN non-database, dinas mengganti personel tanpa sepengetahuan vendor, dan upah di bawah upah minimum karena keterbatasan fiskal](./TJ-0534.md)
@@ -1257,7 +1279,9 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Denda keterlambatan pengadaan barang: dihitung sampai tanggal BAST atau tanggal berita acara pemeriksaan](./TJ-0804.md)
 - [Dokumen yang perlu disiapkan untuk pengadaan langsung barang Rp20 juta melalui fitur pencatatan (Peraturan LKPP 3/2026)](./TJ-0474.md)
 - [E-purchasing dengan anggaran tahun jamak dalam satu kali pesanan (satu Surat Pesanan)](./TJ-0917.md)
+- [E-purchasing laptop di atas Rp300 miliar dengan anggaran 2026 diklik pertengahan Desember 2026 dan durasi 120 hari sampai 2027: masuk akal atau penipuan?](./TJ-0930.md)
 - [Format baku penilaian kinerja Penyedia dan dasar hukumnya](./TJ-0919.md)
+- [Item pekerjaan pemeliharaan MCK tidak dilaksanakan saat PHO setelah masa kesempatan berakhir: adendum CCO bertanggal mundur atau final quantity (adendum final)](./TJ-0938.md)
 - [Jalan rigid beton 2025: pekerjaan tidak dikerjakan di ruas yang tayang (276 m), penyedia mengklaim ruas lain usulan kades (451 m) sebagai pekerjaan Kontrak tanpa adendum](./TJ-0536.md)
 - [Jaminan pelaksanaan terbit terlambat sehingga jadwal melewati waktu pelaksanaan dan tahun anggaran: apakah tanggal Kontrak mengikuti tanggal terbit jaminan atau tanggal mulai penjaminan sesuai SPPBJ](./TJ-0491.md)
 - [Keterlambatan Kontrak konstruksi APBD karena perubahan volume, hujan, dan jalan umum rusak: perpanjangan waktu atau pemberian kesempatan dengan denda](./TJ-0845.md)
@@ -1268,6 +1292,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Kontrak harga satuan dengan item satuan LS yang nilainya hanya 50% dari harga aktual: bisakah harganya diadendum](./TJ-0562.md)
 - [Kontrak konstruksi hasil mini kompetisi dengan DED tidak lengkap: hasil uji CBR tanah dasar di bawah asumsi desain, Penyedia diminta mengerjakan beton tanpa perbaikan tanah dasar](./TJ-0568.md)
 - [Kontrak lumsum pekerjaan konstruksi tidak selesai 100% di akhir tahun: dapatkah dibayar sesuai progres](./TJ-0844.md)
+- [Kontrak lumsum tender barang baru 75% saat masa pemberian kesempatan berakhir: dibayar 75% lewat adendum menjadi harga satuan, tidak dibayar, atau bagaimana](./TJ-0943.md)
 - [Kontrak tahun 2022: apakah cut and fill termasuk pekerjaan konstruksi, dan di mana justifikasi teknis diatur dalam aturan LKPP saat itu](./TJ-0549.md)
 - [Kontraktor tidak mengembalikan retensi yang sudah dicairkan dan tidak memelihara: apakah FHO tetap ditahan](./TJ-0245.md)
 - [Kriteria perubahan Kontrak (adendum) menurut aturan PBJ](./TJ-0605.md)
@@ -1301,6 +1326,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Perubahan pekerjaan di lapangan hanya disepakati lisan tanpa berita acara dan adendum: bolehkah dan apakah berisiko menjadi temuan](./TJ-0485.md)
 - [Petugas pemadam kebakaran pemerintah daerah dipekerjakan melalui Penyedia jasa alih daya (outsourcing): saran](./TJ-0584.md)
 - [PHO dilaksanakan setelah Kontrak berakhir karena PPK menunda pemeriksaan, padahal permohonan diajukan sebelum masa pelaksanaan berakhir](./TJ-0750.md)
+- [PHO sumur bor yang terpasang sesuai Kontrak tetapi listriknya tegangan drop karena jarak ke jaringan PLN, dengan genset sementara dari Penyedia](./TJ-0929.md)
 - [Pihak yang menerima dan menandatangani serah terima hasil pekerjaan](./TJ-0117.md)
 - [PPK pengganti mengubah spesifikasi barang e-katalog dari perencanaan PPK lama, user menolak saat serah terima: siapa penanggung jawab](./TJ-0722.md)
 - [PPK tidak memahami tupoksi, retensi 5% dicairkan kontraktor tanpa pemeliharaan, dan bangunan TA 2025 belum FHO](./TJ-0244.md)
@@ -1321,6 +1347,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Uang muka di rancangan kontrak (kualifikasi K1) 30%, lalu di kontrak dicantumkan 20%: bolehkah](./TJ-0736.md)
 - [Unsur, kriteria, dan tata cara evaluasi larangan pinjam bendera (FAQ Kring 27 November 2026)](./TJ-0710.md)
 - [Wajarkah evaluasi mini kompetisi 37 hari, dan bolehkah pekerjaan dikerjakan sebelum Kontrak (surat pesanan) ditandatangani](./TJ-0524.md)
+- [Waktu pemberian kesempatan berada dalam masa Kontrak, bukan masa pelaksanaan, dan contoh klausul pemberian kesempatan dalam syarat-syarat Kontrak dan adendum](./TJ-0939.md)
 
 ## Pembayaran dan Jaminan
 
@@ -1347,6 +1374,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [E-purchasing sudah BAST di sistem, tetapi saat menyusun SPJ ternyata spesifikasi dan harga satuan barang tidak sesuai DPA: dapatkah dibatalkan atau diubah](./TJ-0450.md)
 - [HPS tidak menjadi dasar perhitungan kerugian negara, tetapi mengapa jaminan penawaran dan jaminan sanggah banding dihitung dari HPS; berlaku untuk APBN atau APBD](./TJ-0477.md)
 - [Isian "telah terima dari" pada kuitansi pembayaran LS: Bendahara Pengeluaran, PA/KPA, atau PPK](./TJ-0668.md)
+- [Item pekerjaan pemeliharaan MCK tidak dilaksanakan saat PHO setelah masa kesempatan berakhir: adendum CCO bertanggal mundur atau final quantity (adendum final)](./TJ-0938.md)
 - [Jalan rigid beton 2025: pekerjaan tidak dikerjakan di ruas yang tayang (276 m), penyedia mengklaim ruas lain usulan kades (451 m) sebagai pekerjaan Kontrak tanpa adendum](./TJ-0536.md)
 - [Jaminan pelaksanaan pada kontrak jasa perawatan dan verifikasinya](./TJ-0165.md)
 - [Jaminan pelaksanaan terbit terlambat sehingga jadwal melewati waktu pelaksanaan dan tahun anggaran: apakah tanggal Kontrak mengikuti tanggal terbit jaminan atau tanggal mulai penjaminan sesuai SPPBJ](./TJ-0491.md)
@@ -1361,6 +1389,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Konsultan perencana sudah selesai dan dibayar sesuai Kontrak, lalu pekerjaan fisik batal karena efisiensi anggaran dan PPK meminta pembayaran dikembalikan: apakah sesuai](./TJ-0431.md)
 - [Kontrak konstruksi diputus karena tidak sesuai spesifikasi dan waktu habis, belum dibayar, lalu bangunannya dilanjutkan Pemda dengan struktur lama: masih adakah hak Penyedia atas pembayaran](./TJ-0923.md)
 - [Kontrak lumsum pekerjaan konstruksi tidak selesai 100% di akhir tahun: dapatkah dibayar sesuai progres](./TJ-0844.md)
+- [Kontrak lumsum tender barang baru 75% saat masa pemberian kesempatan berakhir: dibayar 75% lewat adendum menjadi harga satuan, tidak dibayar, atau bagaimana](./TJ-0943.md)
 - [Lahan pengganti cetak sawah dengan vegetasi lebih berat pada Kontrak lumsum, sudah dikerjakan tanpa MC-0 dan CCO](./TJ-0352.md)
 - [Lanjutan TJ-0908: SBU Penyedia baru diketahui habis saat pengajuan termin dan pekerjaan sudah selesai](./TJ-0911.md)
 - [Makan minum rapat dan jamuan tamu di bawah Rp50 juta: kuitansi atau SPK, dan NPWP siapa untuk penyetoran serta pelaporan pajaknya](./TJ-0762.md)
@@ -1387,6 +1416,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Pengadaan barang selesai 100% sebelum batas waktu Kontrak: serah terima dan pembayaran](./TJ-0823.md)
 - [Pengadaan bibit tanaman hutan yang butuh 8–15 bulan: realisasi keuangan T-1 sebagai pesanan dan realisasi fisik T-0](./TJ-0807.md)
 - [Pengadaan langsung dengan pagu Rp400 juta: apakah Penyedia tetap wajib menyerahkan jaminan pelaksanaan](./TJ-0669.md)
+- [Penyedia tanpa modal yang mengandalkan uang muka: memutuskan uang muka tidak diberikan sebelum tender, dan larangan mengubah ketentuan uang muka setelah pemilihan](./TJ-0932.md)
 - [PPK baru membayar progres pekerjaan masa PPK lama](./TJ-0146.md)
 - [PPK baru menilai harga Kontrak terlalu tinggi menjelang PHO](./TJ-0090.md)
 - [PPK menandatangani dokumen dengan cap "verifikasi" bernama PPK, hanya sebagai verifikasi: bolehkah](./TJ-0338.md)
@@ -1411,6 +1441,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Uang muka Kontrak Rp4 miliar melalui Penunjukan Langsung: besaran mengikuti kualifikasi Penyedia dan nilai Kontrak, bukan metode](./TJ-0686.md)
 - [Uang muka paling sedikit 30% untuk UMK dan koperasi Kontrak Rp200 juta–Rp2,5 miliar: apakah persentase berapa pun di atas 30% boleh](./TJ-0651.md)
 - [Uang muka tidak wajib, termasuk pada e-purchasing](./TJ-0147.md)
+- [Usul klausul rancangan Kontrak: Penyedia menanggung sisa nilai pekerjaan bila Kontrak diputus karena kesalahannya, dan denda dikenakan sejak terjadi keterlambatan tanpa menunggu pemberian kesempatan](./TJ-0935.md)
 
 ## Sanksi dan Pengawasan
 
@@ -1510,6 +1541,8 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Tender dibatalkan KPA walaupun APIP menyatakan Pokja sesuai aturan dan LKPP menyurati: apa langkah rekanan](./TJ-0778.md)
 - [Termin pekerjaan konstruksi dicairkan tanpa tanda tangan konsultan pengawas](./TJ-0749.md)
 - [Tugas, wewenang, dan tanggung jawab Pejabat Penatausahaan Keuangan SKPD (PPK SKPD)](./TJ-0004.md)
+- [Usul klausul rancangan Kontrak: Penyedia menanggung sisa nilai pekerjaan bila Kontrak diputus karena kesalahannya, dan denda dikenakan sejak terjadi keterlambatan tanpa menunggu pemberian kesempatan](./TJ-0935.md)
+- [Waktu pemberian kesempatan berada dalam masa Kontrak, bukan masa pelaksanaan, dan contoh klausul pemberian kesempatan dalam syarat-syarat Kontrak dan adendum](./TJ-0939.md)
 
 ## Usaha Kecil dan Produk Dalam Negeri
 
@@ -1552,3 +1585,4 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Uang muka 50 persen dihitung dari nilai Kontrak, bukan pagu, dan hanya untuk UMK/koperasi Kontrak Rp50–200 juta](./TJ-0685.md)
 - [Uang muka Kontrak Rp4 miliar melalui Penunjukan Langsung: besaran mengikuti kualifikasi Penyedia dan nilai Kontrak, bukan metode](./TJ-0686.md)
 - [Uang muka paling sedikit 30% untuk UMK dan koperasi Kontrak Rp200 juta–Rp2,5 miliar: apakah persentase berapa pun di atas 30% boleh](./TJ-0651.md)
+- [UMKM ingin menjadi reseller laptop dan komputer di Katalog Elektronik tetapi sulit mendapat penunjukan pemegang merek: bagaimana aturannya](./TJ-0940.md)

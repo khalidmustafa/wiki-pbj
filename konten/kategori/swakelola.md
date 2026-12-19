@@ -42,6 +42,7 @@ title: 'Kategori: Swakelola'
 - [Swakelola tipe I: bolehkah memakai e-purchasing atau menyerahkan pekerjaan berbobot tertinggi (pekerjaan mayor) kepada Penyedia](../tanya-jawab/TJ-0593.md)
 - [Swakelola tipe II dengan BLU/BLUD sebagai pelaksana: pengadaan barang/jasa di dalamnya memakai aturan siapa](../tanya-jawab/TJ-0860.md)
 - [Swakelola tipe II oleh perguruan tinggi negeri: syarat, batas nilai, dan pertanggungjawaban](../tanya-jawab/TJ-0231.md)
+- [Swakelola tipe III: calon pelaksana diundang langsung oleh PPK atau mengajukan permohonan lalu diseleksi Tim Persiapan dan PPK](../tanya-jawab/TJ-0945.md)
 - [Swakelola tipe IV dengan Kontrak November 2026 selama 120 hari sehingga selesai Maret 2027: adakah aturan tahun jamak dan amankah pelaksanaan fisik melewati tahun anggaran](../tanya-jawab/TJ-0512.md)
 - [Swakelola tipe IV: bila KPA menerbitkan SK penetapan per individu, apakah termasuk Kelompok Masyarakat](../tanya-jawab/TJ-0527.md)
 - [Tanggung jawab atas hasil pekerjaan Swakelola tipe IV (contoh pembangunan gudang)](../tanya-jawab/TJ-0279.md)

@@ -23,3 +23,4 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 ## Kutipan pasal
 
 - [Diktum KEDUA](../kutipan/KUT-2571.md)
+- [Lampiran II Pengisian Data Produk Master Produk Penyedia Master Produk Privat](../kutipan/KUT-2724.md)

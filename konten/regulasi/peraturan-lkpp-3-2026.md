@@ -274,6 +274,7 @@ tanggal_cek: '2026-10-23'
 - [Lampiran II angka 2.3.8 huruf c dan tahap pelaksanaan huruf d e](../kutipan/KUT-2144.md)
 - [Lampiran II angka 2.3.8 tahap pelaksanaan huruf a c](../kutipan/KUT-0354.md)
 - [Lampiran II angka 2.3.8 tahap pelaksanaan huruf d e](../kutipan/KUT-2545.md)
+- [Lampiran II angka 2.3.9](../kutipan/KUT-2728.md)
 - [Lampiran II angka 3 paragraf pembahasan dan 3.1 huruf c](../kutipan/KUT-0672.md)
 - [Lampiran II angka 3 paragraf pembahasan penetapan dan 3.1 huruf a](../kutipan/KUT-0501.md)
 - [Lampiran II angka 3.1 huruf b c d](../kutipan/KUT-2301.md)

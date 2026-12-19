@@ -44,6 +44,8 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [Lampiran angka 5 Swakelola tipe III pelaksanaan huruf d g dan pengawasan](../kutipan/KUT-2478.md)
 - [Lampiran angka 5 kebutuhan melalui Penyedia tipe III](../kutipan/KUT-0078.md)
 - [Lampiran angka 5.1.1 Penetapan Penyelenggara Swakelola tipe III](../kutipan/KUT-2477.md)
+- [Lampiran angka 5.1.1 paragraf 2 s.d. 4 pemilihan calon pelaksana Swakelola tipe III](../kutipan/KUT-2729.md)
+- [Lampiran angka 5.1.2 s.d. 5.1.4 tugas Tim Persiapan Swakelola tipe III](../kutipan/KUT-2730.md)
 - [Lampiran angka 6 Swakelola tipe IV pelaksanaan pengawasan serah terima](../kutipan/KUT-0316.md)
 - [Lampiran angka 6 serah terima hasil pekerjaan swakelola tipe IV huruf a d](../kutipan/KUT-2594.md)
 - [Lampiran angka 6.1.1](../kutipan/KUT-0629.md)

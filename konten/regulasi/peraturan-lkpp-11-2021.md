@@ -33,4 +33,7 @@ tanggal_cek: '2026-10-26'
 - [Lampiran angka II 2.4.3](../kutipan/KUT-1297.md)
 - [Lampiran angka II 2.6](../kutipan/KUT-0514.md)
 - [Lampiran angka III 3.1](../kutipan/KUT-0462.md)
+- [Pasal 5](../kutipan/KUT-2673.md)
+- [Pasal 6 ayat 1](../kutipan/KUT-2674.md)
+- [Pasal 7](../kutipan/KUT-2675.md)
 - [Pasal 8](../kutipan/KUT-0461.md)

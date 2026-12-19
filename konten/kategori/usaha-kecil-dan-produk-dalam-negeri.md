@@ -50,3 +50,4 @@ title: 'Kategori: Usaha Kecil dan Produk Dalam Negeri'
 - [Uang muka 50 persen dihitung dari nilai Kontrak, bukan pagu, dan hanya untuk UMK/koperasi Kontrak Rp50–200 juta](../tanya-jawab/TJ-0685.md)
 - [Uang muka Kontrak Rp4 miliar melalui Penunjukan Langsung: besaran mengikuti kualifikasi Penyedia dan nilai Kontrak, bukan metode](../tanya-jawab/TJ-0686.md)
 - [Uang muka paling sedikit 30% untuk UMK dan koperasi Kontrak Rp200 juta–Rp2,5 miliar: apakah persentase berapa pun di atas 30% boleh](../tanya-jawab/TJ-0651.md)
+- [UMKM ingin menjadi reseller laptop dan komputer di Katalog Elektronik tetapi sulit mendapat penunjukan pemegang merek: bagaimana aturannya](../tanya-jawab/TJ-0940.md)

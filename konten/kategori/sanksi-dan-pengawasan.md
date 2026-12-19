@@ -111,3 +111,5 @@ title: 'Kategori: Sanksi dan Pengawasan'
 - [Tender dibatalkan KPA walaupun APIP menyatakan Pokja sesuai aturan dan LKPP menyurati: apa langkah rekanan](../tanya-jawab/TJ-0778.md)
 - [Termin pekerjaan konstruksi dicairkan tanpa tanda tangan konsultan pengawas](../tanya-jawab/TJ-0749.md)
 - [Tugas, wewenang, dan tanggung jawab Pejabat Penatausahaan Keuangan SKPD (PPK SKPD)](../tanya-jawab/TJ-0004.md)
+- [Usul klausul rancangan Kontrak: Penyedia menanggung sisa nilai pekerjaan bila Kontrak diputus karena kesalahannya, dan denda dikenakan sejak terjadi keterlambatan tanpa menunggu pemberian kesempatan](../tanya-jawab/TJ-0935.md)
+- [Waktu pemberian kesempatan berada dalam masa Kontrak, bukan masa pelaksanaan, dan contoh klausul pemberian kesempatan dalam syarat-syarat Kontrak dan adendum](../tanya-jawab/TJ-0939.md)

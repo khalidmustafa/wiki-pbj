@@ -17,6 +17,7 @@ title: 'Kategori: Pelaksanaan dan Serah Terima'
 ## Tanya jawab
 
 - [Adendum Kontrak tenaga alih daya (outsourcing): menambah personel dari 320 menjadi 360 orang](../tanya-jawab/TJ-0546.md)
+- [Adendum perpanjangan waktu karena kelangkaan pasokan dan stok di lapangan: bolehkah, dan apa syaratnya](../tanya-jawab/TJ-0941.md)
 - [Adendum volume Surat Pesanan setelah BAST](../tanya-jawab/TJ-0632.md)
 - [Adendum yang mengharuskan justifikasi teknis: di aturan apa dan pasal berapa](../tanya-jawab/TJ-0533.md)
 - [Alih daya (outsourcing) pemda: tenaga pengalihan non-ASN non-database, dinas mengganti personel tanpa sepengetahuan vendor, dan upah di bawah upah minimum karena keterbatasan fiskal](../tanya-jawab/TJ-0534.md)
@@ -43,7 +44,9 @@ title: 'Kategori: Pelaksanaan dan Serah Terima'
 - [Denda keterlambatan pengadaan barang: dihitung sampai tanggal BAST atau tanggal berita acara pemeriksaan](../tanya-jawab/TJ-0804.md)
 - [Dokumen yang perlu disiapkan untuk pengadaan langsung barang Rp20 juta melalui fitur pencatatan (Peraturan LKPP 3/2026)](../tanya-jawab/TJ-0474.md)
 - [E-purchasing dengan anggaran tahun jamak dalam satu kali pesanan (satu Surat Pesanan)](../tanya-jawab/TJ-0917.md)
+- [E-purchasing laptop di atas Rp300 miliar dengan anggaran 2026 diklik pertengahan Desember 2026 dan durasi 120 hari sampai 2027: masuk akal atau penipuan?](../tanya-jawab/TJ-0930.md)
 - [Format baku penilaian kinerja Penyedia dan dasar hukumnya](../tanya-jawab/TJ-0919.md)
+- [Item pekerjaan pemeliharaan MCK tidak dilaksanakan saat PHO setelah masa kesempatan berakhir: adendum CCO bertanggal mundur atau final quantity (adendum final)](../tanya-jawab/TJ-0938.md)
 - [Jalan rigid beton 2025: pekerjaan tidak dikerjakan di ruas yang tayang (276 m), penyedia mengklaim ruas lain usulan kades (451 m) sebagai pekerjaan Kontrak tanpa adendum](../tanya-jawab/TJ-0536.md)
 - [Jaminan pelaksanaan terbit terlambat sehingga jadwal melewati waktu pelaksanaan dan tahun anggaran: apakah tanggal Kontrak mengikuti tanggal terbit jaminan atau tanggal mulai penjaminan sesuai SPPBJ](../tanya-jawab/TJ-0491.md)
 - [Keterlambatan Kontrak konstruksi APBD karena perubahan volume, hujan, dan jalan umum rusak: perpanjangan waktu atau pemberian kesempatan dengan denda](../tanya-jawab/TJ-0845.md)
@@ -54,6 +57,7 @@ title: 'Kategori: Pelaksanaan dan Serah Terima'
 - [Kontrak harga satuan dengan item satuan LS yang nilainya hanya 50% dari harga aktual: bisakah harganya diadendum](../tanya-jawab/TJ-0562.md)
 - [Kontrak konstruksi hasil mini kompetisi dengan DED tidak lengkap: hasil uji CBR tanah dasar di bawah asumsi desain, Penyedia diminta mengerjakan beton tanpa perbaikan tanah dasar](../tanya-jawab/TJ-0568.md)
 - [Kontrak lumsum pekerjaan konstruksi tidak selesai 100% di akhir tahun: dapatkah dibayar sesuai progres](../tanya-jawab/TJ-0844.md)
+- [Kontrak lumsum tender barang baru 75% saat masa pemberian kesempatan berakhir: dibayar 75% lewat adendum menjadi harga satuan, tidak dibayar, atau bagaimana](../tanya-jawab/TJ-0943.md)
 - [Kontrak tahun 2022: apakah cut and fill termasuk pekerjaan konstruksi, dan di mana justifikasi teknis diatur dalam aturan LKPP saat itu](../tanya-jawab/TJ-0549.md)
 - [Kontraktor tidak mengembalikan retensi yang sudah dicairkan dan tidak memelihara: apakah FHO tetap ditahan](../tanya-jawab/TJ-0245.md)
 - [Kriteria perubahan Kontrak (adendum) menurut aturan PBJ](../tanya-jawab/TJ-0605.md)
@@ -87,6 +91,7 @@ title: 'Kategori: Pelaksanaan dan Serah Terima'
 - [Perubahan pekerjaan di lapangan hanya disepakati lisan tanpa berita acara dan adendum: bolehkah dan apakah berisiko menjadi temuan](../tanya-jawab/TJ-0485.md)
 - [Petugas pemadam kebakaran pemerintah daerah dipekerjakan melalui Penyedia jasa alih daya (outsourcing): saran](../tanya-jawab/TJ-0584.md)
 - [PHO dilaksanakan setelah Kontrak berakhir karena PPK menunda pemeriksaan, padahal permohonan diajukan sebelum masa pelaksanaan berakhir](../tanya-jawab/TJ-0750.md)
+- [PHO sumur bor yang terpasang sesuai Kontrak tetapi listriknya tegangan drop karena jarak ke jaringan PLN, dengan genset sementara dari Penyedia](../tanya-jawab/TJ-0929.md)
 - [Pihak yang menerima dan menandatangani serah terima hasil pekerjaan](../tanya-jawab/TJ-0117.md)
 - [PPK pengganti mengubah spesifikasi barang e-katalog dari perencanaan PPK lama, user menolak saat serah terima: siapa penanggung jawab](../tanya-jawab/TJ-0722.md)
 - [PPK tidak memahami tupoksi, retensi 5% dicairkan kontraktor tanpa pemeliharaan, dan bangunan TA 2025 belum FHO](../tanya-jawab/TJ-0244.md)
@@ -107,3 +112,4 @@ title: 'Kategori: Pelaksanaan dan Serah Terima'
 - [Uang muka di rancangan kontrak (kualifikasi K1) 30%, lalu di kontrak dicantumkan 20%: bolehkah](../tanya-jawab/TJ-0736.md)
 - [Unsur, kriteria, dan tata cara evaluasi larangan pinjam bendera (FAQ Kring 27 November 2026)](../tanya-jawab/TJ-0710.md)
 - [Wajarkah evaluasi mini kompetisi 37 hari, dan bolehkah pekerjaan dikerjakan sebelum Kontrak (surat pesanan) ditandatangani](../tanya-jawab/TJ-0524.md)
+- [Waktu pemberian kesempatan berada dalam masa Kontrak, bukan masa pelaksanaan, dan contoh klausul pemberian kesempatan dalam syarat-syarat Kontrak dan adendum](../tanya-jawab/TJ-0939.md)
