@@ -6,6 +6,7 @@ title: 'Kategori: Kontrak'
 
 - [Bentuk Kontrak](../artikel/bentuk-kontrak.md)
 - [Denda Keterlambatan](../artikel/denda-keterlambatan.md)
+- [Harga Satuan Timpang](../artikel/harga-satuan-timpang.md)
 - [Jenis Kontrak](../artikel/jenis-kontrak.md)
 - [Keadaan Kahar](../artikel/keadaan-kahar.md)
 - [Kontrak Payung](../artikel/kontrak-payung.md)

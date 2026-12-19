@@ -30,6 +30,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 ## H
 
 - [Harga Perkiraan Sendiri](./harga-perkiraan-sendiri.md)
+- [Harga Satuan Timpang](./harga-satuan-timpang.md)
 
 ## J
 
