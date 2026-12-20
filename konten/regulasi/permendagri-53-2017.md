@@ -21,6 +21,13 @@ tanggal_cek: '2026-11-17'
 
 - [Peraturan Menteri Dalam Negeri Nomor 24 Tahun 2021 tentang Perubahan atas Peraturan Menteri Dalam Negeri Nomor 53 Tahun 2017 tentang Pedoman Pelaksanaan Kegiatan dan Anggaran di Lingkungan Kementerian Dalam Negeri](../regulasi/permendagri-24-2021.md)
 
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2017-07-14** · Peraturan ini · Peraturan Menteri Dalam Negeri Nomor 53 Tahun 2017 tentang Pedoman Pelaksanaan Kegiatan dan Anggaran di Lingkungan Kementerian Dalam Negeri
+- **2021-07-01** · Diubah dengan · [Peraturan Menteri Dalam Negeri Nomor 24 Tahun 2021 tentang Perubahan atas Peraturan Menteri Dalam Negeri Nomor 53 Tahun 2017 tentang Pedoman Pelaksanaan Kegiatan dan Anggaran di Lingkungan Kementerian Dalam Negeri](../regulasi/permendagri-24-2021.md)
+
 ## Kutipan pasal
 
 - [Pasal 1 angka 2](../kutipan/KUT-2005.md)

@@ -24,6 +24,13 @@ tanggal_cek: '2026-11-17'
 
 - [Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 27 Tahun 2017 tentang Tingkat Mutu Pelayanan dan Biaya yang Terkait dengan Penyaluran Tenaga Listrik oleh PT Perusahaan Listrik Negara (Persero)](../regulasi/permen-esdm-27-2017.md)
 
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2017-04-03** · Mengubah · [Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 27 Tahun 2017 tentang Tingkat Mutu Pelayanan dan Biaya yang Terkait dengan Penyaluran Tenaga Listrik oleh PT Perusahaan Listrik Negara (Persero)](../regulasi/permen-esdm-27-2017.md)
+- **2020-01-01** · Peraturan ini · Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 18 Tahun 2019 tentang Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 27 Tahun 2017 tentang Tingkat Mutu Pelayanan dan Biaya yang Terkait dengan Penyaluran Tenaga Listrik oleh PT Perusahaan Listrik Negara (Persero)
+
 ## Kutipan pasal
 
 - [Pasal 1 angka 1](../kutipan/KUT-1947.md)

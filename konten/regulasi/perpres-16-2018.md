@@ -27,6 +27,16 @@ tanggal_cek: '2026-10-23'
 - [Peraturan Presiden Nomor 46 Tahun 2025 tentang Perubahan Kedua atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-46-2025.md)
 - [Peraturan Presiden Nomor 12 Tahun 2021 tentang Perubahan atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-12-2021.md)
 
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2010-08-06** · Mencabut · [Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-54-2010.md)
+- **2012-08-01** · Mencabut · [Peraturan Presiden Nomor 70 Tahun 2012 tentang Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-70-2012.md)
+- **2018-03-22** · Peraturan ini · Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah
+- **2021-02-02** · Diubah dengan · [Peraturan Presiden Nomor 12 Tahun 2021 tentang Perubahan atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-12-2021.md)
+- **2025-04-30** · Diubah dengan · [Peraturan Presiden Nomor 46 Tahun 2025 tentang Perubahan Kedua atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-46-2025.md)
+
 ## Kutipan pasal
 
 - [Bagian Kelima BAB VIII dan Pasal 63 ayat 1 2 teks asli](../kutipan/KUT-2096.md)

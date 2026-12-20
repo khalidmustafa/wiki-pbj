@@ -22,3 +22,10 @@ tanggal_cek: '2026-12-09'
 **Mengubah:**
 
 - [Peraturan Kepolisian Negara Republik Indonesia Nomor 4 Tahun 2020 tentang Pengamanan Swakarsa](../regulasi/perpol-4-2020.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2020-08-05** · Mengubah · [Peraturan Kepolisian Negara Republik Indonesia Nomor 4 Tahun 2020 tentang Pengamanan Swakarsa](../regulasi/perpol-4-2020.md)
+- **2023-01-16** · Peraturan ini · Peraturan Kepolisian Negara Republik Indonesia Nomor 1 Tahun 2023 tentang Perubahan atas Peraturan Kepolisian Negara Republik Indonesia Nomor 4 Tahun 2020 tentang Pengamanan Swakarsa

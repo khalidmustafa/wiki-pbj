@@ -21,3 +21,10 @@ tanggal_cek: '2026-11-17'
 **Dicabut dengan:**
 
 - [Peraturan Menteri Dalam Negeri Nomor 77 Tahun 2020 tentang Pedoman Teknis Pengelolaan Keuangan Daerah](../regulasi/permendagri-77-2020.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2006-05-15** · Peraturan ini · Peraturan Menteri Dalam Negeri Nomor 13 Tahun 2006 tentang Pedoman Pengelolaan Keuangan Daerah
+- **2020-12-30** · Dicabut dengan · [Peraturan Menteri Dalam Negeri Nomor 77 Tahun 2020 tentang Pedoman Teknis Pengelolaan Keuangan Daerah](../regulasi/permendagri-77-2020.md)

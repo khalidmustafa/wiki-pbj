@@ -2,7 +2,7 @@
 title: Tanya jawab
 ---
 
-Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 813. Satu tanya jawab dapat muncul di lebih dari satu kategori.
+Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 818. Satu tanya jawab dapat muncul di lebih dari satu kategori.
 
 **Kategori:** [Asas dan Kebijakan](#asas-dan-kebijakan) · [Pelaku PBJ](#pelaku-pbj) · [Perencanaan](#perencanaan) · [Persiapan Pengadaan](#persiapan-pengadaan) · [Pemilihan Penyedia](#pemilihan-penyedia) · [E-purchasing dan Katalog](#e-purchasing-dan-katalog) · [Swakelola](#swakelola) · [Kontrak](#kontrak) · [Pelaksanaan dan Serah Terima](#pelaksanaan-dan-serah-terima) · [Pembayaran dan Jaminan](#pembayaran-dan-jaminan) · [Sanksi dan Pengawasan](#sanksi-dan-pengawasan) · [Usaha Kecil dan Produk Dalam Negeri](#usaha-kecil-dan-produk-dalam-negeri)
 
@@ -16,6 +16,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Apakah BLU/BLUD tetap wajib menggunakan produk dalam negeri dan produk usaha mikro, usaha kecil, dan koperasi walaupun pengadaannya dikecualikan](./TJ-0855.md)
 - [Apakah konsultan pengawas yang juga bertindak sebagai pelaksana pekerjaan melanggar ketentuan PBJ](./TJ-0495.md)
 - [Apakah MDP dan dokumen mini kompetisi akan terbit bersamaan?](./TJ-0370.md)
+- [Apakah sertifikat PBJ tingkat dasar terbitan tahun 2011 masih berlaku](./TJ-0964.md)
 - [Apakah sewa kendaraan termasuk Pengadaan Barang/Jasa yang dikecualikan](./TJ-0770.md)
 - [Apakah Surat Perintah Tugas cukup sebagai dasar Pokja Pemilihan tanpa SK penetapan Pokja](./TJ-0008.md)
 - [Aturan PBJ pada BLUD, pengecualiannya, dan kewajiban e-purchasing untuk barang yang tersedia di katalog](./TJ-0661.md)
@@ -80,6 +81,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Pelaksana pemilihan sewa gedung di atas Rp200 juta](./TJ-0043.md)
 - [Pemberlakuan surut peraturan kepala daerah tentang TPP](./TJ-0063.md)
 - [Pemilik yang sama punya PT dan CV; pesanan CV dialihkan ke PT karena KBLI CV tidak sesuai. Bolehkah?](./TJ-0389.md)
+- [Pemilik/penerima manfaat Penyedia berkerabat atau dekat dengan pejabat/staf instansi: bisakah peserta langsung digugurkan](./TJ-0965.md)
 - [Pengadaan jasa artis/pekerja seni sebagai pengadaan dikecualikan: wajib lewat sistem atau tidak, dan mengundang manajemen atau IO](./TJ-0471.md)
 - [Pengadaan langsung November 2026 yang masih memakai dokumen pemilihan Perlem 12/2021](./TJ-0643.md)
 - [Pengembangan website sekolah dasar dan kanal informasi: jasa lainnya atau jasa konsultansi](./TJ-0558.md)
@@ -114,6 +116,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 ## Pelaku PBJ
 
 - [Afirmasi pada pengadaan barang/jasa lainnya](./TJ-0206.md)
+- [Akibat hukum bila staf pelaksana tetap ditetapkan sebagai PPTK](./TJ-0963.md)
 - [Alih daya (outsourcing) pemda: tenaga pengalihan non-ASN non-database, dinas mengganti personel tanpa sepengetahuan vendor, dan upah di bawah upah minimum karena keterbatasan fiskal](./TJ-0534.md)
 - [Apa langkah konkret pemerintah daerah menyesuaikan diri dengan Peraturan LKPP 3/2026, dan bagaimana mengukur keberhasilannya?](./TJ-0424.md)
 - [Apakah ada jumlah maksimal paket yang dapat ditangani Pejabat Pengadaan](./TJ-0496.md)
@@ -144,6 +147,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Apakah PPK pada satker APBN otomatis berkedudukan sebagai KPA](./TJ-0121.md)
 - [Apakah PPK wajib mendapat persetujuan PA sebelum menetapkan SPPBJ atau Surat Pesanan atas hasil pemilihan](./TJ-0625.md)
 - [Apakah satu pejabat dapat menjadi PPK pada beberapa DIPA](./TJ-0489.md)
+- [Apakah sertifikat PBJ tingkat dasar terbitan tahun 2011 masih berlaku](./TJ-0964.md)
 - [Apakah Surat Perintah Tugas cukup sebagai dasar Pokja Pemilihan tanpa SK penetapan Pokja](./TJ-0008.md)
 - [Arti komitmen dalam jabatan PPK dan hubungannya dengan penandatanganan kontrak](./TJ-0118.md)
 - [Aturan umum yang mengatur pengadaan barang/jasa di BUMD](./TJ-0551.md)
@@ -282,6 +286,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [PPK yang dilekatkan pada jabatan struktural](./TJ-0166.md)
 - [PPK yang ditetapkan KPA: apakah harus pejabat satu tingkat di bawahnya](./TJ-0756.md)
 - [PPK yang sudah menerima honorarium pengelola keuangan: bolehkah dibayar honor kegiatan](./TJ-0566.md)
+- [PPTK dan staf pembantu PPK pada BLUD dengan sumber dana BLUD murni](./TJ-0962.md)
 - [PPTK yang melaksanakan tugas PPK: ditetapkan dengan SK atau melekat pada tugas PPTK?](./TJ-0726.md)
 - [Proses Kontrak tahun 2027 dilakukan Desember oleh PPK lama: apakah berpengaruh pada administrasi PPK baru tahun depan](./TJ-0771.md)
 - [Proses mengikuti sertifikasi kompetensi PBJ](./TJ-0068.md)
@@ -361,6 +366,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Direktur RSUD selaku KPA menetapkan Kabid sebagai PPK: mandat atau delegasi](./TJ-0832.md)
 - [Dokumen persiapan dan tahapan pemilihan oleh Pokja Pemilihan pada pengadaan yang dikecualikan di atas Rp200 juta (sewa gudang, iklan sosialisasi/kampanye)](./TJ-0345.md)
 - [Dua paket laptop (masing-masing 1 unit, di bawah Rp50 juta) tercantum e-purchasing di SiRUP: bolehkah dieksekusi dengan Pengadaan Langsung](./TJ-0838.md)
+- [E-purchasing alat kesehatan rumah sakit bernilai miliaran hanya dengan Surat Pesanan tanpa RUP demi akreditasi](./TJ-0966.md)
 - [E-purchasing dengan anggaran tahun jamak dalam satu kali pesanan (satu Surat Pesanan)](./TJ-0917.md)
 - [E-purchasing komputer dengan spesifikasi di atas DPA karena spesifikasi DPA tidak tersedia, harga tayang di atas DPA tetapi dapat dinegosiasi](./TJ-0684.md)
 - [E-purchasing laptop di atas Rp300 miliar dengan anggaran 2026 diklik pertengahan Desember 2026 dan durasi 120 hari sampai 2027: masuk akal atau penipuan?](./TJ-0930.md)
@@ -782,6 +788,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Pemilik manfaat yang sama tetapi namanya tidak ada di akta, bagaimana?](./TJ-0387.md)
 - [Pemilik manfaat yang sama tetapi tidak dilaporkan jujur oleh dua peserta tender: bagaimana Pokja mendeteksinya](./TJ-0618.md)
 - [Pemilik yang sama punya PT dan CV; pesanan CV dialihkan ke PT karena KBLI CV tidak sesuai. Bolehkah?](./TJ-0389.md)
+- [Pemilik/penerima manfaat Penyedia berkerabat atau dekat dengan pejabat/staf instansi: bisakah peserta langsung digugurkan](./TJ-0965.md)
 - [Pemutusan Kontrak konstruksi karena pekerjaan dialihkan ke pihak lain, permintaan uang muka di luar Kontrak, dan penunjukan pemenang cadangan](./TJ-0301.md)
 - [Pemutusan Kontrak pada masa pemeliharaan karena pengalihan pekerjaan atau pinjam bendera](./TJ-0752.md)
 - [Penawaran baru di bawah 80% HPS setelah koreksi aritmatik: langsung digugurkan atau diklarifikasi](./TJ-0799.md)
@@ -921,6 +928,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Dokumen yang perlu disiapkan Pokja Pemilihan untuk pengadaan melalui e-purchasing](./TJ-0827.md)
 - [Domisili Penyedia dalam mini kompetisi pekerjaan konstruksi: gugur, lanjut, atau ulang](./TJ-0012.md)
 - [Dua paket laptop (masing-masing 1 unit, di bawah Rp50 juta) tercantum e-purchasing di SiRUP: bolehkah dieksekusi dengan Pengadaan Langsung](./TJ-0838.md)
+- [E-purchasing alat kesehatan rumah sakit bernilai miliaran hanya dengan Surat Pesanan tanpa RUP demi akreditasi](./TJ-0966.md)
 - [E-purchasing bahan makanan rutan dengan pagu di atas Rp15 miliar (Non UMKK di SIRUP): bolehkah memilih Penyedia Katalog berkualifikasi UMK](./TJ-0440.md)
 - [E-purchasing bernilai di bawah Rp100 juta: boleh tanpa SSUK dan SSKK](./TJ-0343.md)
 - [E-purchasing dengan anggaran tahun jamak dalam satu kali pesanan (satu Surat Pesanan)](./TJ-0917.md)

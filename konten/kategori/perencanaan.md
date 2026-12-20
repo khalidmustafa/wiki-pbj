@@ -45,6 +45,7 @@ title: 'Kategori: Perencanaan'
 - [Direktur RSUD selaku KPA menetapkan Kabid sebagai PPK: mandat atau delegasi](../tanya-jawab/TJ-0832.md)
 - [Dokumen persiapan dan tahapan pemilihan oleh Pokja Pemilihan pada pengadaan yang dikecualikan di atas Rp200 juta (sewa gudang, iklan sosialisasi/kampanye)](../tanya-jawab/TJ-0345.md)
 - [Dua paket laptop (masing-masing 1 unit, di bawah Rp50 juta) tercantum e-purchasing di SiRUP: bolehkah dieksekusi dengan Pengadaan Langsung](../tanya-jawab/TJ-0838.md)
+- [E-purchasing alat kesehatan rumah sakit bernilai miliaran hanya dengan Surat Pesanan tanpa RUP demi akreditasi](../tanya-jawab/TJ-0966.md)
 - [E-purchasing dengan anggaran tahun jamak dalam satu kali pesanan (satu Surat Pesanan)](../tanya-jawab/TJ-0917.md)
 - [E-purchasing komputer dengan spesifikasi di atas DPA karena spesifikasi DPA tidak tersedia, harga tayang di atas DPA tetapi dapat dinegosiasi](../tanya-jawab/TJ-0684.md)
 - [E-purchasing laptop di atas Rp300 miliar dengan anggaran 2026 diklik pertengahan Desember 2026 dan durasi 120 hari sampai 2027: masuk akal atau penipuan?](../tanya-jawab/TJ-0930.md)

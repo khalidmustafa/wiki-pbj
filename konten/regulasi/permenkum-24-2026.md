@@ -22,6 +22,13 @@ tanggal_cek: '2026-12-09'
 
 - [Peraturan Menteri Hukum Nomor 49 Tahun 2025 tentang Syarat dan Tata Cara Pendirian, Perubahan, dan Pembubaran Badan Hukum Perseroan Terbatas](../regulasi/permenkum-49-2025.md)
 
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2025-12-17** · Mencabut · [Peraturan Menteri Hukum Nomor 49 Tahun 2025 tentang Syarat dan Tata Cara Pendirian, Perubahan, dan Pembubaran Badan Hukum Perseroan Terbatas](../regulasi/permenkum-49-2025.md)
+- **2026-11-03** · Peraturan ini · Peraturan Menteri Hukum Nomor 24 Tahun 2026 tentang Layanan di Bidang Badan Usaha
+
 ## Kutipan pasal
 
 - [Pasal 3 ayat 2](../kutipan/KUT-2491.md)

@@ -23,6 +23,14 @@ tanggal_cek: '2026-11-19'
 - [Peraturan Presiden Nomor 53 Tahun 2023 tentang Perubahan atas Peraturan Presiden Nomor 33 Tahun 2020 tentang Standar Harga Satuan Regional](../regulasi/perpres-53-2023.md)
 - [Peraturan Presiden Nomor 33 Tahun 2020 tentang Standar Harga Satuan Regional](../regulasi/perpres-33-2020.md)
 
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2020-02-24** · Mencabut · [Peraturan Presiden Nomor 33 Tahun 2020 tentang Standar Harga Satuan Regional](../regulasi/perpres-33-2020.md)
+- **2023-09-11** · Mencabut · [Peraturan Presiden Nomor 53 Tahun 2023 tentang Perubahan atas Peraturan Presiden Nomor 33 Tahun 2020 tentang Standar Harga Satuan Regional](../regulasi/perpres-53-2023.md)
+- **2025-06-18** · Peraturan ini · Peraturan Presiden Nomor 72 Tahun 2025 tentang Standar Harga Satuan Regional
+
 ## Kutipan pasal
 
 - [Lampiran I angka 1.1 huruf a c e f](../kutipan/KUT-0592.md)

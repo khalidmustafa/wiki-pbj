@@ -21,3 +21,10 @@ tanggal_cek: '2026-11-17'
 **Diubah dengan:**
 
 - [Peraturan Presiden Nomor 122 Tahun 2016 tentang Perubahan atas Peraturan Presiden Nomor 75 Tahun 2014 tentang Percepatan Penyediaan Infrastruktur Prioritas](../regulasi/perpres-122-2016.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2014-07-21** · Peraturan ini · Peraturan Presiden Nomor 75 Tahun 2014 tentang Percepatan Penyediaan Infrastruktur Prioritas
+- **2016-12-30** · Diubah dengan · [Peraturan Presiden Nomor 122 Tahun 2016 tentang Perubahan atas Peraturan Presiden Nomor 75 Tahun 2014 tentang Percepatan Penyediaan Infrastruktur Prioritas](../regulasi/perpres-122-2016.md)

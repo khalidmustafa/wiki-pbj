@@ -27,6 +27,14 @@ tanggal_cek: '2026-12-09'
 
 - [Peraturan Menteri Hukum Nomor 24 Tahun 2026 tentang Layanan di Bidang Badan Usaha](../regulasi/permenkum-24-2026.md)
 
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2021-04-30** · Mencabut · [Peraturan Menteri Hukum dan Hak Asasi Manusia Nomor 21 Tahun 2021 tentang Syarat dan Tata Cara Pendaftaran Pendirian, Perubahan, dan Pembubaran Badan Hukum Perseroan Terbatas](../regulasi/permenkum-21-2021.md)
+- **2025-12-17** · Peraturan ini · Peraturan Menteri Hukum Nomor 49 Tahun 2025 tentang Syarat dan Tata Cara Pendirian, Perubahan, dan Pembubaran Badan Hukum Perseroan Terbatas
+- **2026-11-03** · Dicabut dengan · [Peraturan Menteri Hukum Nomor 24 Tahun 2026 tentang Layanan di Bidang Badan Usaha](../regulasi/permenkum-24-2026.md)
+
 ## Kutipan pasal
 
 - [Pasal 3 ayat 2](../kutipan/KUT-0412.md)

@@ -41,6 +41,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 ## K
 
 - [Katalog Elektronik](./katalog-elektronik.md)
+- [Katalog Elektronik Sektoral](./katalog-elektronik-sektoral.md)
 - [Keadaan Kahar](./keadaan-kahar.md)
 - [Kegagalan Bangunan](./kegagalan-bangunan.md)
 - [Kelompok Kerja Pemilihan](./kelompok-kerja-pemilihan.md)

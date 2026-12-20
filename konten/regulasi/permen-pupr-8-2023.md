@@ -23,6 +23,13 @@ tanggal_cek: '2026-10-23'
 
 - [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 1 Tahun 2022 tentang Pedoman Penyusunan Perkiraan Biaya Pekerjaan Konstruksi Bidang Pekerjaan Umum dan Perumahan Rakyat](../regulasi/permen-pupr-1-2022.md)
 
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2022-01-07** · Mencabut · [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 1 Tahun 2022 tentang Pedoman Penyusunan Perkiraan Biaya Pekerjaan Konstruksi Bidang Pekerjaan Umum dan Perumahan Rakyat](../regulasi/permen-pupr-1-2022.md)
+- **2023-08-30** · Peraturan ini · Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 8 Tahun 2023 tentang Pedoman Penyusunan Perkiraan Biaya Pekerjaan Konstruksi Bidang Pekerjaan Umum dan Perumahan Rakyat
+
 ## Kutipan pasal
 
 - [Lampiran Bagian Umum B U.1.1.2 c](../kutipan/KUT-0642.md)

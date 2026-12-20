@@ -22,6 +22,13 @@ tanggal_cek: '2026-10-24'
 
 - [Peraturan Menteri Dalam Negeri Nomor 13 Tahun 2006 tentang Pedoman Pengelolaan Keuangan Daerah](../regulasi/permendagri-13-2006.md)
 
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2006-05-15** · Mencabut · [Peraturan Menteri Dalam Negeri Nomor 13 Tahun 2006 tentang Pedoman Pengelolaan Keuangan Daerah](../regulasi/permendagri-13-2006.md)
+- **2020-12-30** · Peraturan ini · Peraturan Menteri Dalam Negeri Nomor 77 Tahun 2020 tentang Pedoman Teknis Pengelolaan Keuangan Daerah
+
 ## Kutipan pasal
 
 - [Lampiran BAB I huruf A angka 4 5](../kutipan/KUT-0575.md)

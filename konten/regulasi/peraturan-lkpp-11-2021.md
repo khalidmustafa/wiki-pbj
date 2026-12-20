@@ -22,6 +22,13 @@ tanggal_cek: '2026-10-26'
 
 - [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 7 Tahun 2018 tentang Pedoman Perencanaan Pengadaan Barang/Jasa Pemerintah](../regulasi/peraturan-lkpp-7-2018.md)
 
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2021-05-18** · Peraturan ini · Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 11 Tahun 2021 tentang Pedoman Perencanaan Pengadaan Barang/Jasa Pemerintah
+- **Tanggal belum tercatat** · Mencabut · [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 7 Tahun 2018 tentang Pedoman Perencanaan Pengadaan Barang/Jasa Pemerintah](../regulasi/peraturan-lkpp-7-2018.md)
+
 ## Kutipan pasal
 
 - [Lampiran angka 1.3 huruf a](../kutipan/KUT-0508.md)

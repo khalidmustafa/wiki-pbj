@@ -27,3 +27,12 @@ tanggal_cek: '2026-11-25'
 **Dicabut dengan:**
 
 - [Keputusan Presiden Nomor 16 Tahun 1994 tentang Pelaksanaan Anggaran Pendapatan dan Belanja Negara](../regulasi/keppres-16-1994.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **1981-05-05** · Mencabut · [Keputusan Presiden Nomor 18 Tahun 1981 tentang Penyempurnaan Keputusan Presiden Nomor 14 A Tahun 1980 tentang Pelaksanaan Anggaran Pendapatan dan Belanja Negara](../regulasi/keppres-18-1981.md)
+- **1984-04-21** · Peraturan ini · Keputusan Presiden Nomor 29 Tahun 1984 tentang Pelaksanaan Anggaran Pendapatan dan Belanja Negara
+- **1994-03-22** · Dicabut dengan · [Keputusan Presiden Nomor 16 Tahun 1994 tentang Pelaksanaan Anggaran Pendapatan dan Belanja Negara](../regulasi/keppres-16-1994.md)
+- **Tanggal belum tercatat** · Mencabut · [Keputusan Presiden Nomor 14A Tahun 1980 tentang Pelaksanaan Anggaran Pendapatan dan Belanja Negara](../regulasi/keppres-14a-1980.md)

@@ -219,6 +219,7 @@ title: 'Kategori: Pemilihan Penyedia'
 - [Pemilik manfaat yang sama tetapi namanya tidak ada di akta, bagaimana?](../tanya-jawab/TJ-0387.md)
 - [Pemilik manfaat yang sama tetapi tidak dilaporkan jujur oleh dua peserta tender: bagaimana Pokja mendeteksinya](../tanya-jawab/TJ-0618.md)
 - [Pemilik yang sama punya PT dan CV; pesanan CV dialihkan ke PT karena KBLI CV tidak sesuai. Bolehkah?](../tanya-jawab/TJ-0389.md)
+- [Pemilik/penerima manfaat Penyedia berkerabat atau dekat dengan pejabat/staf instansi: bisakah peserta langsung digugurkan](../tanya-jawab/TJ-0965.md)
 - [Pemutusan Kontrak konstruksi karena pekerjaan dialihkan ke pihak lain, permintaan uang muka di luar Kontrak, dan penunjukan pemenang cadangan](../tanya-jawab/TJ-0301.md)
 - [Pemutusan Kontrak pada masa pemeliharaan karena pengalihan pekerjaan atau pinjam bendera](../tanya-jawab/TJ-0752.md)
 - [Penawaran baru di bawah 80% HPS setelah koreksi aritmatik: langsung digugurkan atau diklarifikasi](../tanya-jawab/TJ-0799.md)

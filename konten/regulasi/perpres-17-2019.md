@@ -24,6 +24,13 @@ tanggal_cek: '2026-11-17'
 
 - [Peraturan Presiden Nomor 108 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah dalam rangka Percepatan Pembangunan di Papua](../regulasi/perpres-108-2025.md)
 
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2019-03-28** · Peraturan ini · Peraturan Presiden Nomor 17 Tahun 2019 tentang Pengadaan Barang/Jasa Pemerintah untuk Percepatan Pembangunan Kesejahteraan di Provinsi Papua dan Provinsi Papua Barat
+- **2025-10-09** · Dicabut dengan · [Peraturan Presiden Nomor 108 Tahun 2025 tentang Pengadaan Barang/Jasa Pemerintah dalam rangka Percepatan Pembangunan di Papua](../regulasi/perpres-108-2025.md)
+
 ## Kutipan pasal
 
 - [Pasal 1 angka 31 dan Pasal 28](../kutipan/KUT-2180.md)

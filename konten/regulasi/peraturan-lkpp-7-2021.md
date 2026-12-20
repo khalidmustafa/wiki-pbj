@@ -59,3 +59,4 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [Pasal 1 angka 33](../kutipan/KUT-0984.md)
 - [Pasal 12 ayat 2 4 dan Pasal 25 ayat 1 2 4](../kutipan/KUT-0690.md)
 - [Pasal 28](../kutipan/KUT-0172.md)
+- [Pasal 32](../kutipan/KUT-2736.md)

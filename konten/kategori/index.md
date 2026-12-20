@@ -2,12 +2,12 @@
 title: Kategori
 ---
 
-- [Asas dan Kebijakan](./asas-dan-kebijakan.md) (10 artikel, 101 tanya jawab)
-- [Pelaku PBJ](./pelaku-pbj.md) (16 artikel, 211 tanya jawab)
-- [Perencanaan](./perencanaan.md) (4 artikel, 125 tanya jawab)
+- [Asas dan Kebijakan](./asas-dan-kebijakan.md) (10 artikel, 103 tanya jawab)
+- [Pelaku PBJ](./pelaku-pbj.md) (16 artikel, 214 tanya jawab)
+- [Perencanaan](./perencanaan.md) (4 artikel, 126 tanya jawab)
 - [Persiapan Pengadaan](./persiapan-pengadaan.md) (4 artikel, 147 tanya jawab)
-- [Pemilihan Penyedia](./pemilihan-penyedia.md) (35 artikel, 274 tanya jawab)
-- [E-purchasing dan Katalog](./e-purchasing-dan-katalog.md) (4 artikel, 157 tanya jawab)
+- [Pemilihan Penyedia](./pemilihan-penyedia.md) (35 artikel, 275 tanya jawab)
+- [E-purchasing dan Katalog](./e-purchasing-dan-katalog.md) (5 artikel, 158 tanya jawab)
 - [Swakelola](./swakelola.md) (2 artikel, 40 tanya jawab)
 - [Kontrak](./kontrak.md) (19 artikel, 163 tanya jawab)
 - [Pelaksanaan dan Serah Terima](./pelaksanaan-dan-serah-terima.md) (9 artikel, 97 tanya jawab)

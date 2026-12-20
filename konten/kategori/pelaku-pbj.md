@@ -24,6 +24,7 @@ title: 'Kategori: Pelaku PBJ'
 ## Tanya jawab
 
 - [Afirmasi pada pengadaan barang/jasa lainnya](../tanya-jawab/TJ-0206.md)
+- [Akibat hukum bila staf pelaksana tetap ditetapkan sebagai PPTK](../tanya-jawab/TJ-0963.md)
 - [Alih daya (outsourcing) pemda: tenaga pengalihan non-ASN non-database, dinas mengganti personel tanpa sepengetahuan vendor, dan upah di bawah upah minimum karena keterbatasan fiskal](../tanya-jawab/TJ-0534.md)
 - [Apa langkah konkret pemerintah daerah menyesuaikan diri dengan Peraturan LKPP 3/2026, dan bagaimana mengukur keberhasilannya?](../tanya-jawab/TJ-0424.md)
 - [Apakah ada jumlah maksimal paket yang dapat ditangani Pejabat Pengadaan](../tanya-jawab/TJ-0496.md)
@@ -54,6 +55,7 @@ title: 'Kategori: Pelaku PBJ'
 - [Apakah PPK pada satker APBN otomatis berkedudukan sebagai KPA](../tanya-jawab/TJ-0121.md)
 - [Apakah PPK wajib mendapat persetujuan PA sebelum menetapkan SPPBJ atau Surat Pesanan atas hasil pemilihan](../tanya-jawab/TJ-0625.md)
 - [Apakah satu pejabat dapat menjadi PPK pada beberapa DIPA](../tanya-jawab/TJ-0489.md)
+- [Apakah sertifikat PBJ tingkat dasar terbitan tahun 2011 masih berlaku](../tanya-jawab/TJ-0964.md)
 - [Apakah Surat Perintah Tugas cukup sebagai dasar Pokja Pemilihan tanpa SK penetapan Pokja](../tanya-jawab/TJ-0008.md)
 - [Arti komitmen dalam jabatan PPK dan hubungannya dengan penandatanganan kontrak](../tanya-jawab/TJ-0118.md)
 - [Aturan umum yang mengatur pengadaan barang/jasa di BUMD](../tanya-jawab/TJ-0551.md)
@@ -192,6 +194,7 @@ title: 'Kategori: Pelaku PBJ'
 - [PPK yang dilekatkan pada jabatan struktural](../tanya-jawab/TJ-0166.md)
 - [PPK yang ditetapkan KPA: apakah harus pejabat satu tingkat di bawahnya](../tanya-jawab/TJ-0756.md)
 - [PPK yang sudah menerima honorarium pengelola keuangan: bolehkah dibayar honor kegiatan](../tanya-jawab/TJ-0566.md)
+- [PPTK dan staf pembantu PPK pada BLUD dengan sumber dana BLUD murni](../tanya-jawab/TJ-0962.md)
 - [PPTK yang melaksanakan tugas PPK: ditetapkan dengan SK atau melekat pada tugas PPTK?](../tanya-jawab/TJ-0726.md)
 - [Proses Kontrak tahun 2027 dilakukan Desember oleh PPK lama: apakah berpengaruh pada administrasi PPK baru tahun depan](../tanya-jawab/TJ-0771.md)
 - [Proses mengikuti sertifikasi kompetensi PBJ](../tanya-jawab/TJ-0068.md)

@@ -24,3 +24,4 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 ## Kutipan pasal
 
 - [Lampiran I Pasal 1 angka 9 dan Pasal 12 ayat 5](../kutipan/KUT-2337.md)
+- [Lampiran II Pasal 7 Pasal 9 ayat 1 huruf n Pasal 10](../kutipan/KUT-2733.md)

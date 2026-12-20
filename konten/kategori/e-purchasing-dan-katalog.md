@@ -6,6 +6,7 @@ title: 'Kategori: E-purchasing dan Katalog'
 
 - [E-purchasing](../artikel/e-purchasing.md)
 - [Katalog Elektronik](../artikel/katalog-elektronik.md)
+- [Katalog Elektronik Sektoral](../artikel/katalog-elektronik-sektoral.md)
 - [Mini Kompetisi](../artikel/mini-kompetisi.md)
 - [Negosiasi Harga dalam E-purchasing](../artikel/negosiasi-harga-e-purchasing.md)
 
@@ -50,6 +51,7 @@ title: 'Kategori: E-purchasing dan Katalog'
 - [Dokumen yang perlu disiapkan Pokja Pemilihan untuk pengadaan melalui e-purchasing](../tanya-jawab/TJ-0827.md)
 - [Domisili Penyedia dalam mini kompetisi pekerjaan konstruksi: gugur, lanjut, atau ulang](../tanya-jawab/TJ-0012.md)
 - [Dua paket laptop (masing-masing 1 unit, di bawah Rp50 juta) tercantum e-purchasing di SiRUP: bolehkah dieksekusi dengan Pengadaan Langsung](../tanya-jawab/TJ-0838.md)
+- [E-purchasing alat kesehatan rumah sakit bernilai miliaran hanya dengan Surat Pesanan tanpa RUP demi akreditasi](../tanya-jawab/TJ-0966.md)
 - [E-purchasing bahan makanan rutan dengan pagu di atas Rp15 miliar (Non UMKK di SIRUP): bolehkah memilih Penyedia Katalog berkualifikasi UMK](../tanya-jawab/TJ-0440.md)
 - [E-purchasing bernilai di bawah Rp100 juta: boleh tanpa SSUK dan SSKK](../tanya-jawab/TJ-0343.md)
 - [E-purchasing dengan anggaran tahun jamak dalam satu kali pesanan (satu Surat Pesanan)](../tanya-jawab/TJ-0917.md)
