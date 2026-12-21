@@ -86,12 +86,13 @@ SE Kepala LKPP 6/2026 meminta optimalisasi penggunaan Kontrak payung untuk penga
 
 - **Volume dan suku cadang belum diketahui.** Pemilihan Kontrak harga satuan atau Kontrak payung untuk perawatan kendaraan dinas dibahas dalam [TJ-0350](../tanya-jawab/TJ-0350.md).
 - **Mengubah jangka waktu setelah pengumuman pemenang.** Kontrak payung boleh lebih dari satu tahun anggaran, tetapi perubahan jangka waktu setelah pengumuman pemenang dibahas dalam [TJ-0167](../tanya-jawab/TJ-0167.md).
-- **Jasa konsultansi pengawasan.** Pilihan jenis Kontrak Jasa Konsultansi, termasuk Kontrak payung, dibahas dalam TJ-0036.
+- **Jasa konsultansi pengawasan.** Pilihan jenis Kontrak Jasa Konsultansi, termasuk Kontrak payung, dibahas dalam [TJ-0036](../tanya-jawab/TJ-0036.md).
 
 ## Pertanyaan terkait
 
 - [Pengadaan perawatan kendaraan dinas setahun Rp400 juta saat jenis kerusakan dan suku cadang belum diketahui](../tanya-jawab/TJ-0350.md)
 - [Mengubah jangka kontrak payung setelah pengumuman pemenang](../tanya-jawab/TJ-0167.md)
+- [Jenis kontrak jasa konsultansi pengawasan dengan masa pelaksanaan satu tahun](../tanya-jawab/TJ-0036.md)
 
 ## Lihat juga
 

@@ -449,6 +449,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 - [Lampiran II butir 6.18](../kutipan/KUT-0164.md)
 - [Lampiran III angka 1.1.1](../kutipan/KUT-2220.md)
 - [Lampiran III angka 2.2](../kutipan/KUT-2221.md)
+- [Lampiran III angka 2.3.2.1 paragraf 1 2](../kutipan/KUT-2732.md)
 - [Lampiran III angka 2.3.2.4 huruf b](../kutipan/KUT-0398.md)
 - [Lampiran III angka 2.3.2.6](../kutipan/KUT-2149.md)
 - [Lampiran III angka 3.2](../kutipan/KUT-2222.md)

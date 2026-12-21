@@ -137,6 +137,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 - [Tender Cepat](./tender-cepat.md)
 - [Tender Gagal dan Seleksi Gagal](./tender-gagal-dan-seleksi-gagal.md)
 - [Tim Teknis, Tim Ahli, dan Tim Pendukung](./tim-teknis-tim-ahli-dan-tim-pendukung.md)
+- [Toko Daring](./toko-daring.md)
 - [Tujuan, Kebijakan, dan Prinsip Pengadaan Barang/Jasa](./tujuan-kebijakan-dan-prinsip-pengadaan.md)
 
 ## U

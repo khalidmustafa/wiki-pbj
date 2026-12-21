@@ -27,3 +27,4 @@ Sebagian ketentuan peraturan ini telah dicabut; periksa naskah resmi untuk bagia
 - [Pasal 1320](../kutipan/KUT-0001.md)
 - [Pasal 1338](../kutipan/KUT-0002.md)
 - [Pasal 1478](../kutipan/KUT-0111.md)
+- [Pasal 1807 1813 1815](../kutipan/KUT-2737.md)

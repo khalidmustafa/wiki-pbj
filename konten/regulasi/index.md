@@ -4,7 +4,7 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 268. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 270. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
 ## Undang-Undang (60)
@@ -265,8 +265,9 @@ Jumlah peraturan: 268. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Direktur Jenderal Perbendaharaan Nomor PER-8/PB/2025 tentang Tata Cara Pembayaran Tagihan Pengadaan Barang/Jasa Pemerintah pada Katalog Elektronik atas Beban Anggaran Pendapatan dan Belanja Negara](./peraturan-dirjen-per-8-pb-2025.md) _(Berlaku)_
 - [Peraturan Direktur Jenderal Perbendaharaan Nomor PER-12/PB/2022 tentang Tata Cara Pembayaran atas Beban Anggaran Pendapatan dan Belanja Negara dengan Menggunakan Kartu Kredit Pemerintah Domestik](./peraturan-dirjen-per-12-pb-2022.md) _(Berlaku)_
 
-## Keputusan (16)
+## Keputusan (17)
 
+- [Keputusan Direktur Jenderal Bina Konstruksi Kementerian Pekerjaan Umum Nomor 281/KPTS/DK/2026 tentang Penetapan Standar Skema Sertifikasi Badan Usaha Jasa Konstruksi](./keputusan-dirjen-281-kpts-dk-2026.md) _(Berlaku)_
 - [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 132 Tahun 2026 tentang Pedoman Pengelolaan Pendapatan Negara Bukan Pajak yang Bersumber dari Layanan Pemilihan Penyedia Barang/Jasa dalam Sistem Pengadaan Secara Elektronik](./keputusan-kepala-lkpp-132-2026.md) _(Berlaku)_
 - [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 129 Tahun 2026 tentang Kurikulum Pelatihan Kompetensi Pengadaan Barang/Jasa Pemerintah bagi Pejabat Pembuat Komitmen Tipe B (Model Pembelajaran Blended Learning)](./keputusan-kepala-lkpp-129-2026.md) _(Berlaku)_
 - [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 126 Tahun 2026 tentang Standar Kompetensi bagi Kepala Unit Kerja Pengadaan Barang/Jasa](./keputusan-kepala-lkpp-126-2026.md) _(Berlaku)_
@@ -284,8 +285,9 @@ Jumlah peraturan: 268. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Keputusan Deputi Bidang Transformasi Pengadaan Digital LKPP Nomor 10 Tahun 2024 tentang Penonaktifan Katalog Elektronik Versi 5](./keputusan-deputi-lkpp-10-2024.md) _(Berlaku)_
 - [Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2022 tentang Sistem Manajemen Mutu Sertifikasi Kompetensi Pengadaan Barang/Jasa Pemerintah](./keputusan-deputi-lkpp-2-2022.md) _(Berlaku)_
 
-## Surat Edaran (11)
+## Surat Edaran (12)
 
+- [Surat Direktur Pasar Digital Pengadaan LKPP Nomor 23536/D.2.3/09/2026 tanggal 4 September 2026 hal Himbauan Pelaksanaan E-Purchasing melalui Mini Kompetisi Pasca Terbitnya Peraturan LKPP Nomor 2 Tahun 2026](./surat-edaran-23536-d-2-3-09-2026.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 6 Tahun 2026 tentang Percepatan Pelaksanaan Pengadaan Barang/Jasa Pemerintah Tahun Anggaran 2027](./surat-edaran-6-2026.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 5 Tahun 2026 tentang Penjelasan atas Pelaksanaan Kontrak Pengadaan Barang/Jasa yang Terdampak Perubahan Harga Bahan Bakar Minyak, Barang dan/atau Material Tahun Anggaran 2026](./surat-edaran-5-2026.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2026 tentang Penjelasan atas Pelaksanaan Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2026 tentang Pedoman Persiapan dan Pelaksanaan Pengadaan Barang/Jasa Pemerintah melalui Penyedia](./surat-edaran-3-2026.md) _(Berlaku)_

@@ -58,11 +58,12 @@ Ruang lingkup pengawasan Pengadaan Barang/Jasa meliputi antara lain Pengadaan Be
 
 ## Permasalahan dalam praktik
 
-- **Sistem manajemen keselamatan kontraktor.** Penerapan CSMS dalam pengadaan pemerintah dibahas dalam TJ-0019.
+- **Sistem manajemen keselamatan kontraktor.** Penerapan CSMS dalam pengadaan pemerintah dibahas dalam [TJ-0019](../tanya-jawab/TJ-0019.md).
 - **Rapat persiapan pelaksanaan kontrak.** Pembahasan keselamatan konstruksi dalam rapat persiapan dibahas dalam [TJ-0021](../tanya-jawab/TJ-0021.md).
 
 ## Pertanyaan terkait
 
+- [Apakah CSMS (Contractor Safety Management System) diterapkan dalam PBJ Pemerintah](../tanya-jawab/TJ-0019.md)
 - [Apa yang dibahas dalam rapat persiapan (PCM) dan apa inti RMPK](../tanya-jawab/TJ-0021.md)
 
 ## Lihat juga
