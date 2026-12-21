@@ -4,10 +4,10 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 267. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 268. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
-## Undang-Undang (59)
+## Undang-Undang (60)
 
 - [Undang-Undang Nomor 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan](./uu-27-2026.md) _(Berlaku)_
 - [Undang-Undang Nomor 4 Tahun 2026 tentang Perubahan atas Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan](./uu-4-2026.md) _(Berlaku)_
@@ -68,6 +68,7 @@ Jumlah peraturan: 267. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung](./uu-14-1985.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah](./uu-8-1983.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan](./uu-7-1983.md) _(Berlaku dengan perubahan)_
+- [Kitab Undang-Undang Hukum Perdata (Burgerlijk Wetboek voor Indonesie)](./kuhperdata.md) _(Dicabut sebagian)_
 
 ## Peraturan Pemerintah (34)
 

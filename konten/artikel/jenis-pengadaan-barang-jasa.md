@@ -76,11 +76,12 @@ Sumber tabel: Peraturan LKPP Nomor 3 Tahun 2026, Pasal 2 ayat (3).[^8]
 
 ### Menentukan jenis pengadaan
 
-Penentuan jenis pengadaan untuk pembuatan aplikasi, apakah barang, jasa lainnya, atau jasa konsultansi, dibahas dalam [TJ-0238](../tanya-jawab/TJ-0238.md). Dasar hukum pengadaan konstruksi terintegrasi rancang dan bangun dibahas dalam TJ-0109.
+Penentuan jenis pengadaan untuk pembuatan aplikasi, apakah barang, jasa lainnya, atau jasa konsultansi, dibahas dalam [TJ-0238](../tanya-jawab/TJ-0238.md). Dasar hukum pengadaan konstruksi terintegrasi rancang dan bangun dibahas dalam [TJ-0109](../tanya-jawab/TJ-0109.md).
 
 ## Pertanyaan terkait
 
 - [Jenis pengadaan untuk pembuatan aplikasi: barang, jasa lainnya, atau jasa konsultansi](../tanya-jawab/TJ-0238.md)
+- [Dasar hukum pengadaan konstruksi terintegrasi rancang dan bangun](../tanya-jawab/TJ-0109.md)
 
 ## Lihat juga
 

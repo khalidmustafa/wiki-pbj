@@ -93,11 +93,12 @@ Denda bila perizinan yang diurus pemberi pekerjaan tidak selesai dibahas dalam [
 
 ### Dasar perhitungan dan kewajiban pemberi pekerjaan
 
-Denda pada Kontrak yang sebagian hasilnya sudah dimanfaatkan dibahas dalam [TJ-0144](../tanya-jawab/TJ-0144.md). Sanksi bila pemerintah daerah menunda pembayaran kepada Penyedia dibahas dalam TJ-0253.
+Denda pada Kontrak yang sebagian hasilnya sudah dimanfaatkan dibahas dalam [TJ-0144](../tanya-jawab/TJ-0144.md). Sanksi bila pemerintah daerah menunda pembayaran kepada Penyedia dibahas dalam [TJ-0253](../tanya-jawab/TJ-0253.md).
 
 ## Pertanyaan terkait
 
 - [Denda keterlambatan pada kontrak yang sebagian sudah dimanfaatkan](../tanya-jawab/TJ-0144.md)
+- [Adakah sanksi bila pemerintah daerah menunda pembayaran kepada Penyedia, padahal Penyedia yang terlambat pasti didenda](../tanya-jawab/TJ-0253.md)
 - [Perpanjangan masa pelaksanaan yang tidak diajukan Penyedia: perlukah adendum, dan dari kapan denda dihitung](../tanya-jawab/TJ-0255.md)
 - [Denda keterlambatan bila perizinan yang diurus pemberi pekerjaan tidak selesai](../tanya-jawab/TJ-0268.md)
 - [Dasar aturan bahwa ketentuan denda keterlambatan tidak dapat diubah melalui adendum setelah Kontrak ditandatangani](../tanya-jawab/TJ-0280.md)

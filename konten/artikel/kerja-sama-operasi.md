@@ -77,7 +77,7 @@ Pada permintaan berulang (repeat order) jasa konsultansi konstruksi, batasan pek
 
 ### Kombinasi kualifikasi anggota
 
-Pengalaman badan usaha kecil dalam KSO dengan usaha menengah dibahas dalam TJ-0102. KSO jasa konsultansi antara badan usaha menengah dan badan usaha kecil yang direkturnya orang yang sama dibahas dalam [TJ-0284](../tanya-jawab/TJ-0284.md). KSO sebagai salah satu jalan bagi perusahaan konstruksi daerah yang terbentur segmentasi kualifikasi dibahas dalam [TJ-0015](../tanya-jawab/TJ-0015.md).
+Pengalaman badan usaha kecil dalam KSO dengan usaha menengah dibahas dalam [TJ-0102](../tanya-jawab/TJ-0102.md). KSO jasa konsultansi antara badan usaha menengah dan badan usaha kecil yang direkturnya orang yang sama dibahas dalam [TJ-0284](../tanya-jawab/TJ-0284.md). KSO sebagai salah satu jalan bagi perusahaan konstruksi daerah yang terbentur segmentasi kualifikasi dibahas dalam [TJ-0015](../tanya-jawab/TJ-0015.md).
 
 ### Peran anggota dan leadfirm
 
@@ -86,6 +86,7 @@ KSO jasa konsultansi berdana pinjaman luar negeri yang anggotanya tidak ikut bek
 ## Pertanyaan terkait
 
 - [Jalan sah bagi perusahaan konstruksi daerah yang terbentur segmentasi, SBU, dan kemampuan dasar](../tanya-jawab/TJ-0015.md)
+- [Pengalaman badan usaha kecil dalam KSO dengan usaha menengah](../tanya-jawab/TJ-0102.md)
 - [KSO jasa konsultansi antara badan usaha menengah dan badan usaha kecil yang direkturnya orang yang sama](../tanya-jawab/TJ-0284.md)
 - [Menentukan daftar pendek seleksi jasa konsultansi konstruksi bila nilai teknis kualifikasi peserta sama](../tanya-jawab/TJ-0360.md)
 - [KSO jasa konsultansi berdana pinjaman Bank Dunia: anggota KSO tidak ikut bekerja dan seluruh operasional serta permodalan dijalankan lead firm, apakah melanggar hukum](../tanya-jawab/TJ-0442.md)

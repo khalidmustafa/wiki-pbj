@@ -15,6 +15,8 @@ title: 'Kategori: Sanksi dan Pengawasan'
 
 ## Tanya jawab
 
+- [Adakah ketentuan ganti rugi bila PPK terlambat membayar Penyedia](../tanya-jawab/TJ-0030.md)
+- [Adakah sanksi bila pemerintah daerah menunda pembayaran kepada Penyedia, padahal Penyedia yang terlambat pasti didenda](../tanya-jawab/TJ-0253.md)
 - [Anomali fitur e-Audit Katalog Elektronik (perubahan harga, transaksi berulang, produk baru tayang, kecepatan persetujuan, kesamaan alamat IP): ketentuan apa yang diuji APIP](../tanya-jawab/TJ-0922.md)
 - [Apakah adendum perpanjangan waktu satu kesatuan dengan Kontrak, dan apakah berlaku denda keterlambatan](../tanya-jawab/TJ-0306.md)
 - [Apakah adendum yang melewati tahun anggaran tetap tidak dikenai denda](../tanya-jawab/TJ-0321.md)
@@ -35,6 +37,7 @@ title: 'Kategori: Sanksi dan Pengawasan'
 - [Bila diberi kompensasi waktu karena bukan kesalahan Penyedia, apakah tetap didenda untuk hari kompensasi tersebut](../tanya-jawab/TJ-0529.md)
 - [Bila pemberi mandat menolak bertanggung jawab](../tanya-jawab/TJ-0132.md)
 - [Bolehkah adendum mengubah serah terima bagian Kontrak dari 3 bagian menjadi 10 bagian selama masa pelaksanaan](../tanya-jawab/TJ-0290.md)
+- [Bolehkah Penyedia menahan barang (mebel) sampai dibayar bila pembayaran sering ditunda ke tahun berikutnya](../tanya-jawab/TJ-0018.md)
 - [Bolehkah PPK mewajibkan Penyedia mengambil uang muka dan memberi sanksi bila tidak diambil](../tanya-jawab/TJ-0878.md)
 - [Cara melaporkan dugaan pengadaan yang memprioritaskan penyedia dekat penguasa, dan apakah masuk ranah pidana](../tanya-jawab/TJ-0612.md)
 - [Contoh bunyi adendum pemberian kesempatan](../tanya-jawab/TJ-0217.md)
@@ -63,6 +66,7 @@ title: 'Kategori: Sanksi dan Pengawasan'
 - [Kontraktor tidak mengembalikan retensi yang sudah dicairkan dan tidak memelihara: apakah FHO tetap ditahan](../tanya-jawab/TJ-0245.md)
 - [Lanjutan tender ulang penawar tunggal: satu perusahaan menang empat paket, tender diulang tiga kali, dan alasan gugur yang tidak seragam](../tanya-jawab/TJ-0433.md)
 - [Lanjutan TJ-0454: bila pekerjaan tetap dibayar tanpa perubahan rincian DPA, apakah akan menjadi temuan saat audit](../tanya-jawab/TJ-0520.md)
+- [Lanjutan TJ-0463: dokumen sesuai KAK dan dipakai, tetapi penggantian tenaga ahli tidak sesuai syarat SSUK dan SSKK](../tanya-jawab/TJ-0521.md)
 - [Material tanah urug, pasir, dan batu dari sumber tak berizin untuk pekerjaan konstruksi APBD](../tanya-jawab/TJ-0900.md)
 - [Mengapa pengelolaan Dana BOS sering menjadi temuan dan bagaimana mengelolanya sesuai peraturan](../tanya-jawab/TJ-0481.md)
 - [Nasib kontrak konsultan pengawas ketika kontrak konstruksi diputus karena kesalahan penyedia](../tanya-jawab/TJ-0263.md)
@@ -78,6 +82,7 @@ title: 'Kategori: Sanksi dan Pengawasan'
 - [Pemutusan kontrak konstruksi setelah uji coba SCM III gagal](../tanya-jawab/TJ-0193.md)
 - [Pengadaan barang TA 2026 tidak selesai karena masalah teknis produksi, uang muka 30% sudah diterima: sanksi, adendum jadwal, dan pembayaran bila selesai 2027](../tanya-jawab/TJ-0839.md)
 - [Penyedia dikenai sanksi karena kekurangan volume atau mutu pekerjaan tidak sesuai: apakah otomatis masuk daftar hitam](../tanya-jawab/TJ-0517.md)
+- [Penyedia jasa pendukung administrasi terlambat karena koordinasi lintas instansi: apakah wanprestasi, dan pembayaran yang ditahan](../tanya-jawab/TJ-0328.md)
 - [Penyedia Pengadaan Langsung di bawah Rp200 juta berkinerja dan bersikap buruk: setelah tidak dipilih lagi, masih bisakah dipilih di instansi lain](../tanya-jawab/TJ-0591.md)
 - [Penyedia sengaja menurunkan mutu pekerjaan karena sejak awal ada indikasi jual beli proyek: bagaimana penanganannya](../tanya-jawab/TJ-0617.md)
 - [Penyedia yang beberapa kali pernah dikenai sanksi daftar hitam tetapi sanksinya sudah tidak tayang: mekanisme pengendalian agar tidak lolos](../tanya-jawab/TJ-0793.md)

@@ -13,6 +13,8 @@ title: 'Kategori: Pembayaran dan Jaminan'
 ## Tanya jawab
 
 - [Adakah batas waktu pembayaran kepada Penyedia setelah barang diterima dan BAST ditandatangani](../tanya-jawab/TJ-0864.md)
+- [Adakah ketentuan ganti rugi bila PPK terlambat membayar Penyedia](../tanya-jawab/TJ-0030.md)
+- [Adakah sanksi bila pemerintah daerah menunda pembayaran kepada Penyedia, padahal Penyedia yang terlambat pasti didenda](../tanya-jawab/TJ-0253.md)
 - [Apa yang dibahas dalam rapat persiapan (PCM) dan apa inti RMPK](../tanya-jawab/TJ-0021.md)
 - [Apakah jaminan pelaksanaan wajib diterbitkan bank atau boleh dari perusahaan asuransi](../tanya-jawab/TJ-0025.md)
 - [Apakah jaminan penawaran wajib diterbitkan oleh bank](../tanya-jawab/TJ-0256.md)
@@ -28,6 +30,7 @@ title: 'Kategori: Pembayaran dan Jaminan'
 - [Biaya penginapan hotel dalam rincian biaya perjalanan dinas yang dilaksanakan melalui pihak ketiga: apakah tetap dikenai pajak](../tanya-jawab/TJ-0768.md)
 - [Biaya PNBP layanan pemilihan Penyedia: ditambahkan pada nilai Kontrak/anggaran atau terpisah](../tanya-jawab/TJ-0916.md)
 - [Bolehkah jaminan pelaksanaan diterbitkan perusahaan asuransi di luar daerah domisili Penyedia](../tanya-jawab/TJ-0295.md)
+- [Bolehkah Penyedia menahan barang (mebel) sampai dibayar bila pembayaran sering ditunda ke tahun berikutnya](../tanya-jawab/TJ-0018.md)
 - [Bolehkah PPK mewajibkan Penyedia mengambil uang muka dan memberi sanksi bila tidak diambil](../tanya-jawab/TJ-0878.md)
 - [Bolehkah uang muka dicairkan bersamaan dengan pembayaran termin 1](../tanya-jawab/TJ-0029.md)
 - [Dasar aturan uang muka pekerjaan konstruksi pada Pemda DKI dan dokumen pertanggungjawaban pembayarannya](../tanya-jawab/TJ-0333.md)
@@ -52,6 +55,7 @@ title: 'Kategori: Pembayaran dan Jaminan'
 - [Kontrak lumsum pekerjaan konstruksi tidak selesai 100% di akhir tahun: dapatkah dibayar sesuai progres](../tanya-jawab/TJ-0844.md)
 - [Kontrak lumsum tender barang baru 75% saat masa pemberian kesempatan berakhir: dibayar 75% lewat adendum menjadi harga satuan, tidak dibayar, atau bagaimana](../tanya-jawab/TJ-0943.md)
 - [Lahan pengganti cetak sawah dengan vegetasi lebih berat pada Kontrak lumsum, sudah dikerjakan tanpa MC-0 dan CCO](../tanya-jawab/TJ-0352.md)
+- [Lanjutan TJ-0463: dokumen sesuai KAK dan dipakai, tetapi penggantian tenaga ahli tidak sesuai syarat SSUK dan SSKK](../tanya-jawab/TJ-0521.md)
 - [Lanjutan TJ-0908: SBU Penyedia baru diketahui habis saat pengajuan termin dan pekerjaan sudah selesai](../tanya-jawab/TJ-0911.md)
 - [Makan minum rapat dan jamuan tamu di bawah Rp50 juta: kuitansi atau SPK, dan NPWP siapa untuk penyetoran serta pelaporan pajaknya](../tanya-jawab/TJ-0762.md)
 - [Mekanisme pembayaran kepada Penyedia pada APBD](../tanya-jawab/TJ-0096.md)
@@ -77,6 +81,7 @@ title: 'Kategori: Pembayaran dan Jaminan'
 - [Pengadaan barang selesai 100% sebelum batas waktu Kontrak: serah terima dan pembayaran](../tanya-jawab/TJ-0823.md)
 - [Pengadaan bibit tanaman hutan yang butuh 8–15 bulan: realisasi keuangan T-1 sebagai pesanan dan realisasi fisik T-0](../tanya-jawab/TJ-0807.md)
 - [Pengadaan langsung dengan pagu Rp400 juta: apakah Penyedia tetap wajib menyerahkan jaminan pelaksanaan](../tanya-jawab/TJ-0669.md)
+- [Penyedia jasa pendukung administrasi terlambat karena koordinasi lintas instansi: apakah wanprestasi, dan pembayaran yang ditahan](../tanya-jawab/TJ-0328.md)
 - [Penyedia tanpa modal yang mengandalkan uang muka: memutuskan uang muka tidak diberikan sebelum tender, dan larangan mengubah ketentuan uang muka setelah pemilihan](../tanya-jawab/TJ-0932.md)
 - [PPK baru membayar progres pekerjaan masa PPK lama](../tanya-jawab/TJ-0146.md)
 - [PPK baru menilai harga Kontrak terlalu tinggi menjelang PHO](../tanya-jawab/TJ-0090.md)
