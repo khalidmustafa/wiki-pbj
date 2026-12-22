@@ -7,6 +7,7 @@ title: 'Kategori: Persiapan Pengadaan'
 - [Harga Perkiraan Sendiri](../artikel/harga-perkiraan-sendiri.md)
 - [Pengadaan Berkelanjutan](../artikel/pengadaan-berkelanjutan.md)
 - [Reviu Dokumen Persiapan Pengadaan](../artikel/reviu-dokumen-persiapan-pengadaan.md)
+- [Sistem Manajemen Keselamatan Konstruksi](../artikel/sistem-manajemen-keselamatan-konstruksi.md)
 - [Spesifikasi Teknis dan Kerangka Acuan Kerja](../artikel/spesifikasi-teknis-dan-kerangka-acuan-kerja.md)
 
 ## Tanya jawab
