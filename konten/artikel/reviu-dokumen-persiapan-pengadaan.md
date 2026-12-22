@@ -112,6 +112,7 @@ Lampiran II Peraturan LKPP Nomor 3 Tahun 2026 memuat ketentuan pembahasan bersam
 - [Reviu dokumen persiapan oleh Pokja Pemilihan yang hanya dihadiri tim teknis tanpa PPK atau PPTK](../tanya-jawab/TJ-0265.md)
 - [Reviu dokumen persiapan oleh PP terlewat setelah undangan pengadaan langsung terkirim](../tanya-jawab/TJ-0215.md)
 - [Bolehkah Pokja Pemilihan meminta PPK melampirkan metodologi pelaksanaan dan kurva S pada usulan pemilihan untuk pekerjaan yang pelaksanaannya mendekati akhir tahun](../tanya-jawab/TJ-0513.md)
+- [Siapa yang menentukan metode pemilihan, PPK atau Pejabat Pengadaan/Pokja?](../tanya-jawab/TJ-0392.md)
 - [Bolehkah Pejabat Pengadaan memproses pengadaan langsung saat dinas luar kota, dengan reviu bersama PPK lewat Zoom](../tanya-jawab/TJ-0303.md)
 
 ## Lihat juga

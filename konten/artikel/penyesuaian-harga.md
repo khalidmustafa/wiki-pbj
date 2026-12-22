@@ -78,7 +78,7 @@ Pembayaran penyesuaian harga dilakukan oleh PPK/pejabat penandatangan Kontrak ap
 
 ### Kenaikan harga setelah Kontrak ditandatangani
 
-Pilihan antara menambah nilai Kontrak atau penyesuaian harga ketika harga naik setelah Kontrak ditandatangani dibahas dalam TJ-0128. Perubahan Kontrak karena kenaikan harga BBM pada Kontrak yang bahan utamanya BBM dibahas dalam [TJ-0425](../tanya-jawab/TJ-0425.md).
+Pilihan antara menambah nilai Kontrak atau penyesuaian harga ketika harga naik setelah Kontrak ditandatangani dibahas dalam [TJ-0128](../tanya-jawab/TJ-0128.md). Perubahan Kontrak karena kenaikan harga BBM pada Kontrak yang bahan utamanya BBM dibahas dalam [TJ-0425](../tanya-jawab/TJ-0425.md).
 
 ### Kenaikan harga BBM dan material pada Kontrak Tahun Anggaran 2026
 
@@ -92,6 +92,7 @@ Revisi HPS karena kenaikan harga yang terjadi sebelum paket dipilih dan berkontr
 
 ## Pertanyaan terkait
 
+- [Kenaikan harga setelah kontrak ditandatangani: tambah nilai atau penyesuaian harga](../tanya-jawab/TJ-0128.md)
 - [Bolehkah HPS direvisi karena kenaikan harga yang terjadi sebelum paket dilelang dan berkontrak](../tanya-jawab/TJ-0291.md)
 - [Perubahan Kontrak karena kenaikan harga BBM pada Kontrak yang bahan utamanya BBM (subsidi angkutan perintis)](../tanya-jawab/TJ-0425.md)
 

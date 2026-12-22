@@ -81,7 +81,7 @@ Negosiasi harga merupakan salah satu metode E-purchasing di samping pembelian la
 
 ### Pelaksana negosiasi
 
-Pihak yang melakukan klarifikasi dan negosiasi harga serta peran PPK dibahas dalam TJ-0395. PPK yang bernegosiasi langsung dengan penyedia layanan internet dibahas dalam [TJ-0397](../tanya-jawab/TJ-0397.md).
+Pihak yang melakukan klarifikasi dan negosiasi harga serta peran PPK dibahas dalam [TJ-0395](../tanya-jawab/TJ-0395.md). PPK yang bernegosiasi langsung dengan penyedia layanan internet dibahas dalam [TJ-0397](../tanya-jawab/TJ-0397.md).
 
 ### Negosiasi dalam E-purchasing
 
@@ -103,6 +103,7 @@ Pembulatan nilai hasil negosiasi yang memuat sen dalam Kontrak dibahas dalam [TJ
 - [E-purchasing jasa konsultansi dan jasa lainnya melalui negosiasi dan mini kompetisi dari sisi penyedia, serta kurasi produk katalog](../tanya-jawab/TJ-0353.md)
 - [Bolehkah nilai hasil negosiasi yang memuat sen dibulatkan dalam Kontrak](../tanya-jawab/TJ-0363.md)
 - [Pengadaan di bawah Rp50 juta: bolehkah membeli di Katalog Elektronik melalui negosiasi, bukan pembelian langsung?](../tanya-jawab/TJ-0393.md)
+- [Siapa yang melakukan klarifikasi dan negosiasi harga, dan apa peran PPK?](../tanya-jawab/TJ-0395.md)
 - [Bolehkah PPK bernegosiasi langsung dengan penyedia internet (ISP) karena kualitas layanan di dusun diragukan?](../tanya-jawab/TJ-0397.md)
 - [Mini kompetisi barang gagal karena tidak ada penyedia yang memenuhi syarat. Bolehkah dilanjutkan dengan negosiasi harga?](../tanya-jawab/TJ-0398.md)
 - [Sewa mesin fotokopi Rp1 miliar untuk banyak satuan kerja: bolehkah e-purchasing dengan negosiasi?](../tanya-jawab/TJ-0401.md)

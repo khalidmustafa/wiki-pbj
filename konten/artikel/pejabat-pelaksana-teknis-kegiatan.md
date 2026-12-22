@@ -98,6 +98,8 @@ Syarat jabatan struktural satu tingkat di bawah PA atau KPA dan kemungkinan mene
 
 ## Pertanyaan terkait
 
+- [Perbedaan PPK dan PPTK](../tanya-jawab/TJ-0119.md)
+- [Apakah PPTK wajib menandatangani kontrak pengadaan](../tanya-jawab/TJ-0005.md)
 - [Penyusunan dan penetapan HPS oleh PPTK](../tanya-jawab/TJ-0122.md)
 - [Dasar aturan PPTK harus satu tingkat di bawah PA/KPA, dan bolehkah pegawai yang berkapasitas (bersertifikat) ditetapkan sebagai PPTK karena beban kerja](../tanya-jawab/TJ-0494.md)
 - [Kepala subbagian keuangan sebagai PPTK](../tanya-jawab/TJ-0087.md)

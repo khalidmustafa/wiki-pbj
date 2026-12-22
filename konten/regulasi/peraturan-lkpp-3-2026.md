@@ -293,6 +293,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 - [Lampiran II angka 3.2.2 huruf c 3.3.1 3.3.2](../kutipan/KUT-2094.md)
 - [Lampiran II angka 3.4 paragraf 1 2](../kutipan/KUT-0507.md)
 - [Lampiran II angka 3.4.1 angka 1 huruf a](../kutipan/KUT-0512.md)
+- [Lampiran II angka 3.4.1 angka 1 huruf b](../kutipan/KUT-2753.md)
 - [Lampiran II angka 3.4.1 angka 1 huruf c](../kutipan/KUT-0095.md)
 - [Lampiran II angka 3.4.1 angka 1 huruf c](../kutipan/KUT-0210.md)
 - [Lampiran II angka 3.4.1 angka 1 huruf d e](../kutipan/KUT-2579.md)

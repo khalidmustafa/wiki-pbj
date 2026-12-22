@@ -85,7 +85,7 @@ Dasar aturan bahwa ketentuan denda keterlambatan tidak dapat diubah melalui aden
 
 ### Denda, perpanjangan waktu, dan pemberian kesempatan
 
-Jumlah pemberian kesempatan, pelaksanaannya melewati tahun anggaran, dan dendanya dibahas dalam TJ-0124. Perpanjangan masa pelaksanaan yang tidak diajukan Penyedia dan saat mulai dihitungnya denda dibahas dalam [TJ-0255](../tanya-jawab/TJ-0255.md). Adendum perpanjangan waktu dan berlakunya denda dibahas dalam [TJ-0306](../tanya-jawab/TJ-0306.md) dan [TJ-0321](../tanya-jawab/TJ-0321.md).
+Jumlah pemberian kesempatan, pelaksanaannya melewati tahun anggaran, dan dendanya dibahas dalam [TJ-0124](../tanya-jawab/TJ-0124.md). Perpanjangan masa pelaksanaan yang tidak diajukan Penyedia dan saat mulai dihitungnya denda dibahas dalam [TJ-0255](../tanya-jawab/TJ-0255.md). Adendum perpanjangan waktu dan berlakunya denda dibahas dalam [TJ-0306](../tanya-jawab/TJ-0306.md) dan [TJ-0321](../tanya-jawab/TJ-0321.md).
 
 ### Keterlambatan yang bukan kesalahan Penyedia
 
@@ -97,6 +97,7 @@ Denda pada Kontrak yang sebagian hasilnya sudah dimanfaatkan dibahas dalam [TJ-0
 
 ## Pertanyaan terkait
 
+- [Pemberian kesempatan kepada Penyedia: jumlah, melewati tahun anggaran, dan denda](../tanya-jawab/TJ-0124.md)
 - [Denda keterlambatan pada kontrak yang sebagian sudah dimanfaatkan](../tanya-jawab/TJ-0144.md)
 - [Adakah sanksi bila pemerintah daerah menunda pembayaran kepada Penyedia, padahal Penyedia yang terlambat pasti didenda](../tanya-jawab/TJ-0253.md)
 - [Perpanjangan masa pelaksanaan yang tidak diajukan Penyedia: perlukah adendum, dan dari kapan denda dihitung](../tanya-jawab/TJ-0255.md)

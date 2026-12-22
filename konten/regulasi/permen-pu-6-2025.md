@@ -30,3 +30,4 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [Lampiran I huruf A KBLI 43224 ruang lingkup dan subklasifikasi IN008](../kutipan/KUT-2602.md)
 - [Lampiran I huruf A standar KBLI 43216 angka 1 dan angka 4 huruf a](../kutipan/KUT-2367.md)
 - [Pasal 1 angka 14](../kutipan/KUT-2362.md)
+- [Pasal 20 ayat 1 2 dan Pasal 21 ayat 2 3 6 7](../kutipan/KUT-2752.md)

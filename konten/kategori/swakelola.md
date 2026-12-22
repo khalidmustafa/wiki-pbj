@@ -35,6 +35,7 @@ title: 'Kategori: Swakelola'
 - [Pengadaan Langsung untuk tenaga pendamping PPK pada kegiatan Swakelola tipe IV](../tanya-jawab/TJ-0728.md)
 - [Pengadaan material (pasir, batu, besi) untuk pemeliharaan saluran secara swakelola oleh pegawai sendiri](../tanya-jawab/TJ-0224.md)
 - [Pengadaan melalui Penyedia dalam setiap tipe Swakelola](../tanya-jawab/TJ-0183.md)
+- [Pengawasan pekerjaan konstruksi oleh tim internal perangkat daerah (swakelola) sebagai pengganti konsultan pengawas](../tanya-jawab/TJ-0001.md)
 - [Peran komite sekolah dalam rehabilitasi sekolah secara swakelola yang didanai kementerian (revitalisasi satuan pendidikan)](../tanya-jawab/TJ-0713.md)
 - [Pertanggungjawaban (SPJ) upah tukang dalam pemeliharaan gedung kantor secara Swakelola](../tanya-jawab/TJ-0281.md)
 - [Plt kepala sekolah pensiun di tengah revitalisasi sekolah](../tanya-jawab/TJ-0214.md)

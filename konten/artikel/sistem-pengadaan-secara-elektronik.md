@@ -86,7 +86,7 @@ Penggunaan fitur pencatatan untuk jasa lainnya perorangan tersebut dilakukan set
 
 ### Fitur pencatatan dan transaksional
 
-Waktu penggunaan fitur pencatatan dibahas dalam TJ-0402. Dokumen untuk pengadaan langsung barang Rp20 juta melalui fitur pencatatan dibahas dalam [TJ-0474](../tanya-jawab/TJ-0474.md). Sewa gedung kantor di bawah Rp200 juta dari pemilik perorangan dibahas dalam [TJ-0346](../tanya-jawab/TJ-0346.md).
+Waktu penggunaan fitur pencatatan dibahas dalam [TJ-0402](../tanya-jawab/TJ-0402.md). Dokumen untuk pengadaan langsung barang Rp20 juta melalui fitur pencatatan dibahas dalam [TJ-0474](../tanya-jawab/TJ-0474.md). Sewa gedung kantor di bawah Rp200 juta dari pemilik perorangan dibahas dalam [TJ-0346](../tanya-jawab/TJ-0346.md).
 
 ### Dokumen elektronik
 
@@ -94,6 +94,7 @@ Hubungan dokumen unggahan SPSE dan dokumen fisik dalam evaluasi dibahas dalam [T
 
 ## Pertanyaan terkait
 
+- [Kapan memakai fitur pencatatan, dan siapa pelaksana mini kompetisi?](../tanya-jawab/TJ-0402.md)
 - [Dokumen yang perlu disiapkan untuk pengadaan langsung barang Rp20 juta melalui fitur pencatatan (Peraturan LKPP 3/2026)](../tanya-jawab/TJ-0474.md)
 - [Sewa gedung kantor di bawah Rp200 juta dari pemilik perorangan: wajib Pengadaan Langsung di SPSE transaksional atau sewa langsung](../tanya-jawab/TJ-0346.md)
 - [Dokumen unggahan SPSE dan dokumen fisik dalam evaluasi](../tanya-jawab/TJ-0051.md)

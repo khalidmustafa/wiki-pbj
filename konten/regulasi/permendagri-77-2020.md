@@ -46,6 +46,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 - [Lampiran BAB V huruf A angka 6 7](../kutipan/KUT-2429.md)
 - [Lampiran BAB V huruf L angka 1 paragraf ketentuan huruf b dan c](../kutipan/KUT-2237.md)
 - [Lampiran BAB V huruf O angka 1 huruf f](../kutipan/KUT-2238.md)
+- [Lampiran BAB V huruf O angka 1 huruf g](../kutipan/KUT-2754.md)
 - [Lampiran BAB V huruf O angka 1 huruf g angka 7](../kutipan/KUT-2646.md)
 - [Lampiran BAB V huruf O angka 1 huruf k m](../kutipan/KUT-2318.md)
 - [Lampiran BAB V huruf O angka 2 huruf d angka 2 huruf a](../kutipan/KUT-0440.md)

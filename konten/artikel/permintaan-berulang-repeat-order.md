@@ -83,11 +83,11 @@ Pemberlakuan permintaan berulang berdasarkan Peraturan LKPP Nomor 3 Tahun 2026 d
 
 ### Syarat dan dasar pekerjaan pertama
 
-Pekerjaan hasil mini kompetisi sebagai dasar permintaan berulang dibahas dalam [TJ-0400](../tanya-jawab/TJ-0400.md). Syarat permintaan berulang jasa konsultansi konstruksi dan alasan waktu seleksi yang tidak cukup dibahas dalam TJ-0309. Makna ketua tim "sama/tetap" dalam permintaan berulang jasa konsultansi dibahas dalam [TJ-0229](../tanya-jawab/TJ-0229.md).
+Pekerjaan hasil mini kompetisi sebagai dasar permintaan berulang dibahas dalam [TJ-0400](../tanya-jawab/TJ-0400.md). Syarat permintaan berulang jasa konsultansi konstruksi dan alasan waktu seleksi yang tidak cukup dibahas dalam [TJ-0309](../tanya-jawab/TJ-0309.md). Makna ketua tim "sama/tetap" dalam permintaan berulang jasa konsultansi dibahas dalam [TJ-0229](../tanya-jawab/TJ-0229.md).
 
 ### Persyaratan kinerja
 
-Keberlakuan syarat kinerja, termasuk kinerja "sangat baik" untuk permintaan berulang, dibahas dalam TJ-0413. Penyedia yang sudah dinilai sangat baik lalu terdapat temuan audit dibahas dalam [TJ-0335](../tanya-jawab/TJ-0335.md).
+Keberlakuan syarat kinerja, termasuk kinerja "sangat baik" untuk permintaan berulang, dibahas dalam [TJ-0413](../tanya-jawab/TJ-0413.md). Penyedia yang sudah dinilai sangat baik lalu terdapat temuan audit dibahas dalam [TJ-0335](../tanya-jawab/TJ-0335.md).
 
 ### Banyak paket untuk satu Penyedia
 
@@ -97,8 +97,10 @@ Satu konsultan yang memperoleh banyak paket dibahas dalam [TJ-0154](../tanya-jaw
 
 - [Satu konsultan memenangkan banyak paket](../tanya-jawab/TJ-0154.md)
 - [Makna ketua tim "sama/tetap" dalam repeat order jasa konsultansi](../tanya-jawab/TJ-0229.md)
+- [Syarat repeat order jasa konsultansi konstruksi dan alasan waktu seleksi tidak cukup](../tanya-jawab/TJ-0309.md)
 - [Repeat order: Penyedia sudah dinilai sangat baik, kemudian audit BPK/Inspektorat menemukan temuan besar](../tanya-jawab/TJ-0335.md)
 - [Apakah hasil mini kompetisi dapat dilanjutkan dengan repeat order?](../tanya-jawab/TJ-0400.md)
+- [Apakah syarat kinerja (mis. minimal 'cukup' pada PL, minimal 'baik' pada tender) sudah berlaku?](../tanya-jawab/TJ-0413.md)
 
 ## Lihat juga
 

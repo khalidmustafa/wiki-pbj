@@ -87,6 +87,7 @@ Pengelola Pengadaan Barang/Jasa dapat ditugaskan sebagai Pejabat Pengadaan dan/a
 - [Tanggung jawab tender yang dilaksanakan Pokja Pemilihan atas penetapan kepala UKPBJ](../tanya-jawab/TJ-0204.md)
 - [Bolehkah PPK di BP2JK menjadi Pokja Pemilihan untuk paket pengadaan unit organisasi lain (Bina Marga, SDA, Cipta Karya, Prasarana Strategis)](../tanya-jawab/TJ-0448.md)
 - [Reviu dokumen persiapan oleh Pokja Pemilihan yang hanya dihadiri tim teknis tanpa PPK atau PPTK](../tanya-jawab/TJ-0265.md)
+- [Siapa yang menentukan metode pemilihan, PPK atau Pejabat Pengadaan/Pokja?](../tanya-jawab/TJ-0392.md)
 
 ## Lihat juga
 
