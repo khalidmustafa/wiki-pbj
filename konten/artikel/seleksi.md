@@ -80,7 +80,7 @@ Bila Seleksi ulang gagal, Pokja Pemilihan dengan persetujuan PA/KPA melakukan Pe
 
 ### Daftar pendek dan kualifikasi
 
-Penentuan daftar pendek Seleksi jasa konsultansi konstruksi bila nilai teknis kualifikasi peserta sama dibahas dalam [TJ-0360](../tanya-jawab/TJ-0360.md). Peserta dengan nilai sama dalam daftar pendek yang paling banyak 7 dibahas dalam [TJ-0409](../tanya-jawab/TJ-0409.md). Batas maksimal pengalaman sejenis dalam Seleksi konsultan dibahas dalam TJ-0163.
+Penentuan daftar pendek Seleksi jasa konsultansi konstruksi bila nilai teknis kualifikasi peserta sama dibahas dalam [TJ-0360](../tanya-jawab/TJ-0360.md). Peserta dengan nilai sama dalam daftar pendek yang paling banyak 7 dibahas dalam [TJ-0409](../tanya-jawab/TJ-0409.md). Batas maksimal pengalaman sejenis dalam Seleksi konsultan dibahas dalam [TJ-0163](../tanya-jawab/TJ-0163.md).
 
 ### Waktu Seleksi
 
@@ -90,6 +90,7 @@ Waktu Seleksi yang lebih lama dari waktu pelaksanaan pekerjaan dibahas dalam [TJ
 
 - [Menentukan daftar pendek seleksi jasa konsultansi konstruksi bila nilai teknis kualifikasi peserta sama](../tanya-jawab/TJ-0360.md)
 - [Daftar pendek seleksi konsultansi maksimal 7. Bagaimana bila beberapa perusahaan (termasuk perusahaan baru) bernilai sama?](../tanya-jawab/TJ-0409.md)
+- [Batas maksimal pengalaman sejenis dalam seleksi konsultan](../tanya-jawab/TJ-0163.md)
 - [Waktu seleksi lebih lama dari waktu pelaksanaan](../tanya-jawab/TJ-0174.md)
 
 ## Lihat juga

@@ -26,6 +26,7 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [Lampiran III huruf A angka 3 dan Tabel A B C baris Rp10 miliar dan Tabel A Rp25 miliar](../kutipan/KUT-0133.md)
 - [Lampiran IV huruf A angka 5](../kutipan/KUT-2449.md)
 - [Lampiran IV huruf A angka 9 dan huruf D huruf f](../kutipan/KUT-2320.md)
+- [Lampiran IV huruf A angka 11 pembuka dan huruf j l](../kutipan/KUT-2792.md)
 - [Lampiran IV huruf C angka 6 dan 7](../kutipan/KUT-2450.md)
 - [Pasal 1 angka 1 Pasal 2 ayat 3 Pasal 20 Pasal 23 Pasal 24 ayat 1 3](../kutipan/KUT-0132.md)
 - [Pasal 9](../kutipan/KUT-0716.md)

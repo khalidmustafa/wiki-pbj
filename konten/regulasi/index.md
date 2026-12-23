@@ -4,15 +4,16 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 274. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 280. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
-## Undang-Undang (61)
+## Undang-Undang (64)
 
 - [Undang-Undang Nomor 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan](./uu-27-2026.md) _(Berlaku)_
 - [Undang-Undang Nomor 4 Tahun 2026 tentang Perubahan atas Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan](./uu-4-2026.md) _(Berlaku)_
 - [Undang-Undang Nomor 1 Tahun 2026 tentang Penyesuaian Pidana](./uu-1-2026.md) _(Berlaku)_
 - [Undang-Undang Nomor 16 Tahun 2025 tentang Perubahan Keempat atas Undang-Undang Nomor 19 Tahun 2003 tentang Badan Usaha Milik Negara](./uu-16-2025.md) _(Berlaku)_
+- [Undang-Undang Nomor 1 Tahun 2024 tentang Perubahan Kedua atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik](./uu-1-2024.md) _(Dicabut sebagian)_
 - [Undang-Undang Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara](./uu-20-2023.md) _(Berlaku)_
 - [Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja menjadi Undang-Undang](./uu-6-2023.md) _(Berlaku)_
 - [Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan](./uu-4-2023.md) _(Berlaku dengan perubahan)_
@@ -26,6 +27,7 @@ Jumlah peraturan: 274. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Undang-Undang Nomor 19 Tahun 2019 tentang Perubahan Kedua atas Undang-Undang Nomor 30 Tahun 2002 tentang Komisi Pemberantasan Tindak Pidana Korupsi](./uu-19-2019.md) _(Berlaku)_
 - [Undang-Undang Nomor 15 Tahun 2019 tentang Perubahan atas Undang-Undang Nomor 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan](./uu-15-2019.md) _(Berlaku)_
 - [Undang-Undang Nomor 2 Tahun 2017 tentang Jasa Konstruksi](./uu-2-2017.md) _(Berlaku dengan perubahan)_
+- [Undang-Undang Nomor 19 Tahun 2016 tentang Perubahan atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik](./uu-19-2016.md) _(Dicabut sebagian)_
 - [Undang-Undang Nomor 10 Tahun 2016 tentang Perubahan Kedua atas Undang-Undang Nomor 1 Tahun 2015 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2014 tentang Pemilihan Gubernur, Bupati, dan Walikota menjadi Undang-Undang](./uu-10-2016.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 1 Tahun 2016 tentang Penjaminan](./uu-1-2016.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua atas Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah](./uu-9-2015.md) _(Berlaku)_
@@ -48,6 +50,7 @@ Jumlah peraturan: 274. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Undang-Undang Nomor 21 Tahun 2008 tentang Perbankan Syariah](./uu-21-2008.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 20 Tahun 2008 tentang Usaha Mikro, Kecil, dan Menengah](./uu-20-2008.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 14 Tahun 2008 tentang Keterbukaan Informasi Publik](./uu-14-2008.md) _(Berlaku dengan perubahan)_
+- [Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik](./uu-11-2008.md) _(Dicabut sebagian)_
 - [Undang-Undang Nomor 40 Tahun 2007 tentang Perseroan Terbatas](./uu-40-2007.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 25 Tahun 2007 tentang Penanaman Modal](./uu-25-2007.md) _(Berlaku dengan perubahan)_
 - [Undang-Undang Nomor 15 Tahun 2006 tentang Badan Pemeriksa Keuangan](./uu-15-2006.md) _(Berlaku dengan perubahan)_
@@ -71,11 +74,12 @@ Jumlah peraturan: 274. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan](./uu-7-1983.md) _(Berlaku dengan perubahan)_
 - [Kitab Undang-Undang Hukum Perdata (Burgerlijk Wetboek voor Indonesie)](./kuhperdata.md) _(Dicabut sebagian)_
 
-## Peraturan Pemerintah (34)
+## Peraturan Pemerintah (35)
 
 - [Peraturan Pemerintah Nomor 38 Tahun 2026 tentang Pengelolaan Badan Usaha Milik Negara](./pp-38-2026.md) _(Berlaku)_
 - [Peraturan Pemerintah Nomor 49 Tahun 2025 tentang Perubahan Kedua atas Peraturan Pemerintah Nomor 36 Tahun 2021 tentang Pengupahan](./pp-49-2025.md) _(Berlaku)_
 - [Peraturan Pemerintah Nomor 28 Tahun 2025 tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko](./pp-28-2025.md) _(Berlaku)_
+- [Peraturan Pemerintah Nomor 41 Tahun 2024 tentang Rencana Kerja dan Anggaran Otoritas Jasa Keuangan dan Pungutan di Sektor Jasa Keuangan](./pp-41-2024.md) _(Berlaku)_
 - [Peraturan Pemerintah Nomor 39 Tahun 2023 tentang Perubahan atas Peraturan Pemerintah Nomor 19 Tahun 2021 tentang Penyelenggaraan Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum](./pp-39-2023.md) _(Berlaku)_
 - [Peraturan Pemerintah Nomor 36 Tahun 2021 tentang Pengupahan](./pp-36-2021.md) _(Berlaku dengan perubahan)_
 - [Peraturan Pemerintah Nomor 19 Tahun 2021 tentang Penyelenggaraan Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum](./pp-19-2021.md) _(Berlaku dengan perubahan)_
@@ -302,10 +306,12 @@ Jumlah peraturan: 274. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Edaran Kepala Badan Kepegawaian Negara Nomor 1/SE/I/2021 tentang Kewenangan Pelaksana Harian dan Pelaksana Tugas dalam Aspek Kepegawaian](./surat-edaran-1-se-i-2021.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 29 Tahun 2020 tentang Panduan Penyusunan Peraturan Pengadaan Barang/Jasa pada Badan Layanan Umum](./surat-edaran-29-2020.md) _(Berlaku)_
 
-## Lainnya (6)
+## Lainnya (8)
 
 - [Instruksi Presiden Nomor 17 Tahun 2025 tentang Percepatan Pembangunan Fisik Gerai, Pergudangan, dan Kelengkapan Koperasi Desa/Kelurahan Merah Putih](./instruksi-presiden-nomor-17-tahun-2025-tentang-percepatan-pembangunan-fisik-gerai-pergudangan-dan-kelengkapan-koperasi-desa-kelurahan-merah-putih.md) _(Berlaku)_
 - [Keputusan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 943/KPTS/M/2024 tentang Pedoman Perhitungan Standar Harga Satuan Tertinggi dan Tabel Daftar Komponen Biaya Pembangunan Bangunan Gedung Negara](./keputusan-menteri-pekerjaan-umum-dan-perumahan-rakyat-nomor-943-kpts-m-2024-tentang-pedoman-perhitungan-standar-harga-satuan-tertinggi-dan-tabel-daftar-komponen-biaya-pembangunan-bangunan-gedung-negara.md) _(Berlaku)_
+- [Peraturan Otoritas Jasa Keuangan Nomor 2 Tahun 2024 tentang Penerapan Tata Kelola Syariah bagi Bank Umum Syariah dan Unit Usaha Syariah](./peraturan-otoritas-jasa-keuangan-nomor-2-tahun-2024-tentang-penerapan-tata-kelola-syariah-bagi-bank-umum-syariah-dan-unit-usaha-syariah.md) _(Berlaku)_
+- [Peraturan Otoritas Jasa Keuangan Nomor 17 Tahun 2023 tentang Penerapan Tata Kelola bagi Bank Umum](./peraturan-otoritas-jasa-keuangan-nomor-17-tahun-2023-tentang-penerapan-tata-kelola-bagi-bank-umum.md) _(Berlaku)_
 - [Peraturan Bupati Jombang Nomor 68 Tahun 2022 tentang Pedoman Kerjasama Publikasi Pemerintah Kabupaten Jombang dengan Media Massa](./peraturan-bupati-jombang-nomor-68-tahun-2022-tentang-pedoman-kerjasama-publikasi-pemerintah-kabupaten-jombang-dengan-media-massa.md) _(Berlaku)_
 - [Peraturan Otoritas Jasa Keuangan Nomor 9/POJK.05/2022 tentang Pengawasan Lembaga Pembiayaan Ekspor Indonesia](./peraturan-otoritas-jasa-keuangan-nomor-9-pojk-05-2022-tentang-pengawasan-lembaga-pembiayaan-ekspor-indonesia.md) _(Berlaku)_
 - [Instruksi Presiden Nomor 2 Tahun 2021 tentang Optimalisasi Pelaksanaan Program Jaminan Sosial Ketenagakerjaan](./instruksi-presiden-nomor-2-tahun-2021-tentang-optimalisasi-pelaksanaan-program-jaminan-sosial-ketenagakerjaan.md) _(Berlaku)_

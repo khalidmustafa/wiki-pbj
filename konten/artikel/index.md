@@ -98,6 +98,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 - [Penilaian Kinerja Penyedia](./penilaian-kinerja-penyedia.md)
 - [Penunjukan Langsung](./penunjukan-langsung.md)
 - [Penyedia Barang/Jasa Pemerintah](./penyedia-barang-jasa-pemerintah.md)
+- [Penyedia Perseorangan dan Perseroan Perorangan](./penyedia-perseorangan-dan-perseroan-perorangan.md)
 - [Penyelesaian Sengketa Kontrak](./penyelesaian-sengketa-kontrak.md)
 - [Penyesuaian Harga](./penyesuaian-harga.md)
 - [Peran Usaha Mikro, Usaha Kecil, dan Koperasi](./peran-usaha-mikro-usaha-kecil-dan-koperasi.md)

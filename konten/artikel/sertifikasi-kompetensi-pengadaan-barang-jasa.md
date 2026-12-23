@@ -79,7 +79,7 @@ Keputusan Kepala LKPP 126/2026 menetapkan standar kompetensi teknis bagi Kepala 
 
 ## Permasalahan dalam praktik
 
-- **Sertifikat level-1 dan Sertifikat Kompetensi PPK.** Apakah Sertifikat PBJ Level-1 cukup untuk menjadi PPK dibahas dalam TJ-0033; PPK yang memiliki Sertifikat Kompetensi PPK tetapi belum mengikuti pelatihan tingkat dasar dibahas dalam [TJ-0597](../tanya-jawab/TJ-0597.md).
+- **Sertifikat level-1 dan Sertifikat Kompetensi PPK.** Apakah Sertifikat PBJ Level-1 cukup untuk menjadi PPK dibahas dalam [TJ-0033](../tanya-jawab/TJ-0033.md); PPK yang memiliki Sertifikat Kompetensi PPK tetapi belum mengikuti pelatihan tingkat dasar dibahas dalam [TJ-0597](../tanya-jawab/TJ-0597.md).
 - **Cara mengikuti sertifikasi.** Alur mengikuti sertifikasi kompetensi PBJ dibahas dalam [TJ-0068](../tanya-jawab/TJ-0068.md).
 - **Masa berlaku.** Kapan sertifikat kompetensi PBJ tidak berlaku lagi dibahas dalam [TJ-0178](../tanya-jawab/TJ-0178.md).
 - **PPK belum bersertifikat sesuai tipologi.** Penunjukan PPK yang belum bersertifikat sesuai tipologi dibahas dalam [TJ-0251](../tanya-jawab/TJ-0251.md).
@@ -88,6 +88,7 @@ Keputusan Kepala LKPP 126/2026 menetapkan standar kompetensi teknis bagi Kepala 
 
 ## Pertanyaan terkait
 
+- [Apakah PPK wajib memiliki sertifikat kompetensi, dan apakah Sertifikat PBJ Level 1 cukup](../tanya-jawab/TJ-0033.md)
 - [Proses mengikuti sertifikasi kompetensi PBJ](../tanya-jawab/TJ-0068.md)
 - [Kapan sertifikat kompetensi PBJ tidak berlaku lagi](../tanya-jawab/TJ-0178.md)
 - [Bolehkah pegawai yang belum bersertifikat kompetensi PPK sesuai tipologi ditunjuk menjadi PPK pada TA 2027](../tanya-jawab/TJ-0251.md)

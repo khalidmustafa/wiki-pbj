@@ -95,6 +95,7 @@ title: 'Kategori: Perencanaan'
 - [Pekerjaan pagar rumah dinas 2021 atas perintah lisan tanpa SPK dan tanpa anggaran, anggaran baru ada di DPA 2022 tetapi tidak boleh dicairkan: apakah rekanan berhak menuntut](../tanya-jawab/TJ-0912.md)
 - [Pelatihan bagi pelaku usaha yang dirangkai pemberian sarana prasarana: Swakelola tipe III atau Pengadaan Langsung](../tanya-jawab/TJ-0779.md)
 - [Pemaketan satu paket yang berisi peralatan khusus dan kendaraan khusus (tidak ada di katalog), peralatan dan kendaraan pendukung (ada di katalog), serta garasi](../tanya-jawab/TJ-0819.md)
+- [Pembayaran 100 persen DED konsultan perencana sebelum pembangunan fisik](../tanya-jawab/TJ-0189.md)
 - [Pembayaran pekerjaan yang diperintahkan sebelum anggaran tersedia](../tanya-jawab/TJ-0044.md)
 - [Pembayaran tiket perjalanan dinas: dapat dibayar sebelum keberangkatan atau harus reimburse](../tanya-jawab/TJ-0543.md)
 - [Pemberian kesempatan lewat akhir tahun anggaran ketika progres belum 75%, meskipun Penyedia bersedia dikenai denda](../tanya-jawab/TJ-0763.md)

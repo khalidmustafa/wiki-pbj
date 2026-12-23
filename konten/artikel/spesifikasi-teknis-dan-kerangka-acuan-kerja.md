@@ -85,7 +85,7 @@ Untuk pekerjaan konstruksi/jasa konsultansi konstruksi, dokumen persiapan pengad
 
 ### Kecukupan spesifikasi dan desain
 
-Langkah Penyedia bila PPK pekerjaan konstruksi tidak menyiapkan DED atau spesifikasi teknis yang memadai dibahas dalam TJ-0149. Pengadaan langsung pekerjaan konstruksi tanpa DED dibahas dalam TJ-0310.
+Langkah Penyedia bila PPK pekerjaan konstruksi tidak menyiapkan DED atau spesifikasi teknis yang memadai dibahas dalam [TJ-0149](../tanya-jawab/TJ-0149.md). Pengadaan langsung pekerjaan konstruksi tanpa DED dibahas dalam TJ-0310.
 
 ### Penyebutan merek
 
@@ -101,6 +101,7 @@ Kewajiban Penyedia melaksanakan pekerjaan sesuai spesifikasi dalam Kontrak dibah
 
 ## Pertanyaan terkait
 
+- [PPK tidak menyiapkan DED atau spesifikasi teknis yang memadai](../tanya-jawab/TJ-0149.md)
 - [Produk ber-TKDN di katalog tidak sesuai kebutuhan dan lebih mahal dari produk tanpa TKDN](../tanya-jawab/TJ-0230.md)
 - [Apakah pekerjaan cukup dilaksanakan sesuai spesifikasi dalam Kontrak](../tanya-jawab/TJ-0323.md)
 - [Penambahan dana dan waktu pelaksanaan saat Kontrak berjalan: cukup adendum KAK/spesifikasi teknis atau wajib adendum Kontrak](../tanya-jawab/TJ-0332.md)
