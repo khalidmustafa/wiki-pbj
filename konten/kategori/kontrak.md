@@ -173,6 +173,7 @@ title: 'Kategori: Kontrak'
 - [Pengadaan perawatan kendaraan dinas setahun Rp400 juta saat jenis kerusakan dan suku cadang belum diketahui](../tanya-jawab/TJ-0350.md)
 - [Penggantian personel kontraktor: dievaluasi konsultan supervisi atau diputuskan PPK](../tanya-jawab/TJ-0482.md)
 - [Penghentian sementara Kontrak konsultansi yang hampir berakhir karena birokrasi pihak ketiga](../tanya-jawab/TJ-0274.md)
+- [Penulisan identitas penanda tangan dalam Kontrak: Pejabat Penandatangan Kontrak atau jabatannya (PA/KPA/PPK)](../tanya-jawab/TJ-0974.md)
 - [Penundaan pekerjaan aspal karena stok aspal kosong sampai Februari](../tanya-jawab/TJ-0949.md)
 - [Penyedia jasa pendukung administrasi terlambat karena koordinasi lintas instansi: apakah wanprestasi, dan pembayaran yang ditahan](../tanya-jawab/TJ-0328.md)
 - [Penyedia sengaja menurunkan mutu pekerjaan karena sejak awal ada indikasi jual beli proyek: bagaimana penanganannya](../tanya-jawab/TJ-0617.md)

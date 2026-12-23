@@ -98,6 +98,7 @@ title: 'Kategori: Pembayaran dan Jaminan'
 - [PPK menandatangani dokumen dengan cap "verifikasi" bernama PPK, hanya sebagai verifikasi: bolehkah](../tanya-jawab/TJ-0338.md)
 - [PPK tahun 2024 dan pembayaran yang tertunda sampai 2026: siapa yang menandatangani berkas pembayaran](../tanya-jawab/TJ-0344.md)
 - [PPK tidak memahami tupoksi, retensi 5% dicairkan kontraktor tanpa pemeliharaan, dan bangunan TA 2025 belum FHO](../tanya-jawab/TJ-0244.md)
+- [Prestasi pekerjaan melampaui termin dalam Kontrak: bolehkah dibayar melebihi termin yang ditetapkan](../tanya-jawab/TJ-0973.md)
 - [Retensi 5% dicairkan tanpa jaminan pemeliharaan, pemeliharaan tidak dilaksanakan, dan FHO belum dilakukan](../tanya-jawab/TJ-0227.md)
 - [Satu item barang dalam Kontrak tidak dapat diadakan penyedia: dasar perhitungan denda dan pembayaran barang lain yang sudah diterima](../tanya-jawab/TJ-0802.md)
 - [Satu Kontrak dibiayai dari dua kegiatan sehingga termin 1 dibayar dengan lebih dari satu SPM](../tanya-jawab/TJ-0658.md)

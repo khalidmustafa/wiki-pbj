@@ -104,6 +104,7 @@ title: 'Kategori: Asas dan Kebijakan'
 - [Pertentangan kepentingan yang baru diketahui setelah Kontrak berjalan atau pekerjaan selesai: status pekerjaan dan tindak lanjutnya](../tanya-jawab/TJ-0775.md)
 - [Pinjam bendera yang dilakukan PPTK: deteksi dan cara menghentikannya](../tanya-jawab/TJ-0642.md)
 - [PJLP 38 orang dengan gaji Rp1 juta per bulan per orang: pengadaan jasa atau penyediaan tenaga, dan metodenya](../tanya-jawab/TJ-0967.md)
+- [PPK bersaudara kandung dengan direktur Penyedia jasa konsultansi perencanaan (pengadaan langsung TA 2022) tidak melapor: keabsahan SPK, pelanggaran dan tindak lanjut administratif, serta batas tanggung jawab Pejabat Pengadaan dan PPK](../tanya-jawab/TJ-0972.md)
 - [PPK membuat adendum yang melanggar larangan adendum yang mempengaruhi kompetisi dan disinyalir menguntungkan peserta tertentu: apakah sudah termasuk mens rea](../tanya-jawab/TJ-0503.md)
 - [PPK memiliki hubungan kekerabatan dengan Penyedia yang sudah berdiri sebelumnya dan lulus evaluasi administrasi serta teknis: apakah aturan melindunginya](../tanya-jawab/TJ-0500.md)
 - [PPK/KPA berperan "remang-remang" dan Penyedia dijadikan sapi perah sehingga mutu pekerjaan menjadi korban: petunjuknya](../tanya-jawab/TJ-0324.md)

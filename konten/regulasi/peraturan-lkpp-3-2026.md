@@ -68,6 +68,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 - [Lampiran I angka 2.3.4 huruf a b](../kutipan/KUT-0585.md)
 - [Lampiran I angka 2.3.4 huruf c dan d](../kutipan/KUT-2056.md)
 - [Lampiran I angka 2.3.4 huruf d isi naskah perjanjian huruf a angka 1 3 dan huruf c](../kutipan/KUT-2060.md)
+- [Lampiran I angka 2.3.4 huruf d isi naskah perjanjian huruf a angka 4 huruf a dan b](../kutipan/KUT-2744.md)
 - [Lampiran I angka 2.3.4 huruf d isi naskah perjanjian huruf b angka 5 7](../kutipan/KUT-0551.md)
 - [Lampiran I angka 2.3.5 huruf a](../kutipan/KUT-0086.md)
 - [Lampiran I angka 2.3.5 huruf b sampai f](../kutipan/KUT-0396.md)

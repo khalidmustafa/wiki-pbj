@@ -101,6 +101,7 @@ title: 'Kategori: Sanksi dan Pengawasan'
 - [PHO dilaksanakan setelah Kontrak berakhir karena PPK menunda pemeriksaan, padahal permohonan diajukan sebelum masa pelaksanaan berakhir](../tanya-jawab/TJ-0750.md)
 - [Pinjam bendera yang dilakukan PPTK: deteksi dan cara menghentikannya](../tanya-jawab/TJ-0642.md)
 - [PPK (staf bersertifikat Tipe C) dalam penyelidikan kejaksaan atas komitmen fee pengadaan langsung yang diatur mantan kepala dinas: apakah PPK ikut dianggap turut serta atau membantu](../tanya-jawab/TJ-0587.md)
+- [PPK bersaudara kandung dengan direktur Penyedia jasa konsultansi perencanaan (pengadaan langsung TA 2022) tidak melapor: keabsahan SPK, pelanggaran dan tindak lanjut administratif, serta batas tanggung jawab Pejabat Pengadaan dan PPK](../tanya-jawab/TJ-0972.md)
 - [PPK membuat adendum yang melanggar larangan adendum yang mempengaruhi kompetisi dan disinyalir menguntungkan peserta tertentu: apakah sudah termasuk mens rea](../tanya-jawab/TJ-0503.md)
 - [PPK sudah menandatangani Kontrak dengan Penyedia yang ternyata sudah dikenakan sanksi daftar hitam tetapi terlambat tayang: dapatkah Kontrak diputus dan Penyedia dikenakan daftar hitam lagi bila tidak melaksanakan pekerjaan](../tanya-jawab/TJ-0498.md)
 - [PPK tidak memahami tupoksi, retensi 5% dicairkan kontraktor tanpa pemeliharaan, dan bangunan TA 2025 belum FHO](../tanya-jawab/TJ-0244.md)
