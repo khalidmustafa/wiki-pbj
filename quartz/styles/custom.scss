@@ -39,9 +39,10 @@
   }
 }
 
-// Halaman Regulasi (per hierarki) dan Tanya jawab (per kategori) sudah memuat daftar sendiri; daftar otomatis folder tidak ditampilkan.
+// Halaman Regulasi (per hierarki), Tanya jawab (per kategori), dan Sejarah norma (per pasal) sudah memuat daftar sendiri; daftar otomatis folder tidak ditampilkan.
 body[data-slug="regulasi/index"] .page-listing,
-body[data-slug="tanya-jawab/index"] .page-listing {
+body[data-slug="tanya-jawab/index"] .page-listing,
+body[data-slug="sejarah-norma/index"] .page-listing {
   display: none;
 }
 
@@ -107,5 +108,95 @@ body[data-slug="tanya-jawab/index"] .page-listing {
       background: var(--textHighlight);
       color: inherit;
     }
+  }
+}
+
+// Sejarah norma: pemilih tanggal (static/pilih-tanggal.js) dan perbandingan antarversi.
+.pilih-tanggal:not(:empty) {
+  margin: 0 0 1.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  background: var(--highlight);
+
+  label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+  }
+
+  input,
+  button {
+    box-sizing: border-box;
+    min-height: 2.5rem;
+    padding: 0.4rem 0.75rem;
+    font: inherit;
+    color: var(--dark);
+    background: var(--light);
+    border: 1px solid var(--gray);
+    border-radius: 4px;
+
+    &:focus-visible {
+      outline: 2px solid var(--secondary);
+      outline-offset: 1px;
+    }
+  }
+
+  button {
+    cursor: pointer;
+
+    &:disabled {
+      cursor: default;
+      opacity: 0.5;
+    }
+  }
+}
+
+.pilih-tanggal-baris {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.pilih-tanggal-info {
+  margin: 0.6rem 0 0;
+
+  &:empty {
+    display: none;
+  }
+}
+
+section.versi-norma[hidden] {
+  display: none;
+}
+
+.banding-norma {
+  margin: 0.75rem 0;
+
+  summary {
+    cursor: pointer;
+    font-weight: 700;
+  }
+
+  del {
+    color: var(--darkgray);
+    text-decoration: line-through;
+  }
+
+  ins {
+    background: var(--textHighlight);
+    text-decoration: underline;
+  }
+}
+
+table.sejarah-indeks {
+  width: 100%;
+
+  td:first-child {
+    white-space: nowrap;
+  }
+
+  tr.tidak-berlaku td {
+    color: var(--gray);
   }
 }

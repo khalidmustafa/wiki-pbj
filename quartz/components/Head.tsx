@@ -109,6 +109,8 @@ export default (() => {
         })}
         {/* Pencarian khusus glosarium (wiki PBJ); dimuat sekali dan bertahan antarhalaman SPA. */}
         <script src={joinSegments(baseDir, "static/cari-glosarium.js")} defer data-persist></script>
+        {/* Pemilih tanggal di halaman sejarah norma (wiki PBJ). */}
+        <script src={joinSegments(baseDir, "static/pilih-tanggal.js")} defer data-persist></script>
       </head>
     )
   }
