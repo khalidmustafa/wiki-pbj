@@ -18,6 +18,7 @@ Gunakan kolom pencarian untuk mencari istilah, nomor peraturan, atau pasal.
 Artikel bersandar pada tiga jenis halaman sumber:
 
 - [Regulasi](./regulasi/): data peraturan, status hukum, tanggal terakhir dicek, dan tautan ke naskah resmi.
+- [Regulasi PBJ](https://regulasi.pengadaan.id): situs khusus untuk mencari peraturan pengadaan, memeriksa statusnya, dan mengunduh PDF.
 - [Kutipan pasal](./kutipan/): bunyi pasal yang dikutip verbatim dan menjadi rujukan bernomor dalam artikel.
 - [Tanya jawab](./tanya-jawab/): jawaban atas pertanyaan pelaksanaan pengadaan, yang ditautkan dari bagian Pertanyaan terkait di setiap artikel.
 
