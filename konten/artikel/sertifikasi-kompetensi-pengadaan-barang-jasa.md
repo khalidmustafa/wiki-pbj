@@ -3,8 +3,8 @@ title: Sertifikasi Kompetensi Pengadaan Barang/Jasa
 id: ART-0099
 kategori:
 - Pelaku PBJ
-tanggal_acuan: '2026-12-09'
-tanggal_reviu: '2026-12-09'
+tanggal_acuan: '2026-12-24'
+tanggal_reviu: '2026-12-24'
 ---
 
 > [!infobox] Sertifikasi Kompetensi Pengadaan Barang/Jasa
@@ -25,7 +25,7 @@ tanggal_reviu: '2026-12-09'
 >
 > **Kategori:** [Pelaku PBJ](../kategori/pelaku-pbj.md)
 >
-> **Status ketentuan per:** 2026-12-09
+> **Status ketentuan per:** 2026-12-24
 
 **Sertifikasi kompetensi pengadaan barang/jasa** adalah proses penetapan dan pengakuan terhadap pencapaian kompetensi teknis sumber daya pengelola fungsi Pengadaan Barang/Jasa melalui uji kompetensi sesuai standar kompetensi yang ditetapkan.[^3] Hasilnya berupa Sertifikat Kompetensi, yang menjadi bukti kompetensi bagi PPK, Pejabat Pengadaan, dan Pokja Pemilihan.[^1][^4]
 
@@ -41,7 +41,7 @@ Sertifikat Kompetensi PPK adalah tanda atau bukti keterangan tertulis yang sama,
 - Peraturan Lembaga LKPP Nomor 7 Tahun 2021 tentang Sumber Daya Manusia Pengadaan Barang/Jasa ([lihat peraturan](../regulasi/peraturan-lkpp-7-2021.md)): Pasal 1 angka 26, Pasal 12, Pasal 25, dan Pasal 28.
 - Keputusan Deputi Bidang Pengembangan dan Pembinaan SDM LKPP Nomor 2 Tahun 2022 tentang Sistem Manajemen Mutu Sertifikasi Kompetensi PBJ ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-2-2022.md)).
 - Surat Edaran Deputi Bidang Pengembangan dan Pembinaan SDM LKPP Nomor 2 Tahun 2026 tentang integrasi Sertifikasi Kompetensi PBJ Level-1 dengan Sertifikasi Kompetensi PPK Tipe C dan Pejabat Pengadaan ([lihat peraturan](../regulasi/surat-edaran-2-2026.md)).
-- Untuk satuan kerja pengelola APBN: Peraturan Menteri Keuangan Nomor 211/PMK.05/2019 tentang Tata Cara Penilaian Kompetensi bagi PPK dan PPSPM ([lihat peraturan](../regulasi/pmk-211-2019.md)).
+- Untuk satuan kerja pengelola APBN: Peraturan Menteri Keuangan Nomor 91 Tahun 2026 tentang Pembinaan dan Pengembangan Kompetensi Pejabat Perbendaharaan Pengelola APBN ([lihat peraturan](../regulasi/pmk-91-2026.md)), yang sejak 23 Desember 2026 menggantikan Peraturan Menteri Keuangan Nomor 211/PMK.05/2019 ([lihat peraturan](../regulasi/pmk-211-2019.md)).
 
 ## Ketentuan pokok
 
@@ -67,7 +67,11 @@ Uji Kompetensi PBJ Level-1 secara tersendiri masih dapat difasilitasi bagi peser
 
 ### Sertifikat Kompetensi PPK dari Kementerian Keuangan
 
-Pada satuan kerja pengelola APBN, Sertifikat Kompetensi PPK menurut PMK 211/PMK.05/2019 diperoleh melalui Penilaian Kompetensi, yaitu Uji Kompetensi PPK atau pengakuan sertifikat profesi pengadaan barang/jasa. Peserta yang lulus diberi sebutan PPK Negara Tersertifikasi (PNT), dan penggunaan sebutan itu hanya berlaku untuk kegiatan yang berkaitan dengan pengelolaan keuangan APBN.[^12] Sertifikat Kompetensi PPK tersebut berlaku lima tahun sejak diterbitkan dan dapat diperpanjang.[^13]
+Pada satuan kerja pengelola APBN, PPK yang lulus sertifikasi Kementerian Keuangan memperoleh Sertifikat Pejabat Pembuat Komitmen Negara Tersertifikasi (Sertifikat PNT).[^12] Sertifikat ini diterbitkan menurut level dasar, menengah, atau lanjutan, berlaku lima tahun sejak diterbitkan, dan dapat diperpanjang.[^13] Peserta sertifikasi PPK harus lebih dulu lulus Pelatihan Teknis PBJ dan Pelatihan Teknis PPK.[^16]
+
+Standar kompetensi PPK menurut PMK 91/2026 mencakup kompetensi di bidang PBJ, yang dibuktikan dengan sertifikat kompetensi di bidang PBJ sesuai peraturan pengadaan.[^17] Bila pada satuan kerja tidak ada pegawai yang memiliki Sertifikat, KPA dapat menetapkan PPK yang belum memilikinya paling lama enam bulan, sepanjang yang bersangkutan sudah terdaftar atau terjadwal mengikuti Pelatihan Teknis.[^18]
+
+Sertifikat PNT yang terbit berdasarkan PMK 211/PMK.05/2019 tetap berlaku sampai lima tahun sejak tanggal penerbitannya dan disetarakan ke level yang baru paling lama dua tahun sejak PMK 91/2026 berlaku.[^19]
 
 ### Sanksi bagi pemilik sertifikat
 
@@ -118,9 +122,13 @@ Keputusan Kepala LKPP 126/2026 menetapkan standar kompetensi teknis bagi Kepala 
 [^9]: Keputusan Deputi Bidang Pengembangan dan Pembinaan SDM LKPP Nomor 2 Tahun 2022, Lampiran I angka 7 huruf b ([Keputusan Deputi LKPP 2/2022, Lampiran I angka 7 huruf a b](../kutipan/KUT-0169.md)).
 [^10]: Surat Edaran Deputi Bidang Pengembangan dan Pembinaan SDM LKPP Nomor 2 Tahun 2026, angka 5 huruf a sampai dengan huruf d ([Surat Edaran 2/2026, Angka 5 huruf a d](../kutipan/KUT-2484.md)).
 [^11]: Surat Edaran Deputi Bidang Pengembangan dan Pembinaan SDM LKPP Nomor 2 Tahun 2026, angka 5 huruf e dan huruf f ([Surat Edaran 2/2026, Angka 5 huruf e f dan angka 6 huruf a](../kutipan/KUT-2485.md)).
-[^12]: Peraturan Menteri Keuangan Nomor 211/PMK.05/2019, Pasal 1 angka 16, Pasal 3 ayat (3) dan (4), dan Pasal 23 ayat (1), (3), dan (6) ([PMK 211/2019, Pasal 1 angka 16 Pasal 3 ayat 3 4 Pasal 4 huruf a Pasal 23 ayat 1 3 6](../kutipan/KUT-0691.md)).
-[^13]: Peraturan Menteri Keuangan Nomor 211/PMK.05/2019, Lampiran Bab II huruf E angka 1 huruf c ([PMK 211/2019, Lampiran Bab II huruf B dan huruf E angka 1 huruf c](../kutipan/KUT-0692.md)).
+[^12]: Peraturan Menteri Keuangan Nomor 91 Tahun 2026, Pasal 1 angka 19 ([PMK 91/2026, Pasal 1 angka 18 sampai 21](../kutipan/KUT-2798.md)).
+[^13]: Peraturan Menteri Keuangan Nomor 91 Tahun 2026, Pasal 7 ayat (3) ([PMK 91/2026, Pasal 7 ayat 3 5 dan 6](../kutipan/KUT-2802.md)), Pasal 31 ([PMK 91/2026, Pasal 31](../kutipan/KUT-2804.md)), serta Pasal 36 dan Pasal 37 ([PMK 91/2026, Pasal 36 ayat 1 dan 2 dan Pasal 37 ayat 1 dan 2](../kutipan/KUT-2805.md)).
 [^14]: Keputusan Deputi Bidang Pengembangan dan Pembinaan SDM LKPP Nomor 2 Tahun 2022, Lampiran III huruf D angka 2.3 huruf e ([Keputusan Deputi LKPP 2/2022, Lampiran III huruf D angka 2.3 huruf e](../kutipan/KUT-0170.md)).
 [^15]: Keputusan Kepala LKPP Nomor 126 Tahun 2026, Lampiran huruf A ([Keputusan Kepala LKPP 126/2026, Lampiran huruf A paragraf 3 4 dan huruf B](../kutipan/KUT-2487.md)).
+[^16]: Peraturan Menteri Keuangan Nomor 91 Tahun 2026, Pasal 21 ayat (1) dan (2) ([PMK 91/2026, Pasal 21 ayat 1 sampai 5 dan ayat 7](../kutipan/KUT-2803.md)).
+[^17]: Peraturan Menteri Keuangan Nomor 91 Tahun 2026, Pasal 6 ayat (3) dan (4) ([PMK 91/2026, Pasal 6 ayat 3 dan 4](../kutipan/KUT-2801.md)).
+[^18]: Peraturan Menteri Keuangan Nomor 91 Tahun 2026, Pasal 40 ([PMK 91/2026, Pasal 40](../kutipan/KUT-2807.md)).
+[^19]: Peraturan Menteri Keuangan Nomor 91 Tahun 2026, Pasal 43 ([PMK 91/2026, Pasal 43](../kutipan/KUT-2810.md)) dan Pasal 50 ([PMK 91/2026, Pasal 50](../kutipan/KUT-2811.md)).
 
-> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-09. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.
+> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-24. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

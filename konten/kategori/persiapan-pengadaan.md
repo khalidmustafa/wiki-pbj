@@ -43,6 +43,7 @@ title: 'Kategori: Persiapan Pengadaan'
 - [Biaya PNBP layanan pemilihan Penyedia: ditambahkan pada nilai Kontrak/anggaran atau terpisah](../tanya-jawab/TJ-0916.md)
 - [Biaya SMKK dan bekisting dalam perkiraan biaya konstruksi](../tanya-jawab/TJ-0047.md)
 - [Biaya umum dan keuntungan 10–15% dalam HPS: untuk item tertentu atau semua item](../tanya-jawab/TJ-0355.md)
+- [BLUD memenangkan penyedia jasa pengamanan (outsourcing) yang diduga melanggar batas wilayah izin Polri](../tanya-jawab/TJ-0226.md)
 - [Bolehkah dokumen penyusunan dan penetapan HPS e-purchasing komputer PC All In One menyebutkan merek dan tipe barang](../tanya-jawab/TJ-0487.md)
 - [Bolehkah harga satuan pekerjaan konstruksi yang ditayangkan penyedia di katalog elektronik INAPROC dijadikan referensi HPS](../tanya-jawab/TJ-0252.md)
 - [Bolehkah HPS direvisi karena kenaikan harga yang terjadi sebelum paket dilelang dan berkontrak](../tanya-jawab/TJ-0291.md)

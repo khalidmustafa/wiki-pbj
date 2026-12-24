@@ -77,11 +77,12 @@ Peraturan LKPP Nomor 5 Tahun 2021, yang ditetapkan pada masa Peraturan Presiden 
 
 ## Permasalahan dalam praktik
 
-Kerja sama penempatan alat laboratorium di rumah sakit yang tidak berstatus BLUD dibahas dalam [TJ-0083](../tanya-jawab/TJ-0083.md). Penetapan pemenang jasa pengamanan oleh BLUD dibahas dalam TJ-0226.
+Kerja sama penempatan alat laboratorium di rumah sakit yang tidak berstatus BLUD dibahas dalam [TJ-0083](../tanya-jawab/TJ-0083.md). Penetapan pemenang jasa pengamanan oleh BLUD dibahas dalam [TJ-0226](../tanya-jawab/TJ-0226.md).
 
 ## Pertanyaan terkait
 
 - [Kerja sama penempatan alat laboratorium di rumah sakit non-BLUD](../tanya-jawab/TJ-0083.md)
+- [BLUD memenangkan penyedia jasa pengamanan (outsourcing) yang diduga melanggar batas wilayah izin Polri](../tanya-jawab/TJ-0226.md)
 
 ## Lihat juga
 

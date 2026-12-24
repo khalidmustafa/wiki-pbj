@@ -136,6 +136,7 @@ title: 'Kategori: Pelaku PBJ'
 - [KPA tidak ikut menandatangani Kontrak pada satker APBN](../tanya-jawab/TJ-0067.md)
 - [KPA yang bukan kepala unit pemilik anggaran (anggaran di nomenklatur Bagian Umum, KPA bukan Kabag Umum): bolehkah langsung mengeksekusi kegiatan tanpa koordinasi dengan Kabag Umum](../tanya-jawab/TJ-0492.md)
 - [KPA yang melaksanakan tugas PPK tidak memiliki sertifikat PBJ: apakah sudah menjadi masalah hukum](../tanya-jawab/TJ-0595.md)
+- [KPA yang melaksanakan tugas PPK: jabatan apa yang ditulis dalam kontrak](../tanya-jawab/TJ-0034.md)
 - [Kuasa direktur menandatangani Kontrak menurut Peraturan LKPP 3/2026](../tanya-jawab/TJ-0228.md)
 - [Langkah PPK atas harga timpang atau tidak wajar yang diloloskan Pokja](../tanya-jawab/TJ-0088.md)
 - [Memilih metode e-purchasing untuk mobil Rp500 juta tanpa harga tetap dengan banyak dealer](../tanya-jawab/TJ-0311.md)

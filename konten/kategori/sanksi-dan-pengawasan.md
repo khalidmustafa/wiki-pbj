@@ -36,6 +36,7 @@ title: 'Kategori: Sanksi dan Pengawasan'
 - [Batas fungsi pendampingan ahli pengadaan, ahli hukum kontrak, dan APH dalam PBJ](../tanya-jawab/TJ-0293.md)
 - [Bila diberi kompensasi waktu karena bukan kesalahan Penyedia, apakah tetap didenda untuk hari kompensasi tersebut](../tanya-jawab/TJ-0529.md)
 - [Bila pemberi mandat menolak bertanggung jawab](../tanya-jawab/TJ-0132.md)
+- [BLUD memenangkan penyedia jasa pengamanan (outsourcing) yang diduga melanggar batas wilayah izin Polri](../tanya-jawab/TJ-0226.md)
 - [Bolehkah adendum mengubah serah terima bagian Kontrak dari 3 bagian menjadi 10 bagian selama masa pelaksanaan](../tanya-jawab/TJ-0290.md)
 - [Bolehkah Penyedia menahan barang (mebel) sampai dibayar bila pembayaran sering ditunda ke tahun berikutnya](../tanya-jawab/TJ-0018.md)
 - [Bolehkah PPK mewajibkan Penyedia mengambil uang muka dan memberi sanksi bila tidak diambil](../tanya-jawab/TJ-0878.md)

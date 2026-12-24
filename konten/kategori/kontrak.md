@@ -6,6 +6,7 @@ title: 'Kategori: Kontrak'
 
 - [Bentuk Kontrak](../artikel/bentuk-kontrak.md)
 - [Denda Keterlambatan](../artikel/denda-keterlambatan.md)
+- [E-kontrak](../artikel/e-kontrak.md)
 - [Harga Satuan Timpang](../artikel/harga-satuan-timpang.md)
 - [Jenis Kontrak](../artikel/jenis-kontrak.md)
 - [Keadaan Kahar](../artikel/keadaan-kahar.md)
@@ -119,6 +120,7 @@ title: 'Kategori: Kontrak'
 - [Kontrak konsultan pengawas berakhir sebelum pekerjaan konstruksi selesai](../tanya-jawab/TJ-0257.md)
 - [Kontrak lumsum tender barang baru 75% saat masa pemberian kesempatan berakhir: dibayar 75% lewat adendum menjadi harga satuan, tidak dibayar, atau bagaimana](../tanya-jawab/TJ-0943.md)
 - [Kontrak payung makan minum pasien rumah sakit berakhir 31 Desember: langkah pengadaan untuk tahun berikutnya](../tanya-jawab/TJ-0895.md)
+- [KPA yang melaksanakan tugas PPK: jabatan apa yang ditulis dalam kontrak](../tanya-jawab/TJ-0034.md)
 - [Kriteria perubahan Kontrak (adendum) menurut aturan PBJ](../tanya-jawab/TJ-0605.md)
 - [KSO jasa konsultansi berdana pinjaman Bank Dunia: anggota KSO tidak ikut bekerja dan seluruh operasional serta permodalan dijalankan lead firm, apakah melanggar hukum](../tanya-jawab/TJ-0442.md)
 - [Kuasa direktur menandatangani Kontrak menurut Peraturan LKPP 3/2026](../tanya-jawab/TJ-0228.md)

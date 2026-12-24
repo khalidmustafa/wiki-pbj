@@ -2,7 +2,7 @@
 title: Tanya jawab
 ---
 
-Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 962. Satu tanya jawab dapat muncul di lebih dari satu kategori.
+Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 965. Satu tanya jawab dapat muncul di lebih dari satu kategori.
 
 **Kategori:** [Asas dan Kebijakan](#asas-dan-kebijakan) · [Pelaku PBJ](#pelaku-pbj) · [Perencanaan](#perencanaan) · [Persiapan Pengadaan](#persiapan-pengadaan) · [Pemilihan Penyedia](#pemilihan-penyedia) · [E-purchasing dan Katalog](#e-purchasing-dan-katalog) · [Swakelola](#swakelola) · [Kontrak](#kontrak) · [Pelaksanaan dan Serah Terima](#pelaksanaan-dan-serah-terima) · [Pembayaran dan Jaminan](#pembayaran-dan-jaminan) · [Sanksi dan Pengawasan](#sanksi-dan-pengawasan) · [Usaha Kecil dan Produk Dalam Negeri](#usaha-kecil-dan-produk-dalam-negeri)
 
@@ -19,6 +19,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Apakah jasa call center termasuk "layanan penunjang operasional" yang boleh dialihdayakan menurut Permenaker 7/2026](./TJ-0977.md)
 - [Apakah konsultan pengawas yang juga bertindak sebagai pelaksana pekerjaan melanggar ketentuan PBJ](./TJ-0495.md)
 - [Apakah MDP dan dokumen mini kompetisi akan terbit bersamaan?](./TJ-0370.md)
+- [Apakah Perpres PBJ dan proses tender berlaku di lingkungan TNI](./TJ-0755.md)
 - [Apakah sertifikat PBJ tingkat dasar terbitan tahun 2011 masih berlaku](./TJ-0964.md)
 - [Apakah sewa kendaraan termasuk Pengadaan Barang/Jasa yang dikecualikan](./TJ-0770.md)
 - [Apakah Surat Perintah Tugas cukup sebagai dasar Pokja Pemilihan tanpa SK penetapan Pokja](./TJ-0008.md)
@@ -246,6 +247,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [KPA tidak ikut menandatangani Kontrak pada satker APBN](./TJ-0067.md)
 - [KPA yang bukan kepala unit pemilik anggaran (anggaran di nomenklatur Bagian Umum, KPA bukan Kabag Umum): bolehkah langsung mengeksekusi kegiatan tanpa koordinasi dengan Kabag Umum](./TJ-0492.md)
 - [KPA yang melaksanakan tugas PPK tidak memiliki sertifikat PBJ: apakah sudah menjadi masalah hukum](./TJ-0595.md)
+- [KPA yang melaksanakan tugas PPK: jabatan apa yang ditulis dalam kontrak](./TJ-0034.md)
 - [Kuasa direktur menandatangani Kontrak menurut Peraturan LKPP 3/2026](./TJ-0228.md)
 - [Langkah PPK atas harga timpang atau tidak wajar yang diloloskan Pokja](./TJ-0088.md)
 - [Memilih metode e-purchasing untuk mobil Rp500 juta tanpa harga tetap dengan banyak dealer](./TJ-0311.md)
@@ -553,6 +555,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Biaya PNBP layanan pemilihan Penyedia: ditambahkan pada nilai Kontrak/anggaran atau terpisah](./TJ-0916.md)
 - [Biaya SMKK dan bekisting dalam perkiraan biaya konstruksi](./TJ-0047.md)
 - [Biaya umum dan keuntungan 10–15% dalam HPS: untuk item tertentu atau semua item](./TJ-0355.md)
+- [BLUD memenangkan penyedia jasa pengamanan (outsourcing) yang diduga melanggar batas wilayah izin Polri](./TJ-0226.md)
 - [Bolehkah dokumen penyusunan dan penetapan HPS e-purchasing komputer PC All In One menyebutkan merek dan tipe barang](./TJ-0487.md)
 - [Bolehkah harga satuan pekerjaan konstruksi yang ditayangkan penyedia di katalog elektronik INAPROC dijadikan referensi HPS](./TJ-0252.md)
 - [Bolehkah HPS direvisi karena kenaikan harga yang terjadi sebelum paket dilelang dan berkontrak](./TJ-0291.md)
@@ -751,6 +754,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Bentuk kontrak pembelian barang dalam pelaksanaan swakelola](./TJ-0010.md)
 - [Bila Pokja mengubah klausul kualifikasi dari model dokumen, apa yang dapat dilakukan penyedia?](./TJ-0405.md)
 - [Bila tender untuk penyedia kabupaten/kota gagal, bagaimana kelanjutannya?](./TJ-0377.md)
+- [BLUD memenangkan penyedia jasa pengamanan (outsourcing) yang diduga melanggar batas wilayah izin Polri](./TJ-0226.md)
 - [BLUD: apakah pengadaan barang/jasa lainnya di atas Rp200 juta juga diproses Pokja Pemilihan](./TJ-0547.md)
 - [Bolehkah CV yang sama ditunjuk sebagai konsultan perencana dan pengawas dengan tenaga ahli berbeda, dan apakah itu pinjam bendera](./TJ-0470.md)
 - [Bolehkah nilai hasil negosiasi yang memuat sen dibulatkan dalam Kontrak](./TJ-0363.md)
@@ -1345,6 +1349,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Kontrak konsultan pengawas berakhir sebelum pekerjaan konstruksi selesai](./TJ-0257.md)
 - [Kontrak lumsum tender barang baru 75% saat masa pemberian kesempatan berakhir: dibayar 75% lewat adendum menjadi harga satuan, tidak dibayar, atau bagaimana](./TJ-0943.md)
 - [Kontrak payung makan minum pasien rumah sakit berakhir 31 Desember: langkah pengadaan untuk tahun berikutnya](./TJ-0895.md)
+- [KPA yang melaksanakan tugas PPK: jabatan apa yang ditulis dalam kontrak](./TJ-0034.md)
 - [Kriteria perubahan Kontrak (adendum) menurut aturan PBJ](./TJ-0605.md)
 - [KSO jasa konsultansi berdana pinjaman Bank Dunia: anggota KSO tidak ikut bekerja dan seluruh operasional serta permodalan dijalankan lead firm, apakah melanggar hukum](./TJ-0442.md)
 - [Kuasa direktur menandatangani Kontrak menurut Peraturan LKPP 3/2026](./TJ-0228.md)
@@ -1711,6 +1716,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Batas fungsi pendampingan ahli pengadaan, ahli hukum kontrak, dan APH dalam PBJ](./TJ-0293.md)
 - [Bila diberi kompensasi waktu karena bukan kesalahan Penyedia, apakah tetap didenda untuk hari kompensasi tersebut](./TJ-0529.md)
 - [Bila pemberi mandat menolak bertanggung jawab](./TJ-0132.md)
+- [BLUD memenangkan penyedia jasa pengamanan (outsourcing) yang diduga melanggar batas wilayah izin Polri](./TJ-0226.md)
 - [Bolehkah adendum mengubah serah terima bagian Kontrak dari 3 bagian menjadi 10 bagian selama masa pelaksanaan](./TJ-0290.md)
 - [Bolehkah Penyedia menahan barang (mebel) sampai dibayar bila pembayaran sering ditunda ke tahun berikutnya](./TJ-0018.md)
 - [Bolehkah PPK mewajibkan Penyedia mengambil uang muka dan memberi sanksi bila tidak diambil](./TJ-0878.md)

@@ -104,6 +104,7 @@ title: 'Kategori: Pemilihan Penyedia'
 - [Bentuk kontrak pembelian barang dalam pelaksanaan swakelola](../tanya-jawab/TJ-0010.md)
 - [Bila Pokja mengubah klausul kualifikasi dari model dokumen, apa yang dapat dilakukan penyedia?](../tanya-jawab/TJ-0405.md)
 - [Bila tender untuk penyedia kabupaten/kota gagal, bagaimana kelanjutannya?](../tanya-jawab/TJ-0377.md)
+- [BLUD memenangkan penyedia jasa pengamanan (outsourcing) yang diduga melanggar batas wilayah izin Polri](../tanya-jawab/TJ-0226.md)
 - [BLUD: apakah pengadaan barang/jasa lainnya di atas Rp200 juta juga diproses Pokja Pemilihan](../tanya-jawab/TJ-0547.md)
 - [Bolehkah CV yang sama ditunjuk sebagai konsultan perencana dan pengawas dengan tenaga ahli berbeda, dan apakah itu pinjam bendera](../tanya-jawab/TJ-0470.md)
 - [Bolehkah nilai hasil negosiasi yang memuat sen dibulatkan dalam Kontrak](../tanya-jawab/TJ-0363.md)

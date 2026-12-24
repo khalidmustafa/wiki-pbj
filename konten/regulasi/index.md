@@ -4,7 +4,7 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 281. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 283. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
 ## Undang-Undang (64)
@@ -153,8 +153,9 @@ Jumlah peraturan: 281. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Keputusan Presiden Nomor 14 Tahun 1971 tentang Pedoman Pelaksanaan Anggaran Pendapatan dan Belandja Negara Tahun 1971/1972](./keppres-14-1971.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Keputusan Presiden Nomor 33 Tahun 1969 tentang Pedoman Pelaksanaan Anggaran dan Pendapatan dan Belanja Negara Tahun 1969/1970](./keppres-33-1969.md) _(Tidak berlaku (masa berlaku berakhir))_
 
-## Peraturan Menteri (82)
+## Peraturan Menteri (83)
 
+- [Peraturan Menteri Keuangan Nomor 91 Tahun 2026 tentang Pembinaan dan Pengembangan Kompetensi Pejabat Perbendaharaan Pengelola Anggaran Pendapatan dan Belanja Negara](./pmk-91-2026.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 87 Tahun 2026 tentang Mekanisme Pelaksanaan Anggaran atas Pekerjaan yang Belum Diselesaikan pada Akhir Tahun Anggaran](./pmk-87-2026.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 54 Tahun 2026 tentang Standar Biaya Masukan](./pmk-54-2026.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 41 Tahun 2026 tentang Perubahan Kedua atas Peraturan Menteri Keuangan Nomor 62 Tahun 2023 tentang Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan](./pmk-41-2026.md) _(Berlaku)_
@@ -214,7 +215,7 @@ Jumlah peraturan: 281. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Keuangan Nomor 93/PMK.02/2020 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 60/PMK.02/2018 tentang Persetujuan Kontrak Tahun Jamak oleh Menteri Keuangan](./pmk-93-2020.md) _(Berlaku)_
 - [Peraturan Menteri Dalam Negeri Nomor 77 Tahun 2020 tentang Pedoman Teknis Pengelolaan Keuangan Daerah](./permendagri-77-2020.md) _(Berlaku)_
 - [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 14 Tahun 2020 tentang Standar dan Pedoman Pengadaan Jasa Konstruksi melalui Penyedia](./permen-pupr-14-2020.md) _(Tidak berlaku (masa berlaku berakhir))_
-- [Peraturan Menteri Keuangan Nomor 211/PMK.05/2019 tentang Tata Cara Penilaian Kompetensi bagi Pejabat Pembuat Komitmen dan Pejabat Penanda Tangan Surat Perintah Membayar pada Satuan Kerja Pengelola Anggaran Pendapatan dan Belanja Negara](./pmk-211-2019.md) _(Berlaku)_
+- [Peraturan Menteri Keuangan Nomor 211/PMK.05/2019 tentang Tata Cara Penilaian Kompetensi bagi Pejabat Pembuat Komitmen dan Pejabat Penanda Tangan Surat Perintah Membayar pada Satuan Kerja Pengelola Anggaran Pendapatan dan Belanja Negara](./pmk-211-2019.md) _(Dicabut)_
 - [Peraturan Menteri Dalam Negeri Nomor 90 Tahun 2019 tentang Klasifikasi, Kodefikasi, dan Nomenklatur Perencanaan Pembangunan dan Keuangan Daerah](./permendagri-90-2019.md) _(Berlaku)_
 - [Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 18 Tahun 2019 tentang Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 27 Tahun 2017 tentang Tingkat Mutu Pelayanan dan Biaya yang Terkait dengan Penyaluran Tenaga Listrik oleh PT Perusahaan Listrik Negara (Persero)](./permen-esdm-18-2019.md) _(Berlaku)_
 - [Peraturan Menteri Badan Usaha Milik Negara Nomor PER-08/MBU/12/2019 tentang Pedoman Umum Pelaksanaan Pengadaan Barang dan Jasa Badan Usaha Milik Negara](./permen-bumn-per-08-mbu-12-2019.md) _(Dicabut)_
@@ -222,7 +223,7 @@ Jumlah peraturan: 281. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Dalam Negeri Nomor 118 Tahun 2018 tentang Rencana Bisnis, Rencana Kerja dan Anggaran, Kerja Sama, Pelaporan dan Evaluasi Badan Usaha Milik Daerah](./permendagri-118-2018.md) _(Berlaku)_
 - [Peraturan Menteri Dalam Negeri Nomor 79 Tahun 2018 tentang Badan Layanan Umum Daerah](./permendagri-79-2018.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 60/PMK.02/2018 tentang Persetujuan Kontrak Tahun Jamak oleh Menteri Keuangan](./pmk-60-2018.md) _(Berlaku dengan perubahan)_
-- [Peraturan Menteri Keuangan Nomor 50/PMK.05/2018 tentang Standar Kompetensi Kerja Khusus bagi Kuasa Pengguna Anggaran, Pejabat Pembuat Komitmen, dan Pejabat Penandatangan Surat Perintah Membayar](./pmk-50-pmk-05-2018.md) _(Berlaku)_
+- [Peraturan Menteri Keuangan Nomor 50/PMK.05/2018 tentang Standar Kompetensi Kerja Khusus bagi Kuasa Pengguna Anggaran, Pejabat Pembuat Komitmen, dan Pejabat Penandatangan Surat Perintah Membayar](./pmk-50-pmk-05-2018.md) _(Dicabut)_
 - [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 22/PRT/M/2018 tentang Pembangunan Bangunan Gedung Negara](./permen-pupr-22-prt-m-2018.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 145/PMK.05/2017 tentang Tata Cara Pembayaran atas Beban Anggaran Pendapatan dan Belanja Negara Sebelum Barang/Jasa Diterima](./pmk-145-2017.md) _(Dicabut sebagian)_
 - [Peraturan Menteri Dalam Negeri Nomor 53 Tahun 2017 tentang Pedoman Pelaksanaan Kegiatan dan Anggaran di Lingkungan Kementerian Dalam Negeri](./permendagri-53-2017.md) _(Berlaku dengan perubahan)_
@@ -271,7 +272,7 @@ Jumlah peraturan: 281. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Direktur Jenderal Perbendaharaan Nomor PER-8/PB/2025 tentang Tata Cara Pembayaran Tagihan Pengadaan Barang/Jasa Pemerintah pada Katalog Elektronik atas Beban Anggaran Pendapatan dan Belanja Negara](./peraturan-dirjen-per-8-pb-2025.md) _(Berlaku)_
 - [Peraturan Direktur Jenderal Perbendaharaan Nomor PER-12/PB/2022 tentang Tata Cara Pembayaran atas Beban Anggaran Pendapatan dan Belanja Negara dengan Menggunakan Kartu Kredit Pemerintah Domestik](./peraturan-dirjen-per-12-pb-2022.md) _(Berlaku)_
 
-## Keputusan (17)
+## Keputusan (18)
 
 - [Keputusan Direktur Jenderal Bina Konstruksi Kementerian Pekerjaan Umum Nomor 281/KPTS/DK/2026 tentang Penetapan Standar Skema Sertifikasi Badan Usaha Jasa Konstruksi](./keputusan-dirjen-281-kpts-dk-2026.md) _(Berlaku)_
 - [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 132 Tahun 2026 tentang Pedoman Pengelolaan Pendapatan Negara Bukan Pajak yang Bersumber dari Layanan Pemilihan Penyedia Barang/Jasa dalam Sistem Pengadaan Secara Elektronik](./keputusan-kepala-lkpp-132-2026.md) _(Berlaku)_
@@ -289,6 +290,7 @@ Jumlah peraturan: 281. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 292 Tahun 2024 tentang Penetapan Pengelolaan Katalog Elektronik Sektoral pada Kementerian Kesehatan untuk Mengelola Kategori Produk](./keputusan-kepala-lkpp-292-2024.md) _(Berlaku)_
 - [Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 177 Tahun 2024 tentang Penyelenggaraan Katalog Elektronik](./keputusan-kepala-lkpp-177-2024.md) _(Berlaku)_
 - [Keputusan Deputi Bidang Transformasi Pengadaan Digital LKPP Nomor 10 Tahun 2024 tentang Penonaktifan Katalog Elektronik Versi 5](./keputusan-deputi-lkpp-10-2024.md) _(Berlaku)_
+- [Keputusan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 602/KPTS/M/2023 tentang Batas Minimum Nilai Tingkat Komponen Dalam Negeri Jasa Konstruksi](./kepmen-pu-602-kpts-m-2023.md) _(Berlaku)_
 - [Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2022 tentang Sistem Manajemen Mutu Sertifikasi Kompetensi Pengadaan Barang/Jasa Pemerintah](./keputusan-deputi-lkpp-2-2022.md) _(Berlaku)_
 
 ## Surat Edaran (12)

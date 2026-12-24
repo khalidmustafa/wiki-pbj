@@ -27,6 +27,7 @@ title: 'Kategori: Asas dan Kebijakan'
 - [Apakah jasa call center termasuk "layanan penunjang operasional" yang boleh dialihdayakan menurut Permenaker 7/2026](../tanya-jawab/TJ-0977.md)
 - [Apakah konsultan pengawas yang juga bertindak sebagai pelaksana pekerjaan melanggar ketentuan PBJ](../tanya-jawab/TJ-0495.md)
 - [Apakah MDP dan dokumen mini kompetisi akan terbit bersamaan?](../tanya-jawab/TJ-0370.md)
+- [Apakah Perpres PBJ dan proses tender berlaku di lingkungan TNI](../tanya-jawab/TJ-0755.md)
 - [Apakah sertifikat PBJ tingkat dasar terbitan tahun 2011 masih berlaku](../tanya-jawab/TJ-0964.md)
 - [Apakah sewa kendaraan termasuk Pengadaan Barang/Jasa yang dikecualikan](../tanya-jawab/TJ-0770.md)
 - [Apakah Surat Perintah Tugas cukup sebagai dasar Pokja Pemilihan tanpa SK penetapan Pokja](../tanya-jawab/TJ-0008.md)
