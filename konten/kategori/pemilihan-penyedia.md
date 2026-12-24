@@ -256,6 +256,7 @@ title: 'Kategori: Pemilihan Penyedia'
 - [Penerapan ketentuan pemilik manfaat pada pengadaan langsung (FAQ Kring 20 November 2026)](../tanya-jawab/TJ-0637.md)
 - [Pengadaan ATK OPD: wajib e-purchasing bila tersedia di katalog, selain itu tetap melalui sistem pengadaan elektronik](../tanya-jawab/TJ-0692.md)
 - [Pengadaan barang untuk diserahkan kepada Masyarakat Peduli Api desa dengan dana bantuan Presiden (Banpres) melalui penunjukan langsung](../tanya-jawab/TJ-0451.md)
+- [Pengadaan dan pemasangan lampu apron bandara pagu Rp362 juta: bolehkah pengadaan langsung](../tanya-jawab/TJ-0979.md)
 - [Pengadaan di atas Rp200 juta: wajib tender atau mini kompetisi](../tanya-jawab/TJ-0340.md)
 - [Pengadaan di bawah Rp50 juta: bolehkah membeli di Katalog Elektronik melalui negosiasi, bukan pembelian langsung?](../tanya-jawab/TJ-0393.md)
 - [Pengadaan langsung dengan pagu Rp400 juta: apakah Penyedia tetap wajib menyerahkan jaminan pelaksanaan](../tanya-jawab/TJ-0669.md)

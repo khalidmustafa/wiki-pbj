@@ -235,6 +235,7 @@ title: 'Kategori: Pelaku PBJ'
 - [Siapa KPA di pemerintah kabupaten: apakah para kepala OPD](../tanya-jawab/TJ-0315.md)
 - [Siapa pelaku pengadaan pada BLU/BLUD yang memakai peraturan pengadaan sendiri, dan apakah PPK dan Pokja harus terpisah dari KPA](../tanya-jawab/TJ-0859.md)
 - [Siapa yang bertanggung jawab atas temuan BPK setelah PHO dan FHO, dan apa fungsi tim PHO](../tanya-jawab/TJ-0028.md)
+- [Siapa yang berwenang dan bertanggung jawab memeriksa ketersediaan anggaran pengadaan dalam RKAP BUMD](../tanya-jawab/TJ-0978.md)
 - [Siapa yang berwenang menilai kegagalan bangunan dan kerugian negara di tingkat kabupaten](../tanya-jawab/TJ-0689.md)
 - [Siapa yang membayar tenaga ahli yang ditetapkan PPK, bagaimana mekanismenya, dan bagaimana bila anggaran tidak memadai padahal ada perintah untuk mengadakannya](../tanya-jawab/TJ-0429.md)
 - [Siapa yang menandatangani FHO bila PPK penanda tangan PHO sudah pindah instansi dan paket sedang ditangani APH](../tanya-jawab/TJ-0241.md)
@@ -264,3 +265,4 @@ title: 'Kategori: Pelaku PBJ'
 - [Unsur, kriteria, dan tata cara evaluasi larangan pinjam bendera (FAQ Kring 27 November 2026)](../tanya-jawab/TJ-0710.md)
 - [Unsur, kriteria, tata cara evaluasi, dan bentuk data pemilik manfaat mulai 1 Januari 2027 (FAQ Kring 27 November 2026)](../tanya-jawab/TJ-0709.md)
 - [USG dengan merek pilihan dokter yang di katalog hanya ditayangkan pemilik merek: termasuk praktik bisnis yang sudah mapan sehingga e-purchasing dapat dinegosiasi PPK?](../tanya-jawab/TJ-0509.md)
+- [Wajibkah tim teknis/tim pendukung PPK dari dinas teknis menandatangani laporan kemajuan Penyedia pekerjaan konstruksi pada OPD nonteknis](../tanya-jawab/TJ-0975.md)

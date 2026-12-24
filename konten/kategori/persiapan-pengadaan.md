@@ -22,6 +22,7 @@ title: 'Kategori: Persiapan Pengadaan'
 - [Apakah CSMS (Contractor Safety Management System) diterapkan dalam PBJ Pemerintah](../tanya-jawab/TJ-0019.md)
 - [Apakah HPS dibuat oleh jasa konsultan](../tanya-jawab/TJ-0317.md)
 - [Apakah isian kualifikasi pada pengadaan langsung pekerjaan konstruksi wajib diisi di sistem pengadaan secara elektronik](../tanya-jawab/TJ-0580.md)
+- [Apakah jasa call center termasuk "layanan penunjang operasional" yang boleh dialihdayakan menurut Permenaker 7/2026](../tanya-jawab/TJ-0977.md)
 - [Apakah KAK dapat diubah melalui adendum Kontrak, khususnya output isi laporan pada pekerjaan supervisi](../tanya-jawab/TJ-0510.md)
 - [Apakah kantor cabang (akta cabang) dapat mengikuti tender/seleksi pekerjaan konstruksi sampai Rp2 miliar](../tanya-jawab/TJ-0602.md)
 - [Apakah pekerjaan cukup dilaksanakan sesuai spesifikasi dalam Kontrak](../tanya-jawab/TJ-0323.md)

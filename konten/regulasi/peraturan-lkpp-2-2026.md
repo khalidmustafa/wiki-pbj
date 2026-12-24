@@ -64,6 +64,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 - [Pasal 3 Pasal 4](../kutipan/KUT-1280.md)
 - [Pasal 5 ayat 3 huruf b ayat 4 huruf a Pasal 7 ayat 2 3 huruf a e](../kutipan/KUT-2490.md)
 - [Pasal 5 ayat 4 huruf d e](../kutipan/KUT-0435.md)
+- [Pasal 5 ayat 5 7](../kutipan/KUT-2760.md)
 - [Pasal 5 ayat 5 huruf d f Pasal 7 ayat 3 huruf f Pasal 21 ayat 2 4](../kutipan/KUT-2456.md)
 - [Pasal 6 ayat 1 5 6 Pasal 7 ayat 1 Pasal 8 ayat 1 4](../kutipan/KUT-0487.md)
 - [Pasal 8](../kutipan/KUT-2608.md)

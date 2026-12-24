@@ -27,3 +27,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 
 - **2026-09-01** · Dicabut dengan · [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2026 tentang Katalog Elektronik dalam Pengadaan Barang/Jasa Pemerintah](../regulasi/peraturan-lkpp-2-2026.md)
 - **Tanggal belum tercatat** · Peraturan ini · Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 9 Tahun 2021 tentang Toko Daring dan Katalog Elektronik dalam Pengadaan Barang/Jasa Pemerintah
+
+## Kutipan pasal
+
+- [Pasal 15 ayat 1](../kutipan/KUT-2764.md)

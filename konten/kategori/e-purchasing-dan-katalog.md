@@ -98,6 +98,7 @@ title: 'Kategori: E-purchasing dan Katalog'
 - [Kewajiban e-purchasing pekerjaan konstruksi setelah Perlem 2/2026](../tanya-jawab/TJ-0081.md)
 - [Kewajiban e-purchasing pekerjaan konstruksi yang tersedia di Katalog](../tanya-jawab/TJ-0113.md)
 - [Kompensasi PKWT dalam HPS jasa alih daya (mini kompetisi): bolehkah, dan apa yang dilakukan Pokja setelah ada temuan Itjen](../tanya-jawab/TJ-0889.md)
+- [Konsolidasi pengadaan ATK kabupaten dan Kontrak payung: tahapan membuat "etalase" produk konsolidasi di Katalog Elektronik (INAPROC) menurut Peraturan LKPP 2/2026](../tanya-jawab/TJ-0976.md)
 - [Kontrak hasil mini kompetisi ditandatangani Direktur Cabang setelah akta pendirian cabang dibatalkan](../tanya-jawab/TJ-0968.md)
 - [Lanjutan TJ-0895: makan minum pasien rumah sakit melalui e-katalog, dan mekanisme persetujuan tahun jamak](../tanya-jawab/TJ-0896.md)
 - [Laptop: beli di luar e-purchasing bila spesifikasi tidak ada di katalog, dan menyesuaikan spesifikasi dengan anggaran](../tanya-jawab/TJ-0959.md)

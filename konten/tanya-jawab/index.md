@@ -2,7 +2,7 @@
 title: Tanya jawab
 ---
 
-Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 954. Satu tanya jawab dapat muncul di lebih dari satu kategori.
+Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 962. Satu tanya jawab dapat muncul di lebih dari satu kategori.
 
 **Kategori:** [Asas dan Kebijakan](#asas-dan-kebijakan) · [Pelaku PBJ](#pelaku-pbj) · [Perencanaan](#perencanaan) · [Persiapan Pengadaan](#persiapan-pengadaan) · [Pemilihan Penyedia](#pemilihan-penyedia) · [E-purchasing dan Katalog](#e-purchasing-dan-katalog) · [Swakelola](#swakelola) · [Kontrak](#kontrak) · [Pelaksanaan dan Serah Terima](#pelaksanaan-dan-serah-terima) · [Pembayaran dan Jaminan](#pembayaran-dan-jaminan) · [Sanksi dan Pengawasan](#sanksi-dan-pengawasan) · [Usaha Kecil dan Produk Dalam Negeri](#usaha-kecil-dan-produk-dalam-negeri)
 
@@ -16,6 +16,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Apakah afirmasi pelaku usaha lokal SE Kepala LKPP 3/2026 dikecualikan untuk Jasa Lainnya (KJPP/appraisal)](./TJ-0242.md)
 - [Apakah BLU/BLUD tetap wajib menggunakan produk dalam negeri dan produk usaha mikro, usaha kecil, dan koperasi walaupun pengadaannya dikecualikan](./TJ-0855.md)
 - [Apakah CSMS (Contractor Safety Management System) diterapkan dalam PBJ Pemerintah](./TJ-0019.md)
+- [Apakah jasa call center termasuk "layanan penunjang operasional" yang boleh dialihdayakan menurut Permenaker 7/2026](./TJ-0977.md)
 - [Apakah konsultan pengawas yang juga bertindak sebagai pelaksana pekerjaan melanggar ketentuan PBJ](./TJ-0495.md)
 - [Apakah MDP dan dokumen mini kompetisi akan terbit bersamaan?](./TJ-0370.md)
 - [Apakah sertifikat PBJ tingkat dasar terbitan tahun 2011 masih berlaku](./TJ-0964.md)
@@ -92,6 +93,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Pemilik yang sama punya PT dan CV; pesanan CV dialihkan ke PT karena KBLI CV tidak sesuai. Bolehkah?](./TJ-0389.md)
 - [Pemilik/penerima manfaat Penyedia berkerabat atau dekat dengan pejabat/staf instansi: bisakah peserta langsung digugurkan](./TJ-0965.md)
 - [Pemutusan Kontrak konstruksi tahun jamak setelah SCM III gagal, dengan dalih penggelapan dana oleh oknum internal Penyedia, pada Kontrak yang ditandatangani sebelum Perlem 3/2026](./TJ-0304.md)
+- [Pengadaan dan pemasangan lampu apron bandara pagu Rp362 juta: bolehkah pengadaan langsung](./TJ-0979.md)
 - [Pengadaan jasa artis/pekerja seni sebagai pengadaan dikecualikan: wajib lewat sistem atau tidak, dan mengundang manajemen atau IO](./TJ-0471.md)
 - [Pengadaan langsung November 2026 yang masih memakai dokumen pemilihan Perlem 12/2021](./TJ-0643.md)
 - [Pengadaan tanah dan mekanisme PBJ](./TJ-0110.md)
@@ -343,6 +345,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Siapa KPA di pemerintah kabupaten: apakah para kepala OPD](./TJ-0315.md)
 - [Siapa pelaku pengadaan pada BLU/BLUD yang memakai peraturan pengadaan sendiri, dan apakah PPK dan Pokja harus terpisah dari KPA](./TJ-0859.md)
 - [Siapa yang bertanggung jawab atas temuan BPK setelah PHO dan FHO, dan apa fungsi tim PHO](./TJ-0028.md)
+- [Siapa yang berwenang dan bertanggung jawab memeriksa ketersediaan anggaran pengadaan dalam RKAP BUMD](./TJ-0978.md)
 - [Siapa yang berwenang menilai kegagalan bangunan dan kerugian negara di tingkat kabupaten](./TJ-0689.md)
 - [Siapa yang membayar tenaga ahli yang ditetapkan PPK, bagaimana mekanismenya, dan bagaimana bila anggaran tidak memadai padahal ada perintah untuk mengadakannya](./TJ-0429.md)
 - [Siapa yang menandatangani FHO bila PPK penanda tangan PHO sudah pindah instansi dan paket sedang ditangani APH](./TJ-0241.md)
@@ -372,6 +375,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Unsur, kriteria, dan tata cara evaluasi larangan pinjam bendera (FAQ Kring 27 November 2026)](./TJ-0710.md)
 - [Unsur, kriteria, tata cara evaluasi, dan bentuk data pemilik manfaat mulai 1 Januari 2027 (FAQ Kring 27 November 2026)](./TJ-0709.md)
 - [USG dengan merek pilihan dokter yang di katalog hanya ditayangkan pemilik merek: termasuk praktik bisnis yang sudah mapan sehingga e-purchasing dapat dinegosiasi PPK?](./TJ-0509.md)
+- [Wajibkah tim teknis/tim pendukung PPK dari dinas teknis menandatangani laporan kemajuan Penyedia pekerjaan konstruksi pada OPD nonteknis](./TJ-0975.md)
 
 ## Perencanaan
 
@@ -437,6 +441,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Kepala bidang sebagai KPA sekaligus melaksanakan tugas PPK, sementara jabatannya melekat sebagai PPTK](./TJ-0486.md)
 - [Kepala bidang tanpa pelimpahan KPA yang menyusun perencanaan, HPS, spesifikasi/KAK, dan rancangan Kontrak: disebut apa](./TJ-0319.md)
 - [Kondisi pengadaan barang/jasa yang bersifat sewa dengan sumber dana APBD](./TJ-0367.md)
+- [Konsolidasi pengadaan ATK kabupaten dan Kontrak payung: tahapan membuat "etalase" produk konsolidasi di Katalog Elektronik (INAPROC) menurut Peraturan LKPP 2/2026](./TJ-0976.md)
 - [Kontrak payung makan minum pasien rumah sakit berakhir 31 Desember: langkah pengadaan untuk tahun berikutnya](./TJ-0895.md)
 - [KPA ditetapkan setelah anggaran disahkan, padahal perencanaan pengadaan disusun sebelumnya](./TJ-0247.md)
 - [KPA yang bukan kepala unit pemilik anggaran (anggaran di nomenklatur Bagian Umum, KPA bukan Kabag Umum): bolehkah langsung mengeksekusi kegiatan tanpa koordinasi dengan Kabag Umum](./TJ-0492.md)
@@ -495,6 +500,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [RUP baru diumumkan menjelang tender: melanggar atau tidak, dan adakah sanksinya](./TJ-0348.md)
 - [Satu Kontrak dibiayai dari dua kegiatan sehingga termin 1 dibayar dengan lebih dari satu SPM](./TJ-0658.md)
 - [Siapa KPA di pemerintah kabupaten: apakah para kepala OPD](./TJ-0315.md)
+- [Siapa yang berwenang dan bertanggung jawab memeriksa ketersediaan anggaran pengadaan dalam RKAP BUMD](./TJ-0978.md)
 - [Siapa yang membayar tenaga ahli yang ditetapkan PPK, bagaimana mekanismenya, dan bagaimana bila anggaran tidak memadai padahal ada perintah untuk mengadakannya](./TJ-0429.md)
 - [Siapa yang menetapkan SK PPK yang mencantumkan tahun anggaran: PA, KPA, atau PPTK](./TJ-0678.md)
 - [SKP pada pengadaan langsung jasa konsultansi konstruksi dan langkah Pejabat Pengadaan bila SKP penyedia lokal penuh (afirmasi pelaku usaha lokal)](./TJ-0458.md)
@@ -526,6 +532,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Apakah CSMS (Contractor Safety Management System) diterapkan dalam PBJ Pemerintah](./TJ-0019.md)
 - [Apakah HPS dibuat oleh jasa konsultan](./TJ-0317.md)
 - [Apakah isian kualifikasi pada pengadaan langsung pekerjaan konstruksi wajib diisi di sistem pengadaan secara elektronik](./TJ-0580.md)
+- [Apakah jasa call center termasuk "layanan penunjang operasional" yang boleh dialihdayakan menurut Permenaker 7/2026](./TJ-0977.md)
 - [Apakah KAK dapat diubah melalui adendum Kontrak, khususnya output isi laporan pada pekerjaan supervisi](./TJ-0510.md)
 - [Apakah kantor cabang (akta cabang) dapat mengikuti tender/seleksi pekerjaan konstruksi sampai Rp2 miliar](./TJ-0602.md)
 - [Apakah pekerjaan cukup dilaksanakan sesuai spesifikasi dalam Kontrak](./TJ-0323.md)
@@ -896,6 +903,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Penerapan ketentuan pemilik manfaat pada pengadaan langsung (FAQ Kring 20 November 2026)](./TJ-0637.md)
 - [Pengadaan ATK OPD: wajib e-purchasing bila tersedia di katalog, selain itu tetap melalui sistem pengadaan elektronik](./TJ-0692.md)
 - [Pengadaan barang untuk diserahkan kepada Masyarakat Peduli Api desa dengan dana bantuan Presiden (Banpres) melalui penunjukan langsung](./TJ-0451.md)
+- [Pengadaan dan pemasangan lampu apron bandara pagu Rp362 juta: bolehkah pengadaan langsung](./TJ-0979.md)
 - [Pengadaan di atas Rp200 juta: wajib tender atau mini kompetisi](./TJ-0340.md)
 - [Pengadaan di bawah Rp50 juta: bolehkah membeli di Katalog Elektronik melalui negosiasi, bukan pembelian langsung?](./TJ-0393.md)
 - [Pengadaan langsung dengan pagu Rp400 juta: apakah Penyedia tetap wajib menyerahkan jaminan pelaksanaan](./TJ-0669.md)
@@ -1089,6 +1097,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Kewajiban e-purchasing pekerjaan konstruksi setelah Perlem 2/2026](./TJ-0081.md)
 - [Kewajiban e-purchasing pekerjaan konstruksi yang tersedia di Katalog](./TJ-0113.md)
 - [Kompensasi PKWT dalam HPS jasa alih daya (mini kompetisi): bolehkah, dan apa yang dilakukan Pokja setelah ada temuan Itjen](./TJ-0889.md)
+- [Konsolidasi pengadaan ATK kabupaten dan Kontrak payung: tahapan membuat "etalase" produk konsolidasi di Katalog Elektronik (INAPROC) menurut Peraturan LKPP 2/2026](./TJ-0976.md)
 - [Kontrak hasil mini kompetisi ditandatangani Direktur Cabang setelah akta pendirian cabang dibatalkan](./TJ-0968.md)
 - [Lanjutan TJ-0895: makan minum pasien rumah sakit melalui e-katalog, dan mekanisme persetujuan tahun jamak](./TJ-0896.md)
 - [Laptop: beli di luar e-purchasing bila spesifikasi tidak ada di katalog, dan menyesuaikan spesifikasi dengan anggaran](./TJ-0959.md)
@@ -1322,6 +1331,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Keterlambatan Kontrak konstruksi APBD karena perubahan volume, hujan, dan jalan umum rusak: perpanjangan waktu atau pemberian kesempatan dengan denda](./TJ-0845.md)
 - [Kewenangan direktur memutus kontrak secara sepihak](./TJ-0168.md)
 - [Klausul Kontrak "pembayaran dilakukan berdasarkan kemampuan keuangan daerah" saat efisiensi anggaran](./TJ-0776.md)
+- [Konsolidasi pengadaan ATK kabupaten dan Kontrak payung: tahapan membuat "etalase" produk konsolidasi di Katalog Elektronik (INAPROC) menurut Peraturan LKPP 2/2026](./TJ-0976.md)
 - [Konsultan pengawas B yang menandatangani Kontrak, tetapi di lapangan pengawasan dikerjakan konsultan perencana A](./TJ-0518.md)
 - [Konsultan pengawas mengusulkan adendum: penugasan tenaga K3 yang tidak hadir dikurangi dari 5 menjadi 3 bulan dan anggarannya dialihkan ke team leader dan ahli struktur](./TJ-0570.md)
 - [Konsultan pengawas untuk 8 paket konstruksi, hanya 1 paket terlaksana: kelebihan pembayaran dan TGR](./TJ-0765.md)
@@ -1506,10 +1516,13 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Mengubah serah terima keseluruhan menjadi parsial pada rapat persiapan penandatanganan Kontrak atau PCM](./TJ-0248.md)
 - [PA yang melaksanakan tugas PPK: kapasitas tanda tangan pada surat perjanjian dan berita acara serah terima barang](./TJ-0849.md)
 - [Pekerjaan (candi) sudah diserahterimakan sebagian lalu diperiksa APH dan ditemukan kerugian: dapatkah kerugian itu dipotongkan pada pembayaran akhir](./TJ-0515.md)
+- [Pekerjaan belum selesai karena sebagian item tidak dapat dikerjakan akibat bencana: bolehkah dibayar sesuai progres](./TJ-0980.md)
 - [Pekerjaan konstruksi selesai 100% sebelum masa Kontrak berakhir: serah terima dan perlukah adendum Kontrak konsultan pengawas](./TJ-0811.md)
 - [Pekerjaan pagar rumah dinas 2021 atas perintah lisan tanpa SPK dan tanpa anggaran, anggaran baru ada di DPA 2022 tetapi tidak boleh dicairkan: apakah rekanan berhak menuntut](./TJ-0912.md)
+- [Pekerjaan pengaspalan jalan dengan progres di bawah 70%: diberi kesempatan atau langsung diputus](./TJ-0981.md)
 - [Pembayaran jasa konsultansi perencanaan ditolak karena BAST bertanggal satu hari setelah Kontrak berakhir](./TJ-0484.md)
 - [Pembelian barang melalui INAPROC (e-purchasing): barang kurang saat serah terima, tetap dibayar sesuai yang diterima atau ada mekanisme lain](./TJ-0537.md)
+- [Pemberian kesempatan 50 hari pada Kontrak lumsum jasa konsultansi perancangan yang akan melewati tahun anggaran: apakah prosedurnya sama dengan pekerjaan konstruksi](./TJ-0982.md)
 - [Pemberian kesempatan lewat akhir tahun anggaran ketika progres belum 75%, meskipun Penyedia bersedia dikenai denda](./TJ-0763.md)
 - [Pengadaan barang Rp240 juta: wajibkah jaminan pelaksanaan](./TJ-0560.md)
 - [Pengadaan barang selesai 100% sebelum batas waktu Kontrak: serah terima dan pembayaran](./TJ-0823.md)
@@ -1551,6 +1564,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Uang muka di rancangan kontrak (kualifikasi K1) 30%, lalu di kontrak dicantumkan 20%: bolehkah](./TJ-0736.md)
 - [Unsur, kriteria, dan tata cara evaluasi larangan pinjam bendera (FAQ Kring 27 November 2026)](./TJ-0710.md)
 - [Wajarkah evaluasi mini kompetisi 37 hari, dan bolehkah pekerjaan dikerjakan sebelum Kontrak (surat pesanan) ditandatangani](./TJ-0524.md)
+- [Wajibkah tim teknis/tim pendukung PPK dari dinas teknis menandatangani laporan kemajuan Penyedia pekerjaan konstruksi pada OPD nonteknis](./TJ-0975.md)
 - [Waktu pemberian kesempatan berada dalam masa Kontrak, bukan masa pelaksanaan, dan contoh klausul pemberian kesempatan dalam syarat-syarat Kontrak dan adendum](./TJ-0939.md)
 
 ## Pembayaran dan Jaminan

@@ -23,5 +23,8 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 ## Kutipan pasal
 
 - [Diktum KEDUA](../kutipan/KUT-2571.md)
+- [Lampiran I huruf D Pengelolaan Katalog Elektronik Lokal](../kutipan/KUT-2761.md)
 - [Lampiran II Pengisian Data Produk Master Produk Penyedia Master Produk Privat](../kutipan/KUT-2724.md)
+- [Lampiran II huruf A angka 1 Latar Belakang Kategori Produk](../kutipan/KUT-2762.md)
+- [Lampiran II huruf E Koleksi Produk](../kutipan/KUT-2763.md)
 - [Lampiran III huruf A Ketentuan Umum paragraf harga satuan produk](../kutipan/KUT-2731.md)
