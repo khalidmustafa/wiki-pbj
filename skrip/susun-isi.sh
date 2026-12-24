@@ -9,6 +9,8 @@ rm -rf content
 mkdir content
 if [ -d konten ]; then cp -r konten/. content/; fi
 cp -r halaman/. content/
+# Tautan Sejarah norma di beranda hanya tampil bila ekspor sudah memuat foldernya.
+if [ ! -d content/sejarah-norma ]; then sed -i '/(\.\/sejarah-norma\/)/d' content/index.md; fi
 if [ -f LISENSI.md ]; then
   { printf -- '---\ntitle: Lisensi\n---\n\n'; sed '1{/^# /d}' LISENSI.md; } > content/lisensi.md
 fi

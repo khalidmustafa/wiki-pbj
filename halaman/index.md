@@ -10,6 +10,7 @@ title: Wiki PBJ
 - **[Kategori](./kategori/)**: artikel dikelompokkan menurut tahapan dan pokok bahasan, misalnya Pelaku PBJ, Pemilihan Penyedia, dan Kontrak.
 - **[Glosarium](./glosarium/)**: istilah dan singkatan PBJ dari A sampai Z, dengan definisi menurut masing-masing peraturan.
 - **[Sejarah](./kategori/sejarah)**: sejarah pengadaan dan linimasa regulasi PBJ dari masa ke masa.
+- **[Sejarah norma](./sejarah-norma/)**: bunyi setiap pasal Perpres 16/2018 menurut tanggal kejadian, dengan perbandingan antarversi.
 
 Gunakan kolom pencarian untuk mencari istilah, nomor peraturan, atau pasal.
 
