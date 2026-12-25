@@ -17,29 +17,29 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
+      header: Plus Jakarta Sans
       body: Source Sans Pro
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#ffffff"
+        lightgray: "#dfe6ec"
+        gray: "#7b8a97"
+        darkgray: "#3a4754"
+        dark: "#14293a"
+        secondary: "#1b5e94"
+        tertiary: "#237a6f"
+        highlight: "rgba(27, 94, 148, 0.07)"
         textHighlight: "#fff23688"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#111a22"
+        lightgray: "#263544"
+        gray: "#7f90a0"
+        darkgray: "#cfd9e2"
+        dark: "#f0f5f9"
+        secondary: "#7fb8e6"
+        tertiary: "#6cc4b6"
+        highlight: "rgba(127, 184, 230, 0.10)"
         textHighlight: "#b3aa0288"
   links:
     markdownLinkResolution: relative
