@@ -200,3 +200,100 @@ table.sejarah-indeks {
     color: var(--gray);
   }
 }
+
+// Tampilan "Biru KMP" (pilihan Khalid, 26 Des 2026). Warna dan huruf dasar diatur di quartz.config.yaml.
+body {
+  border-top: 5px solid var(--secondary);
+}
+
+.page-title a {
+  letter-spacing: -0.02em;
+}
+
+.explorer .folder-title,
+.explorer a {
+  font-weight: 500;
+}
+
+article {
+  a.internal,
+  a.external {
+    font-weight: 500;
+
+    &:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+  }
+
+  a.internal {
+    background: none;
+    padding: 0;
+  }
+
+  // Jarak antarnomor rujukan yang berdampingan.
+  sup a.internal {
+    padding: 0 0.12em;
+  }
+
+  h2 {
+    margin-top: 2.4rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--lightgray);
+    // Garis judul berhenti di tepi kotak info.
+    overflow: hidden;
+  }
+
+  table {
+    font-size: 0.95rem;
+  }
+
+  th {
+    text-align: left;
+    background: var(--highlight);
+  }
+}
+
+.callout,
+#cari-glosarium,
+.pilih-tanggal:not(:empty) {
+  border-radius: 10px;
+}
+
+.callout[data-callout="infobox"] {
+  border-radius: 10px;
+  border-top: 4px solid var(--secondary);
+}
+
+// Daftar "Mulai menjelajah" di beranda ditampilkan sebagai kartu.
+body[data-slug="index"] article h2#mulai-menjelajah + ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.9rem;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+
+  li {
+    margin: 0;
+    padding: 1rem 1.1rem;
+    border: 1px solid var(--lightgray);
+    border-radius: 10px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+
+    &:hover {
+      border-color: var(--secondary);
+    }
+
+    a {
+      font-family: var(--headerFont);
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+  }
+}
+
+// Tautan kaki halaman turun baris di ponsel, supaya halaman tidak melebar ke samping.
+footer ul {
+  flex-wrap: wrap;
+}
