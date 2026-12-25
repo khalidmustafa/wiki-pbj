@@ -34,6 +34,10 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 - **2021-02-02** · Peraturan ini · Peraturan Presiden Nomor 12 Tahun 2021 tentang Perubahan atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah
 - **2025-04-30** · Diubah dengan · [Peraturan Presiden Nomor 46 Tahun 2025 tentang Perubahan Kedua atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-46-2025.md)
 
+## Sejarah norma per pasal
+
+Bunyi 109 pasal pada setiap masa berlakunya, beserta perbandingan antarversi, ada di [Sejarah norma](../sejarah-norma/index.md).
+
 ## Kutipan pasal
 
 - [Pasal 4](../kutipan/KUT-2075.md)
@@ -47,6 +51,8 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 - [Pasal 61 ayat 1 huruf a ayat 2 ayat 2a dan ayat 3](../kutipan/KUT-2114.md)
 - [Pasal 78 ayat 1 huruf c d ayat 3 dan ayat 5](../kutipan/KUT-2066.md)
 - [Pasal 85](../kutipan/KUT-2107.md)
+- [Pasal I angka 1 Pasal 1 angka 1 sampai 27](../kutipan/KUT-3009.md)
+- [Pasal I angka 1 Pasal 1 angka 28 sampai 54](../kutipan/KUT-3010.md)
 - [Pasal I angka 1 pengantar dan Pasal 1 angka 10a 16 27](../kutipan/KUT-2291.md)
 - [Pasal I angka 2 Pasal 4](../kutipan/KUT-2827.md)
 - [Pasal I angka 3 Pasal 8](../kutipan/KUT-2834.md)
@@ -69,5 +75,24 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 - [Pasal I angka 19 Pasal 38](../kutipan/KUT-2819.md)
 - [Pasal I angka 20 Pasal 39](../kutipan/KUT-2897.md)
 - [Pasal I angka 21 Pasal 41](../kutipan/KUT-2898.md)
+- [Pasal I angka 22 Pasal 50](../kutipan/KUT-2916.md)
+- [Pasal I angka 23 Pasal 51](../kutipan/KUT-2917.md)
+- [Pasal I angka 24 Pasal 58](../kutipan/KUT-2918.md)
+- [Pasal I angka 25 Pasal 61](../kutipan/KUT-2929.md)
+- [Pasal I angka 26 Pasal 65](../kutipan/KUT-2941.md)
+- [Pasal I angka 27 Pasal 66](../kutipan/KUT-2942.md)
+- [Pasal I angka 28 Pasal 67](../kutipan/KUT-2943.md)
+- [Pasal I angka 29 Pasal 72](../kutipan/KUT-2953.md)
+- [Pasal I angka 30 Pasal 72A](../kutipan/KUT-2954.md)
+- [Pasal I angka 31 Pasal 74](../kutipan/KUT-2963.md)
+- [Pasal I angka 32 Pasal 74A](../kutipan/KUT-2964.md)
+- [Pasal I angka 32 Pasal 74B](../kutipan/KUT-2965.md)
+- [Pasal I angka 33 Pasal 75](../kutipan/KUT-2966.md)
+- [Pasal I angka 34 Pasal 78](../kutipan/KUT-2981.md)
+- [Pasal I angka 35 Pasal 80](../kutipan/KUT-2982.md)
+- [Pasal I angka 36 Pasal 82](../kutipan/KUT-2983.md)
+- [Pasal I angka 37 Pasal 83](../kutipan/KUT-2984.md)
+- [Pasal I angka 38 Pasal 85](../kutipan/KUT-2985.md)
+- [Pasal II angka 1 dan 2](../kutipan/KUT-3006.md)
 - [Pasal II angka 3](../kutipan/KUT-2424.md)
 - [Pasal II angka 4 dan penetapan pengundangan](../kutipan/KUT-2820.md)

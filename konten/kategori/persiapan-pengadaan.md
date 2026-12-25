@@ -57,6 +57,7 @@ title: 'Kategori: Persiapan Pengadaan'
 - [Bolehkah Pokja Pemilihan meminta PPK melampirkan metodologi pelaksanaan dan kurva S pada usulan pemilihan untuk pekerjaan yang pelaksanaannya mendekati akhir tahun](../tanya-jawab/TJ-0513.md)
 - [Bolehkah Pokja Pemilihan mempersyaratkan surat dukungan bahan](../tanya-jawab/TJ-0358.md)
 - [Bolehkah PPK memakai etalase Cetak Sawah di katalog konstruksi untuk item yang tidak ada di etalase CK/BM/SDA, misalnya pemasangan ACP](../tanya-jawab/TJ-0488.md)
+- [Bolehkah spesifikasi teknis pekerjaan konstruksi menyebut merek material, misalnya pipa PVC](../tanya-jawab/TJ-0996.md)
 - [BPJS Ketenagakerjaan pada pengadaan pohon dan jasa penebangan pohon](../tanya-jawab/TJ-0013.md)
 - [Cara mengetahui subkualifikasi K1, K2, atau K3 suatu BUJK pekerjaan konstruksi](../tanya-jawab/TJ-0666.md)
 - [Dalam pemeriksaan ditemukan rincian penawaran pemenang sama dengan rincian HPS: apakah dapat menjadi dugaan persekongkolan](../tanya-jawab/TJ-0530.md)

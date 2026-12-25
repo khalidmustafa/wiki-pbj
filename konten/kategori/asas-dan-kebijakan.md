@@ -44,6 +44,7 @@ title: 'Kategori: Asas dan Kebijakan'
 - [Bolehkah pengadaan BLUD yang dananya dari APBD memakai peraturan pengadaan BLUD berdasarkan kajian internal](../tanya-jawab/TJ-0858.md)
 - [Bolehkah peraturan pimpinan BLU/BLUD menetapkan batas nilai metode pemilihan dan kriteria penunjukan langsung yang berbeda dari Perpres](../tanya-jawab/TJ-0857.md)
 - [Bolehkah Pokja Pemilihan mempersyaratkan surat dukungan bahan](../tanya-jawab/TJ-0358.md)
+- [Bolehkah spesifikasi teknis pekerjaan konstruksi menyebut merek material, misalnya pipa PVC](../tanya-jawab/TJ-0996.md)
 - [BUMD dan penggunaan SPSE/LPSE serta Katalog Elektronik](../tanya-jawab/TJ-0790.md)
 - [BUMN memakai dana penyertaan modal negara atau dana penugasan/PSO yang diganti APBN: apakah pengadaannya tunduk pada Perpres PBJ](../tanya-jawab/TJ-0861.md)
 - [Cara melaporkan dugaan pengadaan yang memprioritaskan penyedia dekat penguasa, dan apakah masuk ranah pidana](../tanya-jawab/TJ-0612.md)

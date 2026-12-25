@@ -4,8 +4,8 @@ id: ART-0072
 kategori:
 - Pemilihan Penyedia
 - Sanksi dan Pengawasan
-tanggal_acuan: '2026-11-26'
-tanggal_reviu: '2026-11-26'
+tanggal_acuan: '2026-12-25'
+tanggal_reviu: '2026-12-25'
 ---
 
 > [!infobox] Persekongkolan dalam Tender
@@ -28,13 +28,15 @@ tanggal_reviu: '2026-11-26'
 >
 > **Kategori:** [Pemilihan Penyedia](../kategori/pemilihan-penyedia.md), [Sanksi dan Pengawasan](../kategori/sanksi-dan-pengawasan.md)
 >
-> **Status ketentuan per:** 2026-11-26
+> **Status ketentuan per:** 2026-12-25
 
-**Persekongkolan dalam tender** adalah perbuatan pelaku usaha bersekongkol dengan pihak lain untuk mengatur dan atau menentukan pemenang tender sehingga dapat mengakibatkan terjadinya persaingan usaha tidak sehat, yang dilarang oleh Pasal 22 Undang-Undang Nomor 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat.[^1] Dalam Pengadaan Barang/Jasa Pemerintah, indikasi persekongkolan antarpeserta berakibat penawaran digugurkan, dapat membuat tender/seleksi gagal, dan dikenai sanksi administratif.
+**Persekongkolan dalam tender** adalah perbuatan pelaku usaha bersekongkol dengan pelaku usaha lain dan/atau pihak yang terkait dengan pelaku usaha lain untuk mengatur dan atau menentukan pemenang tender sehingga dapat mengakibatkan terjadinya persaingan usaha tidak sehat, yang dilarang oleh Pasal 22 Undang-Undang Nomor 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat sebagaimana dimaknai Putusan Mahkamah Konstitusi Nomor 85/PUU-XIV/2016.[^1][^18] Dalam Pengadaan Barang/Jasa Pemerintah, indikasi persekongkolan antarpeserta berakibat penawaran digugurkan, dapat membuat tender/seleksi gagal, dan dikenai sanksi administratif.
 
 ## Pengertian
 
 Undang-Undang Nomor 5 Tahun 1999 mendefinisikan [persekongkolan atau konspirasi usaha](../glosarium/persekongkolan-atau-konspirasi-usaha.md) sebagai bentuk kerjasama yang dilakukan oleh pelaku usaha dengan pelaku usaha lain dengan maksud untuk menguasai pasar bersangkutan bagi kepentingan pelaku usaha yang bersekongkol.[^2] [Persaingan usaha tidak sehat](../glosarium/persaingan-usaha-tidak-sehat.md) adalah persaingan antar pelaku usaha dalam menjalankan kegiatan produksi dan atau pemasaran barang atau jasa yang dilakukan dengan cara tidak jujur atau melawan hukum atau menghambat persaingan usaha.[^3]
+
+Naskah asli Pasal 22 memakai frasa "pihak lain".[^1] Sejak Putusan Mahkamah Konstitusi Nomor 85/PUU-XIV/2016 yang diucapkan pada 20 September 2017, frasa itu dibaca sebagai pelaku usaha lain dan/atau pihak yang terkait dengan pelaku usaha lain. Pedoman KPPU menafsirkan pihak yang terkait dapat meliputi antara lain kelompok kerja pengadaan, pejabat, dan Aparatur Sipil Negara, dan menyatakan bahwa tanpa bukti yang cukup tentang keterkaitan pihak ketiga dengan pelaku usaha, hal itu tidak dapat diartikan sebagai persekongkolan.[^18]
 
 Penjelasan Pasal 22 undang-undang tersebut menyatakan bahwa tender adalah tawaran mengajukan harga untuk memborong suatu pekerjaan, untuk mengadakan barang-barang, atau untuk menyediakan jasa.[^4] Undang-undang tersebut juga mengatur [Komisi Pengawas Persaingan Usaha](../glosarium/komisi-pengawas-persaingan-usaha.md), yaitu komisi yang dibentuk untuk mengawasi pelaku usaha dalam menjalankan kegiatan usahanya agar tidak melakukan monopoli dan atau persaingan usaha tidak sehat.[^5]
 
@@ -42,10 +44,11 @@ Peraturan LKPP Nomor 3 Tahun 2026 memakai istilah "pengaturan bersama (kolusi/pe
 
 ## Dasar hukum
 
-- Undang-Undang Nomor 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat ([lihat peraturan](../regulasi/uu-5-1999.md)): Pasal 1 angka 6, angka 8, dan angka 18, Pasal 22 beserta Penjelasannya.
+- Undang-Undang Nomor 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat ([lihat peraturan](../regulasi/uu-5-1999.md)): Pasal 1 angka 6, angka 8, dan angka 18, Pasal 22 beserta Penjelasannya, sebagaimana dimaknai Putusan Mahkamah Konstitusi Nomor 85/PUU-XIV/2016.
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 7, Pasal 51, dan Pasal 78.
 - Peraturan LKPP Nomor 3 Tahun 2026 tentang Pedoman Persiapan dan Pelaksanaan Pengadaan Barang/Jasa Pemerintah melalui Penyedia ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Lampiran I angka 4.2.7, angka 4.2.13, dan angka 4.2.14; Lampiran II angka 4.2.7.
 - Peraturan LKPP Nomor 4 Tahun 2021 tentang Pembinaan Pelaku Usaha Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/peraturan-lkpp-4-2021.md)): Lampiran II angka 3.1.
+- Peraturan Ketua Komisi Pengawas Persaingan Usaha Nomor 3 Tahun 2023 tentang Pedoman Larangan Persekongkolan dalam Tender ([lihat peraturan](../regulasi/peraturan-ketua-komisi-pengawas-persaingan-usaha-nomor-3-tahun-2023-tentang-pedoman-larangan-persekongkolan-dalam-tender.md)): Pasal 3, Pasal 5, serta Lampiran Bab II dan Bab III.
 
 ## Ketentuan pokok
 
@@ -67,6 +70,12 @@ Peraturan LKPP Nomor 3 Tahun 2026 menetapkan indikasi persekongkolan antarpesert
 | 4) Jaminan penawaran dikeluarkan dari penjamin yang sama dengan nomor seri yang berurutan | Tidak tercantum | Salah satu indikasi yang dihitung (lihat baris 2) |
 
 Pokja Pemilihan/Pejabat Pengadaan dapat melakukan klarifikasi dalam hal menemukan data atau informasi yang kurang jelas atau meragukan selama melakukan evaluasi dokumen penawaran.[^6]
+
+### Bentuk dan indikasi menurut pedoman KPPU
+
+Pedoman Larangan Persekongkolan dalam Tender yang ditetapkan Ketua Komisi Pengawas Persaingan Usaha berlaku untuk tender di lingkungan Pemerintah yang dibiayai APBN/APBD, tender di lingkungan Badan Usaha Milik Negara atau penugasan Pemerintah, dan tender di lingkungan swasta. Bentuk persekongkolan tender meliputi persekongkolan horizontal, persekongkolan vertikal, persekongkolan horizontal dan vertikal, serta persekongkolan dalam bentuk lain.[^16]
+
+Lampiran pedoman itu memuat indikasi menurut tahapan tender. Pada penentuan harga perkiraan sendiri, contohnya harga perkiraan sendiri hanya diberikan kepada pelaku usaha tertentu. Pada evaluasi dan penetapan pemenang, contohnya para peserta memasukkan harga penawaran yang hampir sama atau adanya beberapa dokumen penawaran yang mirip. Daftar itu merupakan indikasi, sedangkan ada tidaknya persekongkolan harus dibuktikan melalui pemeriksaan oleh Komisi.[^17]
 
 ### Akibat terhadap proses pemilihan
 
@@ -122,5 +131,8 @@ KSO dua badan usaha yang direkturnya orang yang sama dibahas dalam [TJ-0284](../
 [^13]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 78 ayat (1) huruf b ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 78 ayat 1 huruf a b](../kutipan/KUT-0196.md)).
 [^14]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 78 ayat (4) dan ayat (4a) ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 78 ayat 4 4a 4b](../kutipan/KUT-0625.md)).
 [^15]: Peraturan LKPP Nomor 4 Tahun 2021, Lampiran II angka III angka 3.1 huruf b ([Peraturan LKPP 4/2021, Lampiran II angka III 3.1](../kutipan/KUT-0624.md)).
+[^16]: Peraturan Ketua Komisi Pengawas Persaingan Usaha Nomor 3 Tahun 2023, Pasal 3 dan Pasal 5 ([Peraturan Ketua Komisi Pengawas Persaingan Usaha Nomor 3 Tahun 2023 tentang Pedoman Larangan Persekongkolan dalam Tender, Pasal 3 Pasal 5 dan Pasal 7](../kutipan/KUT-3029.md)).
+[^17]: Peraturan Ketua Komisi Pengawas Persaingan Usaha Nomor 3 Tahun 2023, Lampiran Bab III huruf B angka 7 dan angka 10 ([Peraturan Ketua Komisi Pengawas Persaingan Usaha Nomor 3 Tahun 2023 tentang Pedoman Larangan Persekongkolan dalam Tender, Lampiran Bab III huruf B angka 7 dan angka 10](../kutipan/KUT-3030.md)).
+[^18]: Peraturan Ketua Komisi Pengawas Persaingan Usaha Nomor 3 Tahun 2023, Lampiran Bab II dan Bab III huruf A ([Peraturan Ketua Komisi Pengawas Persaingan Usaha Nomor 3 Tahun 2023 tentang Pedoman Larangan Persekongkolan dalam Tender, Lampiran Bab II dan Bab III huruf A](../kutipan/KUT-3033.md)).
 
-> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-26. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.
+> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

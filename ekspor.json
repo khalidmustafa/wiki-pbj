@@ -1,11 +1,12 @@
 {
-  "tanggal": "2026-12-24",
+  "tanggal": "2026-12-25",
   "terbit": {
-    "REG": 286,
-    "KUT": 2819,
-    "TJ": 965,
+    "REG": 290,
+    "KUT": 2948,
+    "TJ": 966,
     "ART": 102,
-    "GLO": 951
+    "GLO": 951,
+    "SEJARAH": 109
   },
   "tertahan": 94,
   "bocor": []

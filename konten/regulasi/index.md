@@ -4,7 +4,7 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 283. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 287. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
 ## Undang-Undang (64)
@@ -308,13 +308,17 @@ Jumlah peraturan: 283. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Edaran Kepala Badan Kepegawaian Negara Nomor 1/SE/I/2021 tentang Kewenangan Pelaksana Harian dan Pelaksana Tugas dalam Aspek Kepegawaian](./surat-edaran-1-se-i-2021.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 29 Tahun 2020 tentang Panduan Penyusunan Peraturan Pengadaan Barang/Jasa pada Badan Layanan Umum](./surat-edaran-29-2020.md) _(Berlaku)_
 
-## Lainnya (9)
+## Lainnya (13)
 
 - [Peraturan Menteri Ketenagakerjaan Nomor 7 Tahun 2026 tentang Pekerjaan Alih Daya](./peraturan-menteri-ketenagakerjaan-nomor-7-tahun-2026-tentang-pekerjaan-alih-daya.md) _(Berlaku)_
+- [Peraturan Badan Pengawasan Keuangan dan Pembangunan Nomor 6 Tahun 2026 tentang Pedoman Pengawasan Intern Pengadaan Barang/Jasa Pemerintah](./peraturan-badan-pengawasan-keuangan-dan-pembangunan-nomor-6-tahun-2026-tentang-pedoman-pengawasan-intern-pengadaan-barang-jasa-pemerintah.md) _(Berlaku)_
+- [Peraturan Menteri Kesehatan Nomor 5 Tahun 2026 tentang Perbekalan Kesehatan](./peraturan-menteri-kesehatan-nomor-5-tahun-2026-tentang-perbekalan-kesehatan.md) _(Berlaku)_
 - [Instruksi Presiden Nomor 17 Tahun 2025 tentang Percepatan Pembangunan Fisik Gerai, Pergudangan, dan Kelengkapan Koperasi Desa/Kelurahan Merah Putih](./instruksi-presiden-nomor-17-tahun-2025-tentang-percepatan-pembangunan-fisik-gerai-pergudangan-dan-kelengkapan-koperasi-desa-kelurahan-merah-putih.md) _(Berlaku)_
+- [Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/971/2025 tentang Pedoman Teknis Tata Kelola Pengadaan Barang/Jasa Pemerintah di Lingkungan Kementerian Kesehatan](./keputusan-menteri-kesehatan-nomor-hk-01-07-menkes-971-2025-tentang-pedoman-teknis-tata-kelola-pengadaan-barang-jasa-pemerintah-di-lingkungan-kementerian-kesehatan.md) _(Berlaku)_
 - [Keputusan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 943/KPTS/M/2024 tentang Pedoman Perhitungan Standar Harga Satuan Tertinggi dan Tabel Daftar Komponen Biaya Pembangunan Bangunan Gedung Negara](./keputusan-menteri-pekerjaan-umum-dan-perumahan-rakyat-nomor-943-kpts-m-2024-tentang-pedoman-perhitungan-standar-harga-satuan-tertinggi-dan-tabel-daftar-komponen-biaya-pembangunan-bangunan-gedung-negara.md) _(Berlaku)_
 - [Peraturan Otoritas Jasa Keuangan Nomor 2 Tahun 2024 tentang Penerapan Tata Kelola Syariah bagi Bank Umum Syariah dan Unit Usaha Syariah](./peraturan-otoritas-jasa-keuangan-nomor-2-tahun-2024-tentang-penerapan-tata-kelola-syariah-bagi-bank-umum-syariah-dan-unit-usaha-syariah.md) _(Berlaku)_
 - [Peraturan Otoritas Jasa Keuangan Nomor 17 Tahun 2023 tentang Penerapan Tata Kelola bagi Bank Umum](./peraturan-otoritas-jasa-keuangan-nomor-17-tahun-2023-tentang-penerapan-tata-kelola-bagi-bank-umum.md) _(Berlaku)_
+- [Peraturan Ketua Komisi Pengawas Persaingan Usaha Nomor 3 Tahun 2023 tentang Pedoman Larangan Persekongkolan dalam Tender](./peraturan-ketua-komisi-pengawas-persaingan-usaha-nomor-3-tahun-2023-tentang-pedoman-larangan-persekongkolan-dalam-tender.md) _(Berlaku)_
 - [Peraturan Bupati Jombang Nomor 68 Tahun 2022 tentang Pedoman Kerjasama Publikasi Pemerintah Kabupaten Jombang dengan Media Massa](./peraturan-bupati-jombang-nomor-68-tahun-2022-tentang-pedoman-kerjasama-publikasi-pemerintah-kabupaten-jombang-dengan-media-massa.md) _(Berlaku)_
 - [Peraturan Otoritas Jasa Keuangan Nomor 9/POJK.05/2022 tentang Pengawasan Lembaga Pembiayaan Ekspor Indonesia](./peraturan-otoritas-jasa-keuangan-nomor-9-pojk-05-2022-tentang-pengawasan-lembaga-pembiayaan-ekspor-indonesia.md) _(Berlaku)_
 - [Instruksi Presiden Nomor 2 Tahun 2021 tentang Optimalisasi Pelaksanaan Program Jaminan Sosial Ketenagakerjaan](./instruksi-presiden-nomor-2-tahun-2021-tentang-optimalisasi-pelaksanaan-program-jaminan-sosial-ketenagakerjaan.md) _(Berlaku)_

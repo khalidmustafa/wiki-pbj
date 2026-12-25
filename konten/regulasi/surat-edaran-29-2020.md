@@ -5,10 +5,10 @@ title: Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah No
 aliases:
 - ./reg-0076
 status_hukum: Berlaku
-tanggal_cek: '2026-11-19'
+tanggal_cek: '2026-12-25'
 ---
 
-> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-11-19.
+> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-12-25.
 
 - **Jenis:** Surat Edaran
 - **Nomor:** 29

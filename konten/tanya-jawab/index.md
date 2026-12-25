@@ -2,7 +2,7 @@
 title: Tanya jawab
 ---
 
-Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 965. Satu tanya jawab dapat muncul di lebih dari satu kategori.
+Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 966. Satu tanya jawab dapat muncul di lebih dari satu kategori.
 
 **Kategori:** [Asas dan Kebijakan](#asas-dan-kebijakan) · [Pelaku PBJ](#pelaku-pbj) · [Perencanaan](#perencanaan) · [Persiapan Pengadaan](#persiapan-pengadaan) · [Pemilihan Penyedia](#pemilihan-penyedia) · [E-purchasing dan Katalog](#e-purchasing-dan-katalog) · [Swakelola](#swakelola) · [Kontrak](#kontrak) · [Pelaksanaan dan Serah Terima](#pelaksanaan-dan-serah-terima) · [Pembayaran dan Jaminan](#pembayaran-dan-jaminan) · [Sanksi dan Pengawasan](#sanksi-dan-pengawasan) · [Usaha Kecil dan Produk Dalam Negeri](#usaha-kecil-dan-produk-dalam-negeri)
 
@@ -36,6 +36,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Bolehkah pengadaan BLUD yang dananya dari APBD memakai peraturan pengadaan BLUD berdasarkan kajian internal](./TJ-0858.md)
 - [Bolehkah peraturan pimpinan BLU/BLUD menetapkan batas nilai metode pemilihan dan kriteria penunjukan langsung yang berbeda dari Perpres](./TJ-0857.md)
 - [Bolehkah Pokja Pemilihan mempersyaratkan surat dukungan bahan](./TJ-0358.md)
+- [Bolehkah spesifikasi teknis pekerjaan konstruksi menyebut merek material, misalnya pipa PVC](./TJ-0996.md)
 - [BUMD dan penggunaan SPSE/LPSE serta Katalog Elektronik](./TJ-0790.md)
 - [BUMN memakai dana penyertaan modal negara atau dana penugasan/PSO yang diganti APBN: apakah pengadaannya tunduk pada Perpres PBJ](./TJ-0861.md)
 - [Cara melaporkan dugaan pengadaan yang memprioritaskan penyedia dekat penguasa, dan apakah masuk ranah pidana](./TJ-0612.md)
@@ -569,6 +570,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Bolehkah Pokja Pemilihan meminta PPK melampirkan metodologi pelaksanaan dan kurva S pada usulan pemilihan untuk pekerjaan yang pelaksanaannya mendekati akhir tahun](./TJ-0513.md)
 - [Bolehkah Pokja Pemilihan mempersyaratkan surat dukungan bahan](./TJ-0358.md)
 - [Bolehkah PPK memakai etalase Cetak Sawah di katalog konstruksi untuk item yang tidak ada di etalase CK/BM/SDA, misalnya pemasangan ACP](./TJ-0488.md)
+- [Bolehkah spesifikasi teknis pekerjaan konstruksi menyebut merek material, misalnya pipa PVC](./TJ-0996.md)
 - [BPJS Ketenagakerjaan pada pengadaan pohon dan jasa penebangan pohon](./TJ-0013.md)
 - [Cara mengetahui subkualifikasi K1, K2, atau K3 suatu BUJK pekerjaan konstruksi](./TJ-0666.md)
 - [Dalam pemeriksaan ditemukan rincian penawaran pemenang sama dengan rincian HPS: apakah dapat menjadi dugaan persekongkolan](./TJ-0530.md)

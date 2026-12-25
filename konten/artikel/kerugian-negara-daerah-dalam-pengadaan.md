@@ -4,7 +4,7 @@ id: ART-0068
 kategori:
 - Sanksi dan Pengawasan
 tanggal_acuan: '2026-11-26'
-tanggal_reviu: '2026-11-26'
+tanggal_reviu: '2026-12-25'
 ---
 
 > [!infobox] Kerugian Negara/Daerah dalam Pengadaan Barang/Jasa
@@ -40,7 +40,7 @@ Undang-Undang Nomor 15 Tahun 2006 mendefinisikan Ganti Kerugian sebagai sejumlah
 - Undang-Undang Nomor 1 Tahun 2004 tentang Perbendaharaan Negara ([lihat peraturan](../regulasi/uu-1-2004.md)): Pasal 1 angka 22, Pasal 18 ayat (3), dan Pasal 59.
 - Undang-Undang Nomor 15 Tahun 2004 tentang Pemeriksaan Pengelolaan dan Tanggung Jawab Keuangan Negara ([lihat peraturan](../regulasi/uu-15-2004.md)): Pasal 4, Pasal 13, dan Pasal 14 ayat (1).
 - Undang-Undang Nomor 15 Tahun 2006 tentang Badan Pemeriksa Keuangan ([lihat peraturan](../regulasi/uu-15-2006.md)): Pasal 1 angka 15 dan angka 16, Pasal 6, dan Pasal 10.
-- Undang-Undang Nomor 30 Tahun 2014 tentang Administrasi Pemerintahan ([lihat peraturan](../regulasi/uu-30-2014.md)): Pasal 20.
+- Undang-Undang Nomor 30 Tahun 2014 tentang Administrasi Pemerintahan ([lihat peraturan](../regulasi/uu-30-2014.md)): Pasal 20, dengan ayat (5) dan ayat (6) sebagaimana dimaknai Putusan Mahkamah Konstitusi Nomor 66/PUU-XXIV/2026.
 - Peraturan Pemerintah Nomor 38 Tahun 2016 tentang Tata Cara Tuntutan Ganti Kerugian Negara/Daerah terhadap Pegawai Negeri Bukan Bendahara atau Pejabat Lain ([lihat peraturan](../regulasi/pp-38-2016.md)): Pasal 1.
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/perpres-16-2018.md)) sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 26 ayat (6) dan Pasal 78 ayat (4).
 - Peraturan LKPP Nomor 3 Tahun 2026 ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Lampiran I angka 6.20 dan Lampiran II angka 2.2.4.
@@ -74,7 +74,7 @@ Pemeriksaan BPK terdiri atas pemeriksaan keuangan, pemeriksaan kinerja, dan peme
 
 ### Hasil pengawasan aparat pengawasan intern pemerintah
 
-Pengawasan terhadap larangan penyalahgunaan wewenang dilakukan oleh aparat pengawasan intern pemerintah, dengan hasil berupa tidak terdapat kesalahan, terdapat kesalahan administratif, atau terdapat kesalahan administratif yang menimbulkan kerugian keuangan negara. Pengembalian kerugian negara dibebankan kepada Badan Pemerintahan apabila kesalahan administratif yang menimbulkan kerugian keuangan negara terjadi bukan karena adanya unsur penyalahgunaan wewenang, dan dibebankan kepada Pejabat Pemerintahan apabila terjadi karena adanya unsur penyalahgunaan wewenang.[^17]
+Pengawasan terhadap larangan penyalahgunaan wewenang dilakukan oleh aparat pengawasan intern pemerintah, dengan hasil berupa tidak terdapat kesalahan, terdapat kesalahan administratif, atau terdapat kesalahan administratif yang menimbulkan kerugian keuangan negara. Pengembalian kerugian keuangan negara dibebankan kepada Badan Pemerintahan apabila kesalahan administratif yang menimbulkan kerugian keuangan negara terjadi bukan karena adanya unsur penyalahgunaan wewenang, dan dibebankan kepada Pejabat Pemerintahan apabila terjadi karena adanya unsur penyalahgunaan wewenang.[^17] Istilah "kerugian keuangan negara" pada ketentuan pengembalian itu mengikuti Putusan Mahkamah Konstitusi Nomor 66/PUU-XXIV/2026 yang diucapkan pada 29 April 2026; naskah undang-undangnya menulis "kerugian negara".
 
 ### Kaitan dengan Pengadaan Barang/Jasa
 
