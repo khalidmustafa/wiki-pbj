@@ -4,7 +4,7 @@ id: ART-0083
 kategori:
 - Pelaku PBJ
 tanggal_acuan: '2026-11-27'
-tanggal_reviu: '2026-11-27'
+tanggal_reviu: '2026-12-25'
 ---
 
 > [!infobox] Agen Pengadaan
@@ -40,6 +40,7 @@ Pelaku Usaha yang dapat menjadi Agen Pengadaan adalah badan usaha atau perseoran
 ## Dasar hukum
 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/perpres-16-2018.md)) sebagaimana telah diubah dengan Peraturan Presiden Nomor 12 Tahun 2021 ([lihat peraturan](../regulasi/perpres-12-2021.md)) dan terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 1 angka 16 dan angka 43, Pasal 8 huruf f, Pasal 14, Pasal 74B ayat (3), Pasal 78 ayat (1) huruf e, dan Pasal 84 ayat (3).
+- Peraturan LKPP Nomor 16 Tahun 2018 tentang Agen Pengadaan ([lihat peraturan](../regulasi/peraturan-lkpp-16-2018.md)): Pasal 3, Pasal 4 ayat (1), Pasal 8, dan Pasal 12.
 - Peraturan LKPP Nomor 10 Tahun 2021 tentang Unit Kerja Pengadaan Barang/Jasa ([lihat peraturan](../regulasi/peraturan-lkpp-10-2021.md)): Pasal 3 ayat (4).
 - Peraturan LKPP Nomor 3 Tahun 2026 ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Lampiran I angka 3.4.2 huruf b angka 1) huruf b) dan angka 9.3; Lampiran II dan Lampiran III angka 9.3.
 - Peraturan LKPP Nomor 4 Tahun 2021 tentang Pembinaan Pelaku Usaha Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/peraturan-lkpp-4-2021.md)): Lampiran II angka 4.2 dan angka 4.3.
@@ -58,6 +59,12 @@ Lihat juga linimasa di [Sejarah Regulasi Pengadaan Barang/Jasa Pemerintah](../ar
 Pelaku pengadaan barang/jasa terdiri atas PA, KPA, PPK, Pejabat Pengadaan, Pokja Pemilihan, Agen Pengadaan, Penyelenggara Swakelola, dan Penyedia.[^2] Agen Pengadaan dapat melaksanakan pengadaan barang/jasa, dan pelaksanaan tugasnya mutatis mutandis dengan tugas Pokja Pemilihan atau PPK. Pelaksanaan tugas Pokja Pemilihan dan PPK dilakukan sesuai dengan ketentuan peraturan perundang-undangan.[^3] Ketentuan lebih lanjut mengenai Agen Pengadaan diatur dengan Peraturan Kepala Lembaga.[^3]
 
 Dokumen Pemilihan dapat ditetapkan oleh Pokja Pemilihan, Pejabat Pengadaan, atau Agen Pengadaan.[^7]
+
+### Penggunaan dan pemilihan Agen Pengadaan
+
+Peraturan LKPP Nomor 16 Tahun 2018 mengatur penggunaan Agen Pengadaan, antara lain untuk satuan kerja yang tidak didesain untuk pengadaan, Kementerian/Lembaga yang baru dibentuk, daerah baru hasil pemekaran, atau beban kerja sumber daya manusia UKPBJ yang melebihi analisis beban kerja. UKPBJ yang menjadi Agen Pengadaan harus memiliki kematangan minimal level 3 dan sumber daya manusia dengan kompetensi pengadaan.[^17]
+
+PPK melalui UKPBJ memilih Agen Pengadaan dari Panel Agen Pengadaan dengan mendahulukan unsur UKPBJ; bila tidak tersedia, dilanjutkan ke unsur Pelaku Usaha. Agen Pengadaan berkewajiban menyelesaikan permasalahan akibat proses pemilihan yang dilaksanakannya.[^18]
 
 ### UKPBJ sebagai Agen Pengadaan
 
@@ -108,5 +115,7 @@ Peserta pemilihan yang mengundurkan diri dengan alasan yang tidak dapat diterima
 [^14]: Peraturan Presiden Nomor 46 Tahun 2025, Pasal I angka 53, Pasal 78 ayat (1) huruf e ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 78 ayat 1 huruf c e ayat 3 huruf b c g i Pasal 80 ayat 4 5 dan Pasal 81](../kutipan/KUT-2061.md)).
 [^15]: Peraturan LKPP Nomor 4 Tahun 2021, Lampiran II angka 4.3.1 huruf a, huruf b, dan huruf f ([Peraturan LKPP 4/2021, Lampiran II angka 4.3.1 huruf a b f 4.3.2 huruf a 4.3.3](../kutipan/KUT-0373.md)).
 [^16]: Peraturan LKPP Nomor 4 Tahun 2021, Lampiran II angka 4.2 huruf a ([Peraturan LKPP 4/2021, Lampiran II angka 4.1 huruf c 4.2 huruf a](../kutipan/KUT-2034.md)).
+[^17]: Peraturan LKPP Nomor 16 Tahun 2018, Pasal 3 dan Pasal 4 ayat (1) ([Peraturan LKPP 16/2018, Pasal 3 dan Pasal 4 ayat 1](../kutipan/KUT-3041.md)).
+[^18]: Peraturan LKPP Nomor 16 Tahun 2018, Pasal 8 dan Pasal 12 ayat (1) sampai ayat (5) ([Peraturan LKPP 16/2018, Pasal 8 dan Pasal 12 ayat 1 sampai ayat 5](../kutipan/KUT-3042.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-27. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

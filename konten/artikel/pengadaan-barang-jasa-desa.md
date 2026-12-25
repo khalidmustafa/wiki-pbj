@@ -4,7 +4,7 @@ id: ART-0043
 kategori:
 - Swakelola
 tanggal_acuan: '2026-11-25'
-tanggal_reviu: '2026-11-25'
+tanggal_reviu: '2026-12-26'
 ---
 
 > [!infobox] Pengadaan Barang/Jasa Desa
@@ -39,6 +39,7 @@ Menurut Peraturan LKPP Nomor 12 Tahun 2019, Pengadaan di desa merupakan pelaksan
 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/perpres-16-2018.md)), sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 64A sampai dengan Pasal 64C.
 - Peraturan LKPP Nomor 12 Tahun 2019 tentang Pedoman Penyusunan Tata Cara Pengadaan Barang/Jasa di Desa ([lihat peraturan](../regulasi/peraturan-lkpp-12-2019.md)): Pasal 1, Pasal 4 sampai dengan Pasal 6, dan Pasal 8 sampai dengan Pasal 11.
+- Keputusan Kepala LKPP Nomor 35 Tahun 2026 tentang Model Pengukuran Tingkat Kematangan Pengadaan Barang/Jasa Desa ([lihat peraturan](../regulasi/keputusan-kepala-lkpp-35-2026.md)): diktum KETIGA dan Lampiran II.
 
 ## Ketentuan pokok
 
@@ -70,6 +71,10 @@ Sumber tabel: Peraturan LKPP Nomor 12 Tahun 2019, Pasal 9, Pasal 10 ayat (2), da
 
 TPK adalah tim yang membantu Kasi/Kaur dalam melaksanakan kegiatan pengadaan yang karena sifat dan jenisnya tidak dapat dilakukan sendiri oleh Kasi/Kaur.[^6] TPK terdiri dari unsur perangkat Desa, lembaga kemasyarakatan Desa, dan masyarakat, dengan jumlah personel minimal 3 orang. Kasi/Kaur dilarang mengadakan ikatan perjanjian dengan Penyedia bila anggaran belum tersedia atau tidak mencukupi, dan Kaur Keuangan tidak boleh menjabat sebagai pengelola Pengadaan.[^5]
 
+### Pengukuran tingkat kematangan
+
+LKPP menetapkan Model Pengukuran Tingkat Kematangan Pengadaan Barang/Jasa Desa. Pemerintah Desa menilai sendiri sepuluh subindikator, lalu hasilnya diverifikasi oleh verifikator. Targetnya paling rendah Level 2, yaitu skor kematangan minimal 40 dan tidak ada subindikator pada Level 1.[^7]
+
 ## Permasalahan dalam praktik
 
 ### Swakelola dan Penyedia di desa
@@ -96,5 +101,6 @@ Material dari Penyedia dengan pekerjaan oleh warga dibahas dalam [TJ-0072](../ta
 [^4]: Peraturan LKPP Nomor 12 Tahun 2019, Pasal 1 angka 5 ([Peraturan LKPP 12/2019, Pasal 1 angka 5](../kutipan/KUT-0987.md)).
 [^5]: Peraturan LKPP Nomor 12 Tahun 2019, Pasal 8 sampai dengan Pasal 11 ([Peraturan LKPP 12/2019, Pasal 8 Pasal 9 Pasal 10 ayat 1 4 Pasal 11 ayat 1 2 5](../kutipan/KUT-2088.md)).
 [^6]: Peraturan LKPP Nomor 12 Tahun 2019, Pasal 1 angka 13 ([Peraturan LKPP 12/2019, Pasal 1 angka 13](../kutipan/KUT-0995.md)).
+[^7]: Keputusan Kepala LKPP Nomor 35 Tahun 2026, diktum KETIGA huruf b dan Lampiran II angka 1 ([lihat peraturan](../regulasi/keputusan-kepala-lkpp-35-2026.md)); Lampiran II angka 2 sampai dengan angka 4 ([Keputusan Kepala LKPP 35/2026, Lampiran II angka 2 3 4](../kutipan/KUT-3114.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

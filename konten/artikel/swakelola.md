@@ -4,7 +4,7 @@ id: ART-0016
 kategori:
 - Swakelola
 tanggal_acuan: '2026-11-25'
-tanggal_reviu: '2026-11-25'
+tanggal_reviu: '2026-12-25'
 ---
 
 > [!infobox] Swakelola
@@ -39,6 +39,7 @@ Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan 
 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah, sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([Perpres 16/2018](../regulasi/perpres-16-2018.md), [Perpres 46/2025](../regulasi/perpres-46-2025.md)): Pasal 1 angka 17 dan angka 23, Pasal 3 ayat (3), Pasal 18 ayat (6), Pasal 24 ayat (1), dan Pasal 47.
 - Peraturan LKPP Nomor 3 Tahun 2021 tentang Pedoman Swakelola ([lihat peraturan](../regulasi/peraturan-lkpp-3-2021.md)): Pasal 3, Pasal 4, Pasal 6, dan Lampiran.
+- Peraturan LKPP Nomor 2 Tahun 2021 tentang Pedoman Penyelenggaraan Sayembara/Kontes ([lihat peraturan](../regulasi/peraturan-lkpp-2-2021.md)): Pasal 6, Pasal 7, Pasal 11, dan Pasal 12.
 
 ## Riwayat pengaturan
 
@@ -79,6 +80,12 @@ Biaya Swakelola dihitung berdasarkan komponen biaya pelaksanaan Swakelola.[^17] 
 Pada Swakelola tipe I, Pengadaan Barang/Jasa melalui Penyedia yang dibutuhkan dilaksanakan sesuai Peraturan Presiden.[^15] Pada Swakelola tipe II, III, dan IV, nilai pekerjaan dalam Kontrak sudah termasuk kebutuhan Barang/jasa yang diperoleh melalui Penyedia.[^10] Swakelola tipe I, tipe II, dan tipe III dapat dilakukan melalui E-purchasing.[^11]
 
 Material/bahan/alat yang dibutuhkan dalam Swakelola wajib berupa Produk Dalam Negeri dan/atau produk usaha mikro dan usaha kecil serta koperasi dari hasil produksi dalam negeri, dan dibeli dengan metode E-purchasing.[^19] Pada Swakelola tipe III dan tipe IV, pembelian itu dilaksanakan dengan mempertimbangkan kesiapan pelaksanaan Swakelola dan paling lambat 1 (satu) tahun setelah Peraturan Presiden Nomor 46 Tahun 2025 mulai berlaku.[^11]
+
+### Sayembara dan Kontes
+
+Sayembara/Kontes dapat dilaksanakan melalui Swakelola tipe I, dengan panitia yang ditetapkan PA/KPA, atau tipe III, dengan panitia yang ditetapkan pimpinan Ormas. Ormas penyelenggaranya berupa perkumpulan/asosiasi profesi yang memiliki tata cara penyelenggaraan Sayembara/Kontes. Tim Juri beranggotakan minimal 3 orang dan menetapkan pemenang.[^20]
+
+Hadiah uang yang dibayarkan langsung ke rekening pemenang didasarkan pada Kontrak Sayembara/Kontes, sedangkan hadiah uang tunai atau barang didasarkan pada berita acara serah terima. Pajak hadiah ditanggung pemenang.[^21]
 
 ## Permasalahan dalam praktik
 
@@ -133,5 +140,7 @@ Kewajiban penetapan Penyelenggara Swakelola dibahas dalam [TJ-0434](../tanya-jaw
 [^17]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 24 ayat (1) ([Perpres 16/2018, Pasal 24 ayat 1](../kutipan/KUT-0024.md)).
 [^18]: Peraturan LKPP Nomor 3 Tahun 2021, Lampiran angka 3, Pelaksanaan huruf f ([Peraturan LKPP 3/2021, Lampiran angka 3 Pelaksanaan huruf b c f](../kutipan/KUT-0200.md)).
 [^19]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 47 ayat (7) dan ayat (8) ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 47 ayat 1 huruf c ayat 7 8](../kutipan/KUT-0280.md)).
+[^20]: Peraturan LKPP Nomor 2 Tahun 2021, Pasal 6 ayat (1) sampai dengan ayat (3) dan Pasal 7 ([Peraturan LKPP 2/2021, Pasal 6 ayat 1 sampai ayat 3 dan Pasal 7](../kutipan/KUT-3048.md)).
+[^21]: Peraturan LKPP Nomor 2 Tahun 2021, Pasal 11 ayat (3), ayat (4), ayat (7), dan ayat (8), dan Pasal 12 ([Peraturan LKPP 2/2021, Pasal 11 ayat 3 ayat 4 ayat 7 ayat 8 dan Pasal 12](../kutipan/KUT-3049.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

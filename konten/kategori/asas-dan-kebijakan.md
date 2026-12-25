@@ -9,6 +9,7 @@ title: 'Kategori: Asas dan Kebijakan'
 - [Jenis Pengadaan Barang/Jasa](../artikel/jenis-pengadaan-barang-jasa.md)
 - [Konflik Kepentingan dalam Pengadaan Barang/Jasa](../artikel/konflik-kepentingan-dalam-pengadaan-barang-jasa.md)
 - [Penelitian dalam Pengadaan Barang/Jasa](../artikel/penelitian-dalam-pengadaan-barang-jasa.md)
+- [Pengadaan Barang/Jasa oleh BUMN dan BUMD](../artikel/pengadaan-oleh-bumn-dan-bumd.md)
 - [Pengadaan Barang/Jasa pada BLU dan BLUD](../artikel/pengadaan-barang-jasa-pada-blu-dan-blud.md)
 - [Pengadaan Barang/Jasa yang Dikecualikan](../artikel/pengadaan-barang-jasa-yang-dikecualikan.md)
 - [Pengadaan Berkelanjutan](../artikel/pengadaan-berkelanjutan.md)

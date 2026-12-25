@@ -18,7 +18,16 @@ tanggal_cek: '2026-10-26'
 
 ## Riwayat perubahan
 
-Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+**Mencabut:**
+
+- [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 8 Tahun 2018 tentang Pedoman Swakelola](../regulasi/peraturan-lkpp-8-2018.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2018-06-08** · Mencabut · [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 8 Tahun 2018 tentang Pedoman Swakelola](../regulasi/peraturan-lkpp-8-2018.md)
+- **2021-05-06** · Peraturan ini · Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2021 tentang Pedoman Swakelola
 
 ## Kutipan pasal
 

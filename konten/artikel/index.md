@@ -88,6 +88,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 - [Pengadaan Barang/Jasa dalam rangka Percepatan Pembangunan di Papua](./pengadaan-barang-jasa-dalam-rangka-percepatan-pembangunan-di-papua.md)
 - [Pengadaan Barang/Jasa Desa](./pengadaan-barang-jasa-desa.md)
 - [Pengadaan Barang/Jasa Internasional dan Dana Pinjaman atau Hibah Luar Negeri](./pengadaan-barang-jasa-internasional.md)
+- [Pengadaan Barang/Jasa oleh BUMN dan BUMD](./pengadaan-oleh-bumn-dan-bumd.md)
 - [Pengadaan Barang/Jasa pada BLU dan BLUD](./pengadaan-barang-jasa-pada-blu-dan-blud.md)
 - [Pengadaan Barang/Jasa yang Dikecualikan](./pengadaan-barang-jasa-yang-dikecualikan.md)
 - [Pengadaan Berkelanjutan](./pengadaan-berkelanjutan.md)

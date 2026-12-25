@@ -18,7 +18,16 @@ tanggal_cek: '2026-12-03'
 
 ## Riwayat perubahan
 
-Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+**Mencabut:**
+
+- [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 07/PRT/M/2019 tentang Standar dan Pedoman Pengadaan Jasa Konstruksi melalui Penyedia](../regulasi/permen-pupr-7-2019.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2019-03-25** · Mencabut · [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 07/PRT/M/2019 tentang Standar dan Pedoman Pengadaan Jasa Konstruksi melalui Penyedia](../regulasi/permen-pupr-7-2019.md)
+- **2020-05-18** · Peraturan ini · Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 14 Tahun 2020 tentang Standar dan Pedoman Pengadaan Jasa Konstruksi melalui Penyedia
 
 ## Kutipan pasal
 

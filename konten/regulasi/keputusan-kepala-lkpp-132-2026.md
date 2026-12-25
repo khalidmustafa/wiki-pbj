@@ -24,3 +24,4 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 ## Kutipan pasal
 
 - [Diktum KESATU KEDUA](../kutipan/KUT-2636.md)
+- [Lampiran I angka V huruf A](../kutipan/KUT-3068.md)

@@ -38,3 +38,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 - **2010-08-06** · Peraturan ini · Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah
 - **2012-08-01** · Diubah dengan · [Peraturan Presiden Nomor 70 Tahun 2012 tentang Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-70-2012.md)
 - **2018-03-22** · Dicabut dengan · [Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-16-2018.md)
+
+## Kutipan pasal
+
+- [Pasal 1 angka 23](../kutipan/KUT-3070.md)

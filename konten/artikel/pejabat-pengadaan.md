@@ -5,7 +5,7 @@ kategori:
 - Pelaku PBJ
 - Pemilihan Penyedia
 tanggal_acuan: '2026-11-24'
-tanggal_reviu: '2026-11-24'
+tanggal_reviu: '2026-12-25'
 ---
 
 > [!infobox] Pejabat Pengadaan
@@ -37,6 +37,7 @@ Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah, sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([Perpres 16/2018](../regulasi/perpres-16-2018.md), [Perpres 46/2025](../regulasi/perpres-46-2025.md)): Pasal 1 angka 13, Pasal 7 ayat (2), Pasal 9 ayat (1) huruf h, Pasal 12, Pasal 38, Pasal 41, Pasal 74A, Pasal 74B, dan Pasal 82.
 - Peraturan LKPP Nomor 3 Tahun 2026 ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Lampiran I Bab I dan angka 5.3.3; Lampiran II angka 5.2 dan angka 5.3.3.
 - Peraturan LKPP Nomor 7 Tahun 2021 tentang Sumber Daya Manusia Pengadaan Barang/Jasa ([lihat peraturan](../regulasi/peraturan-lkpp-7-2021.md)): Lampiran I Bab IV.
+- Peraturan LKPP Nomor 15 Tahun 2018 tentang Pelaku Pengadaan Barang/Jasa ([lihat peraturan](../regulasi/peraturan-lkpp-15-2018.md)), sebagaimana telah diubah dengan Peraturan LKPP Nomor 19 Tahun 2019 ([lihat peraturan](../regulasi/peraturan-lkpp-19-2019.md)): Pasal 5 ayat (4) dan Pasal 8.
 
 ## Riwayat pengaturan
 
@@ -49,6 +50,10 @@ Peraturan Presiden Nomor 54 Tahun 2010 ([lihat peraturan](../regulasi/perpres-54
 PA menetapkan Pejabat Pengadaan.[^2] Pengelola Pengadaan Barang/Jasa dapat ditugaskan sebagai Pejabat Pengadaan.[^5] Kementerian, lembaga, dan pemerintah daerah memprioritaskan dan mengoptimalkan penugasan Pengelola Pengadaan Barang/Jasa sebagai Pokja Pemilihan/Pejabat Pengadaan.[^6] Peraturan LKPP Nomor 7 Tahun 2021 mengatur bahwa kepala UKPBJ berkoordinasi dengan PA/KPA, lalu menginformasikan rencana penugasan Pengelola PBJ sebagai Pejabat Pengadaan untuk ditetapkan oleh PA/KPA. Seorang Pengelola PBJ dapat ditugaskan sebagai Pejabat Pengadaan pada satu atau lebih satuan kerja/organisasi perangkat daerah.[^7]
 
 Bila Pengelola Pengadaan Barang/Jasa belum mencukupi atau belum ada, tugas Pejabat Pengadaan dilaksanakan oleh Aparatur Sipil Negara yang memiliki Sertifikat Kompetensi dan/atau sertifikat keahlian tingkat dasar/level-1 di bidang Pengadaan Barang/Jasa. Bila kementerian, lembaga, atau pemerintah daerah belum memiliki Pengelola Pengadaan Barang/Jasa sama sekali, tugas itu juga dapat dilaksanakan oleh Agen Pengadaan.[^8]
+
+### Syarat dan larangan perangkapan jabatan
+
+Selain kompetensi, Pejabat Pengadaan harus memiliki integritas dan disiplin serta menandatangani Pakta Integritas. Pengangkatan dan pemberhentiannya tidak terikat tahun anggaran. Pejabat Pengadaan tidak boleh merangkap sebagai Pejabat Penandatangan Surat Perintah Membayar (PPSPM) atau Bendahara,[^17] dan tidak boleh merangkap PPK untuk paket yang sama.[^18]
 
 ### Tugas
 
@@ -116,5 +121,7 @@ Pejabat Pengadaan yang memproses Pengadaan Langsung saat dinas luar kota dibahas
 [^14]: Peraturan LKPP Nomor 3 Tahun 2026, Lampiran I Bab I Pendahuluan ([Peraturan LKPP 3/2026, Lampiran I Bab I Pendahuluan tim teknis tim ahli tim pendukung](../kutipan/KUT-0347.md)).
 [^15]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 7 ayat (2) huruf d dan huruf e ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 7 ayat 2](../kutipan/KUT-0312.md)).
 [^16]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 82 ayat (1) dan ayat (2) ([Perpres 16/2018, Pasal 82 ayat 1 2](../kutipan/KUT-0073.md)).
+[^17]: Peraturan LKPP Nomor 15 Tahun 2018, Pasal 8 ayat (2) sampai dengan ayat (4) ([Peraturan LKPP 15/2018, Pasal 8 ayat 2 sampai ayat 4](../kutipan/KUT-3076.md)).
+[^18]: Peraturan LKPP Nomor 15 Tahun 2018 sebagaimana telah diubah dengan Peraturan LKPP Nomor 19 Tahun 2019, Pasal 5 ayat (4) huruf b ([Peraturan LKPP 19/2019, Pasal I angka 1 Pasal 5](../kutipan/KUT-3073.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-24. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

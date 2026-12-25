@@ -4,7 +4,7 @@ id: ART-0046
 kategori:
 - Pemilihan Penyedia
 tanggal_acuan: '2026-11-25'
-tanggal_reviu: '2026-11-25'
+tanggal_reviu: '2026-12-25'
 ---
 
 > [!infobox] Pengadaan Barang/Jasa Internasional dan Dana Pinjaman atau Hibah Luar Negeri
@@ -39,6 +39,7 @@ Kedua hal ini diatur dalam Bagian Kelima BAB VIII Pengadaan Khusus Peraturan Pre
 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/perpres-16-2018.md)), sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 1 angka 38, Pasal 63, Pasal 64, dan Pasal 91 ayat (1) huruf q.
 - Peraturan LKPP Nomor 3 Tahun 2026 ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Lampiran I angka 1.1 dan angka 3.1 huruf h; Lampiran II angka 1.1 dan angka 3.1 huruf h.
+- Peraturan LKPP Nomor 1 Tahun 2022 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Internasional ([lihat peraturan](../regulasi/peraturan-lkpp-1-2022.md)): Pasal 3, Pasal 4, dan Pasal 9.
 
 ## Riwayat
 
@@ -59,6 +60,10 @@ Sumber tabel: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah te
 
 Bila tidak ada Pelaku Usaha dalam negeri yang mampu dan memenuhi persyaratan, Pengadaan Barang/Jasa Internasional dilaksanakan untuk nilai kurang dari batas Pekerjaan Konstruksi, Barang/Jasa Lainnya, dan Jasa Konsultansi tersebut.[^3]
 
+### Rencana strategis pengadaan
+
+Menurut Peraturan LKPP Nomor 1 Tahun 2022, Pengadaan Barang/Jasa Internasional yang didanai APBN/APBD didahului kajian pengadaan. Menteri/kepala lembaga/kepala daerah menyusun dan menetapkan kajian itu sebagai rencana strategis pengadaan, yang antara lain memuat riset dan analisis pasar, strategi dan metode pemilihan, potensi produk dalam negeri dan pelaku usaha nasional, serta mitigasi risiko.[^8]
+
 ### Analisis pasar
 
 PPK melakukan analisis pasar sebelum dokumen persiapan pengadaan diserahkan kepada Pokja Pemilihan, lalu Pokja Pemilihan melakukan analisis pasar untuk mengetahui ketersediaan barang/jasa dan pelaku usaha dalam negeri yang mampu dan memenuhi persyaratan. Bila hasilnya menunjukkan tidak ada pelaku usaha dalam negeri yang mampu dan memenuhi persyaratan, Pokja Pemilihan mengusulkan dan meminta persetujuan kepada PPK untuk melaksanakan pengadaan melalui Pengadaan Barang/Jasa Internasional.[^5]
@@ -78,6 +83,8 @@ Pengadaan Barang/Jasa Internasional mencantumkan ketentuan mengenai alih teknolo
 Pengadaan untuk kegiatan yang didanai pinjaman luar negeri atau hibah luar negeri mengikuti Peraturan Presiden Nomor 16 Tahun 2018, kecuali diatur lain dalam perjanjian pinjaman luar negeri atau perjanjian hibah luar negeri, atau turunan perjanjian/dokumen lain yang berkaitan dengan perjanjian sebagai bagian dari persyaratan pinjaman atau hibah luar negeri, serta ketentuan asal (*country of origin*) Barang dan jasa.[^2]
 
 Proses pengadaan untuk kegiatan yang didanai pinjaman luar negeri dapat dilaksanakan sebelum disepakatinya perjanjian pinjaman luar negeri (*advance procurement*). Penyusunan perjanjian pinjaman atau hibah luar negeri dapat dikonsultasikan kepada LKPP.[^6]
+
+*Executing Agency* membuat kesepakatan tata cara pengadaan dengan pemberi pinjaman atau hibah pada saat negosiasi, berkoordinasi dengan kementerian yang membidangi keuangan, perencanaan pembangunan nasional, dan/atau LKPP. Kesepakatan itu dituangkan dalam perjanjian pinjaman atau hibah.[^9]
 
 ### Pengaturan lebih lanjut
 
@@ -103,5 +110,7 @@ Belum ada tanya jawab dalam basis pengetahuan ini yang membahas Pengadaan Barang
 [^5]: Peraturan LKPP Nomor 3 Tahun 2026, Lampiran I angka 1.1 dan angka 3.1 huruf h, serta Lampiran II angka 3.1 huruf h ([Peraturan LKPP 3/2026, Lampiran I angka 1.1 dan 3.1 huruf h Lampiran II angka 3.1 huruf h](../kutipan/KUT-2098.md)).
 [^6]: Peraturan Presiden Nomor 16 Tahun 2018, Pasal 64 ayat (2) dan ayat (3) ([Perpres 16/2018, Pasal 64 ayat 2 3](../kutipan/KUT-2097.md)).
 [^7]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 91 ayat (1) huruf q ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 91 ayat 1](../kutipan/KUT-2091.md)).
+[^8]: Peraturan LKPP Nomor 1 Tahun 2022, Pasal 3 dan Pasal 4 ayat (1) sampai dengan ayat (4) ([Peraturan LKPP 1/2022, Pasal 3 dan Pasal 4 ayat 1 sampai ayat 4](../kutipan/KUT-3046.md)).
+[^9]: Peraturan LKPP Nomor 1 Tahun 2022, Pasal 9 ([Peraturan LKPP 1/2022, Pasal 9](../kutipan/KUT-3047.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

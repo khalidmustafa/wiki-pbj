@@ -4,6 +4,7 @@ title: Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Le
   Mutu Sertifikasi Kompetensi Pengadaan Barang/Jasa Pemerintah
 aliases:
 - ./reg-0080
+- ./reg-0354
 status_hukum: Berlaku
 tanggal_cek: '2026-11-19'
 ---

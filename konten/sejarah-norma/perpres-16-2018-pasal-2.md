@@ -72,6 +72,10 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - Kontrak yang ditandatangani berdasarkan Perpres 16/2018 sebagaimana telah diubah dengan Perpres 12/2021 tetap berlaku sampai dengan berakhirnya Kontrak (Pasal II angka 1 huruf b Perpres 46/2025). [Bunyi lengkap](../kutipan/KUT-2821.md)
 - Pengadaan yang didanai pinjaman atau hibah luar negeri dengan perjanjian yang ditetapkan sebelum Perpres 46/2025 berlaku mengikuti ketentuan perjanjian itu (Pasal II angka 1 huruf c Perpres 46/2025). [Bunyi lengkap](../kutipan/KUT-2821.md)
 
+## Artikel terkait
+
+- [Pengadaan Barang/Jasa oleh BUMN dan BUMD](../artikel/pengadaan-oleh-bumn-dan-bumd.md)
+
 ## Tanya jawab terkait
 
 <details>

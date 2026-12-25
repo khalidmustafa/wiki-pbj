@@ -4,7 +4,7 @@ id: ART-0010
 kategori:
 - Pemilihan Penyedia
 tanggal_acuan: '2026-12-13'
-tanggal_reviu: '2026-12-13'
+tanggal_reviu: '2026-12-25'
 ---
 
 > [!infobox] Penunjukan Langsung
@@ -65,6 +65,10 @@ Kriteria keadaan tertentu meliputi:[^3]
 - barang/jasa yang setelah Tender ulang mengalami kegagalan;
 - pemilihan Penyedia untuk melanjutkan pekerjaan dalam hal terjadi pemutusan Kontrak; atau
 - permintaan berulang (*repeat order*) untuk Penyedia yang sama.
+
+### Arahan Presiden
+
+Untuk program prioritas pemerintah, bantuan pemerintah, dan/atau bantuan Presiden, arahan Presiden dituangkan dalam risalah rapat, memorandum, atau dokumen lainnya. Bila arahan itu tidak menyebut Penunjukan Langsung, menteri/kepala lembaga membuat dokumen tertulis, menyampaikannya kepada menteri bidang kesekretariatan negara untuk dikonfirmasi, dan menetapkan metodenya berdasarkan analisis.[^17]
 
 ### Keadaan tertentu untuk Jasa Konsultansi
 
@@ -141,5 +145,6 @@ Penunjukan langsung setelah Kontrak konstruksi diputus dan nasib kontrak konsult
 [^14]: Peraturan LKPP Nomor 3 Tahun 2026, Lampiran II angka 5.2.5 ([Peraturan LKPP 3/2026, Lampiran II angka 5.2.5](../kutipan/KUT-0290.md)).
 [^15]: Peraturan Presiden Nomor 21 Tahun 2026, Pasal 8 ([Perpres 21/2026, Pasal 8](../kutipan/KUT-2631.md)).
 [^16]: Peraturan Presiden Nomor 21 Tahun 2026, Pasal 1 ayat (3) dan ayat (4) ([Perpres 21/2026, Pasal 1 ayat 3 4](../kutipan/KUT-2630.md)).
+[^17]: Peraturan LKPP Nomor 2 Tahun 2025, Pasal 2 sampai Pasal 4 ([Peraturan LKPP 2/2025, Pasal 2 sampai Pasal 4](../kutipan/KUT-3039.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-13. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

@@ -18,7 +18,16 @@ tanggal_cek: '2026-11-19'
 
 ## Riwayat perubahan
 
-Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+**Mencabut:**
+
+- [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 13 Tahun 2018 tentang Pengadaan Barang/Jasa dalam Penanganan Keadaan Darurat](../regulasi/peraturan-lkpp-13-2018.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2018-06-08** · Mencabut · [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 13 Tahun 2018 tentang Pengadaan Barang/Jasa dalam Penanganan Keadaan Darurat](../regulasi/peraturan-lkpp-13-2018.md)
+- **2024-12-27** · Peraturan ini · Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 6 Tahun 2024 tentang Pengadaan Barang/Jasa dalam Penanganan Keadaan Darurat
 
 ## Kutipan pasal
 

@@ -4,7 +4,7 @@ id: ART-0101
 kategori:
 - E-purchasing dan Katalog
 tanggal_acuan: '2026-12-09'
-tanggal_reviu: '2026-12-09'
+tanggal_reviu: '2026-12-25'
 ---
 
 > [!infobox] Katalog Elektronik Sektoral
@@ -37,12 +37,33 @@ Katalog Elektronik Sektoral adalah pengelolaan Katalog Elektronik yang dilakukan
 
 - Peraturan Lembaga LKPP Nomor 2 Tahun 2026 tentang Katalog Elektronik dalam Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/peraturan-lkpp-2-2026.md)): Pasal 1 angka 11 dan 27, Pasal 4, Pasal 5 ayat (3) dan (4), Pasal 7, Pasal 12, dan Pasal 21 ayat (2).
 - Surat Edaran Kepala LKPP Nomor 6 Tahun 2026 ([lihat peraturan](../regulasi/surat-edaran-6-2026.md)): angka 6 huruf b.
+- Keputusan Deputi Bidang Transformasi Pengadaan Digital LKPP tentang penetapan kategori produk Katalog Elektronik Sektoral pada masing-masing Kementerian/Lembaga, sebagaimana dirinci dalam tabel di bawah.
 
 ## Ketentuan pokok
 
 ### Penetapan pengelola dan kategori produk
 
 Kepala LKPP berwenang menetapkan Kementerian/Lembaga untuk mengelola Katalog Elektronik Sektoral pada kategori produk yang berkaitan dengan tugas dan fungsi Kementerian/Lembaga tersebut. Deputi LKPP yang membidangi transformasi pengadaan digital menetapkan kategori produk yang dikelola Kementerian/Lembaga selaku pengelola Katalog Elektronik Sektoral.[^4]
+
+### Kementerian/Lembaga pengelola yang diketahui
+
+Kategori yang ditetapkan adalah kategori tingkat III, dan rinciannya diatur dalam Dokumen Penelaahan Kategori Produk yang ditetapkan Direktur Pasar Digital Pengadaan LKPP.[^9] Sampai 25 Desember 2026, penetapan kategori yang telah diperiksa adalah:
+
+| Kementerian/Lembaga | Contoh kategori yang dikelola | Dasar |
+|---|---|---|
+| Kementerian Pekerjaan Umum | Material dan peralatan konstruksi, jasa sewa peralatan, serta pekerjaan bidang Bina Marga, Cipta Karya, dan Sumber Daya Air | Keputusan Deputi II LKPP 15/2026 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-15-2026.md)) |
+| Kementerian Perumahan dan Kawasan Permukiman | Rumah susun, rumah tapak, dan jalan lingkungan untuk perumahan umum | Keputusan Deputi II LKPP 6/2026 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-6-2026.md)) |
+| Kementerian Perhubungan | Kendaraan keperluan khusus, bus, alat uji kendaraan, perlengkapan jalan, dan angkutan perintis | Keputusan Deputi II LKPP 8/2026 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-8-2026.md)) |
+| Kementerian Kesehatan | Obat, vaksin, alat kesehatan, alat penunjang, dan jasa bidang kesehatan | Keputusan Deputi II LKPP 11/2026 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-11-2026.md)) |
+| Kementerian ATR/BPN | Verifikasi buku tanah dan surat ukur elektronik, serta peta foto dengan pesawat udara nirawak | Keputusan Deputi II LKPP 14/2026 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-14-2026.md)) |
+| Badan Kepegawaian Negara | Kegiatan pendukung seleksi CASN | Keputusan Deputi II LKPP 5/2026 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-5-2026.md)) |
+| BMKG | Peralatan dan jasa meteorologi, klimatologi, dan geofisika | Keputusan Deputi II LKPP 3/2026 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-3-2026.md)) |
+| Kementerian Kehutanan | Daftar kategorinya tidak tersedia di JDIH LKPP | Keputusan Deputi II LKPP 13/2026 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-13-2026.md)) |
+| Kementerian Pertanian | Benih, pupuk, pestisida, alat dan mesin pertanian, ternak, pakan, obat hewan, dan pekerjaan cetak sawah | Keputusan Deputi II LKPP 11/2025 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-11-2025.md)) |
+| Kementerian Pendidikan Dasar dan Menengah | Alat permainan edukasi, furnitur dan peralatan pendidikan, serta buku teks dan nonteks | Keputusan Deputi II LKPP 4/2025 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-4-2025.md)) |
+| Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN | Mobil unit pelayanan KB | Keputusan Deputi II LKPP 9/2025 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-9-2025.md)) |
+
+Badan Pengawas Obat dan Makanan ([lihat peraturan](../regulasi/keputusan-kepala-lkpp-126-2025.md)) serta Kementerian Kelautan dan Perikanan ([lihat peraturan](../regulasi/keputusan-kepala-lkpp-290-2024.md)) juga telah ditetapkan sebagai pengelola, tetapi keputusan kategorinya tidak ditemukan di JDIH LKPP. Tabel ini belum tentu lengkap, karena hanya memuat keputusan yang tersedia di JDIH LKPP. Daftar kategori dapat berubah, jadi periksa Lampiran keputusan terbaru sebelum memakainya.
 
 ### Ruang lingkup pengelolaan
 
@@ -102,5 +123,6 @@ SE Kepala LKPP 6/2026 meminta Menteri/Kepala Lembaga selaku pengelola Katalog El
 [^6]: Peraturan Lembaga LKPP Nomor 2 Tahun 2026, Pasal 1 angka 27 ([Peraturan LKPP 2/2026, Pasal 1 angka 27](../kutipan/KUT-0950.md)).
 [^7]: Peraturan Lembaga LKPP Nomor 2 Tahun 2026, Pasal 12 ayat (2) sampai dengan ayat (4) ([Peraturan LKPP 2/2026, Pasal 12 ayat 1 6](../kutipan/KUT-0223.md)).
 [^8]: Surat Edaran Kepala LKPP Nomor 6 Tahun 2026, angka 6 huruf b ([Surat Edaran 6/2026, Angka 6 huruf a b](../kutipan/KUT-2475.md)).
+[^9]: Keputusan Deputi Bidang Transformasi Pengadaan Digital LKPP Nomor 15 Tahun 2026 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-15-2026.md)), Lampiran, Keterangan angka 1 dan angka 2 ([Keputusan Deputi LKPP 15/2026, Lampiran Keterangan](../kutipan/KUT-3078.md)). Rumusan yang setara ada pada keputusan untuk Kementerian/Lembaga lain.
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-09. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

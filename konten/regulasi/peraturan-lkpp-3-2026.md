@@ -257,6 +257,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 - [Lampiran II angka 1.1 paragraf afirmasi huruf a e](../kutipan/KUT-0081.md)
 - [Lampiran II angka 1.3 huruf b angka 3.8](../kutipan/KUT-0235.md)
 - [Lampiran II angka 2.1.2 huruf a angka 5](../kutipan/KUT-2769.md)
+- [Lampiran II angka 2.1.2 huruf b d dan paragraf konsultan perancang](../kutipan/KUT-3094.md)
 - [Lampiran II angka 2.1.2 paragraf akhir dan 2.1.3](../kutipan/KUT-0500.md)
 - [Lampiran II angka 2.2.2 2.2.3 dan 2.2.4 huruf f angka 1](../kutipan/KUT-0279.md)
 - [Lampiran II angka 2.2.2 paragraf 2 3](../kutipan/KUT-0421.md)

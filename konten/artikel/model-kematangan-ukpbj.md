@@ -4,7 +4,7 @@ id: ART-0053
 kategori:
 - Pelaku PBJ
 tanggal_acuan: '2026-11-25'
-tanggal_reviu: '2026-11-25'
+tanggal_reviu: '2026-12-25'
 ---
 
 > [!infobox] Model Kematangan UKPBJ
@@ -39,6 +39,7 @@ Peraturan LKPP Nomor 10 Tahun 2021 tentang Unit Kerja Pengadaan Barang/Jasa memu
 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/perpres-16-2018.md)), sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 75 ayat (6) sampai dengan ayat (8).
 - Peraturan LKPP Nomor 10 Tahun 2021 tentang Unit Kerja Pengadaan Barang/Jasa ([lihat peraturan](../regulasi/peraturan-lkpp-10-2021.md)): Pasal 1 angka 23 sampai dengan angka 26, Pasal 24 sampai dengan Pasal 35, dan Lampiran II.
+- Keputusan Kepala LKPP Nomor 74 Tahun 2026 tentang Penilaian Indeks Tata Kelola Pengadaan Sebagai Aspek Indikator Meso Dalam Indeks Reformasi Birokrasi Tahun 2026-2029 ([lihat peraturan](../regulasi/keputusan-kepala-lkpp-74-2026.md)): Lampiran.
 
 ## Ketentuan pokok
 
@@ -87,6 +88,10 @@ Kerja sama peningkatan kapabilitas dilakukan melalui skema pembinaan oleh UKPBJ 
 
 LKPP memberikan penghargaan kepada UKPBJ Pembina yang berhasil membina UKPBJ Binaannya hingga ditetapkan sebagai PKP-BJ, kepada UKPBJ Binaan yang berhasil ditetapkan sebagai PKP-BJ, dan kepada Mentor PKP-BJ atas keaktifannya dalam peningkatan kapabilitas UKPBJ.[^6]
 
+### Indeks Tata Kelola Pengadaan
+
+Tingkat Kematangan UKPBJ menjadi salah satu dari empat indikator Indeks Tata Kelola Pengadaan (ITKP) 2026-2029.[^7] Predikat ITKP berkisar dari AA (90-100) sampai D (di bawah 30).[^8] Indikator Pemanfaatan Sistem Pengadaan terdiri atas rencana pengadaan berbobot 10 dan realisasi pengadaan berbobot 20.[^9]
+
 ## Permasalahan dalam praktik
 
 Belum ada tanya jawab dalam basis pengetahuan ini yang membahas Model Kematangan UKPBJ.
@@ -104,5 +109,8 @@ Belum ada tanya jawab dalam basis pengetahuan ini yang membahas Model Kematangan
 [^4]: Peraturan LKPP Nomor 10 Tahun 2021, Pasal 25 ayat (1) sampai dengan ayat (4) dan Pasal 26 ayat (1), ayat (3), ayat (5), dan ayat (6) ([Peraturan LKPP 10/2021, Pasal 25 ayat 1 sampai dengan 4 dan Pasal 26 ayat 1 3 5 6](../kutipan/KUT-2126.md)).
 [^5]: Peraturan LKPP Nomor 10 Tahun 2021, Pasal 28 dan Pasal 29 ([Peraturan LKPP 10/2021, Pasal 28 dan Pasal 29](../kutipan/KUT-2127.md)).
 [^6]: Peraturan LKPP Nomor 10 Tahun 2021, Pasal 30 ayat (1), ayat (3), dan ayat (4) serta Pasal 35 ayat (1) ([Peraturan LKPP 10/2021, Pasal 30 ayat 1 3 4 dan Pasal 35 ayat 1](../kutipan/KUT-2128.md)).
+[^7]: Keputusan Kepala LKPP Nomor 74 Tahun 2026, Lampiran, Tabel Indikator Indeks Tata Kelola Pengadaan 2026-2029 ([lihat peraturan](../regulasi/keputusan-kepala-lkpp-74-2026.md)).
+[^8]: Keputusan Kepala LKPP Nomor 74 Tahun 2026, Lampiran, Tabel Predikat ([Keputusan Kepala LKPP 74/2026, Lampiran Tabel Predikat](../kutipan/KUT-3056.md)).
+[^9]: Keputusan Kepala LKPP Nomor 74 Tahun 2026, Lampiran, manual indikator huruf A butir 3 ([Keputusan Kepala LKPP 74/2026, Lampiran Manual Indikator huruf A butir 3 Gambaran Umum](../kutipan/KUT-3057.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

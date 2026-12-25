@@ -5,7 +5,7 @@ kategori:
 - Pelaku PBJ
 - Pemilihan Penyedia
 tanggal_acuan: '2026-11-24'
-tanggal_reviu: '2026-11-24'
+tanggal_reviu: '2026-12-25'
 ---
 
 > [!infobox] Kelompok Kerja Pemilihan
@@ -39,6 +39,7 @@ Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan 
 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah, sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([Perpres 16/2018](../regulasi/perpres-16-2018.md), [Perpres 46/2025](../regulasi/perpres-46-2025.md)): Pasal 1 angka 12, Pasal 9 ayat (1) huruf n, Pasal 13, Pasal 74A, dan Pasal 82.
 - Peraturan LKPP Nomor 3 Tahun 2026 tentang Pedoman Persiapan dan Pelaksanaan Pengadaan Barang/Jasa Pemerintah melalui Penyedia ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Pasal 1 angka 19 dan Lampiran I angka III dan angka 4.2.11.
+- Peraturan LKPP Nomor 15 Tahun 2018 tentang Pelaku Pengadaan Barang/Jasa ([lihat peraturan](../regulasi/peraturan-lkpp-15-2018.md)), sebagaimana telah diubah dengan Peraturan LKPP Nomor 19 Tahun 2019 ([lihat peraturan](../regulasi/peraturan-lkpp-19-2019.md)): Pasal 5 ayat (4) dan Pasal 9.
 
 ## Riwayat pengaturan
 
@@ -53,6 +54,10 @@ Pokja Pemilihan beranggotakan tiga orang. Berdasarkan pertimbangan kompleksitas 
 ### Penetapan
 
 Pejabat Pembuat Komitmen mengajukan permintaan pelaksanaan pemilihan Penyedia kepada UKPBJ dengan menyampaikan dokumen persiapan pengadaan melalui sistem pengadaan secara elektronik.[^6] Setelah dokumen itu diterima dan dinyatakan lengkap, kepala UKPBJ menetapkan Pokja Pemilihan untuk melakukan persiapan pemilihan Penyedia.[^7]
+
+### Syarat dan larangan perangkapan jabatan
+
+Selain kompetensi, anggota Pokja Pemilihan harus memiliki integritas dan disiplin, menandatangani Pakta Integritas, dan dapat bekerja sama dalam tim. Pokja Pemilihan ditetapkan dan melaksanakan tugas untuk setiap paket pengadaan. Anggotanya tidak boleh merangkap sebagai Pejabat Penandatangan Surat Perintah Membayar (PPSPM) atau Bendahara,[^11] dan tidak boleh merangkap PPK untuk paket yang sama.[^12]
 
 ### Tugas
 
@@ -107,5 +112,7 @@ Pengelola Pengadaan Barang/Jasa dapat ditugaskan sebagai Pejabat Pengadaan dan/a
 [^8]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 9 ayat (1) huruf n ([Perpres 16/2018, Pasal 9 ayat 1 huruf n](../kutipan/KUT-0211.md)).
 [^9]: Peraturan LKPP Nomor 3 Tahun 2026, Lampiran I angka 4.2.11 huruf e dan huruf g ([Peraturan LKPP 3/2026, Lampiran I 4.2.11 huruf a d e g](../kutipan/KUT-0213.md)).
 [^10]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 82 ayat (1) dan ayat (2) ([Perpres 16/2018, Pasal 82 ayat 1 2](../kutipan/KUT-0073.md)).
+[^11]: Peraturan LKPP Nomor 15 Tahun 2018, Pasal 9 ayat (2) sampai dengan ayat (4) ([Peraturan LKPP 15/2018, Pasal 9 ayat 2 sampai ayat 4](../kutipan/KUT-3077.md)).
+[^12]: Peraturan LKPP Nomor 15 Tahun 2018 sebagaimana telah diubah dengan Peraturan LKPP Nomor 19 Tahun 2019, Pasal 5 ayat (4) huruf b ([Peraturan LKPP 19/2019, Pasal I angka 1 Pasal 5](../kutipan/KUT-3073.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-24. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

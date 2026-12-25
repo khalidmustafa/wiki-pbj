@@ -4,7 +4,7 @@ id: ART-0039
 kategori:
 - Sanksi dan Pengawasan
 tanggal_acuan: '2026-11-25'
-tanggal_reviu: '2026-11-25'
+tanggal_reviu: '2026-12-25'
 ---
 
 > [!infobox] Pengawasan dan Pengaduan Pengadaan Barang/Jasa
@@ -38,6 +38,7 @@ Aparat Pengawas Intern Pemerintah (APIP) adalah aparat yang melakukan pengawasan
 ## Dasar hukum
 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/perpres-16-2018.md)), sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 1 angka 22, Pasal 76, Pasal 76A, dan Pasal 77.
+- Peraturan LKPP Nomor 6 Tahun 2022 tentang Sistem Pengaduan Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/peraturan-lkpp-6-2022.md)): Pasal 3, Pasal 5, Pasal 6, Pasal 7, dan Pasal 18.
 
 ## Riwayat pengaturan
 
@@ -74,6 +75,14 @@ Ketentuan pengaduan oleh masyarakat:[^2][^4][^5]
 4. APIP menindaklanjuti pengaduan sesuai kewenangannya dan melaporkan hasilnya kepada menteri/kepala lembaga/kepala daerah.
 5. Menteri/kepala lembaga/kepala daerah melaporkan kepada instansi yang berwenang bila diyakini ada indikasi korupsi, kolusi, dan/atau nepotisme yang merugikan keuangan negara.
 6. Menteri/kepala lembaga/kepala daerah memfasilitasi masyarakat dalam melakukan pengawasan terhadap pelaksanaan Pengadaan Barang/Jasa, dan LKPP mengembangkan sistem pengaduan Pengadaan Barang/Jasa.
+
+### Sistem pengaduan LKPP
+
+Peraturan LKPP Nomor 6 Tahun 2022 menyediakan dua saluran elektronik. E-Pengaduan dipakai masyarakat, kelompok masyarakat, pelaku usaha, instansi, dan badan hukum, sedangkan Whistleblowing System dipakai *whistleblower*.[^8]
+
+Verifikator menyaring pengaduan, lalu Penelaah menganalisisnya dan menyampaikan resume kepada pimpinan APIP. Pimpinan APIP menugaskan audit atau klarifikasi untuk pelanggaran administrasi, menyampaikan rekomendasi kepada KPPU untuk persaingan usaha tidak sehat, atau kepada instansi penegak hukum untuk indikasi tindak pidana.[^9]
+
+Identitas Pengadu dirahasiakan dan Pengadu dilindungi dari tindakan administratif kepegawaian. Teradu diperlakukan sebagai pihak yang tidak bersalah sampai ada pembuktian.[^10]
 
 ### Hubungan dengan sanksi
 
@@ -113,5 +122,8 @@ Pembatalan SPPBJ atas rekomendasi Inspektorat dibahas dalam [TJ-0200](../tanya-j
 [^5]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 76A dan Pasal 77 ayat (6) dan ayat (7) ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 76A Pasal 77 ayat 6 7](../kutipan/KUT-2085.md)).
 [^6]: Peraturan Presiden Nomor 16 Tahun 2018, Pasal 76 ayat (4) sampai dengan ayat (6) ([Perpres 16/2018, Pasal 76 ayat 4 5 6](../kutipan/KUT-2084.md)).
 [^7]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 81 ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 78 ayat 1 huruf c e ayat 3 huruf b c g i Pasal 80 ayat 4 5 dan Pasal 81](../kutipan/KUT-2061.md)).
+[^8]: Peraturan LKPP Nomor 6 Tahun 2022, Pasal 3 ayat (1) sampai dengan ayat (4) dan Pasal 5 ([Peraturan LKPP 6/2022, Pasal 3 ayat 1 sampai ayat 4 dan Pasal 5](../kutipan/KUT-3050.md)).
+[^9]: Peraturan LKPP Nomor 6 Tahun 2022, Pasal 6 dan Pasal 7 ([Peraturan LKPP 6/2022, Pasal 6 dan Pasal 7](../kutipan/KUT-3051.md)).
+[^10]: Peraturan LKPP Nomor 6 Tahun 2022, Pasal 18 ayat (1) sampai dengan ayat (3) ([Peraturan LKPP 6/2022, Pasal 18 ayat 1 sampai ayat 3](../kutipan/KUT-3052.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

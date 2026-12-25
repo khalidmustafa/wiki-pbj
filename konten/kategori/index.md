@@ -2,7 +2,7 @@
 title: Kategori
 ---
 
-- [Asas dan Kebijakan](./asas-dan-kebijakan.md) (10 artikel, 124 tanya jawab)
+- [Asas dan Kebijakan](./asas-dan-kebijakan.md) (11 artikel, 124 tanya jawab)
 - [Pelaku PBJ](./pelaku-pbj.md) (17 artikel, 243 tanya jawab)
 - [Perencanaan](./perencanaan.md) (4 artikel, 140 tanya jawab)
 - [Persiapan Pengadaan](./persiapan-pengadaan.md) (5 artikel, 166 tanya jawab)

@@ -4,7 +4,7 @@ id: ART-0048
 kategori:
 - Pelaku PBJ
 tanggal_acuan: '2026-11-25'
-tanggal_reviu: '2026-11-25'
+tanggal_reviu: '2026-12-26'
 ---
 
 > [!infobox] Sumber Daya Manusia Pengadaan Barang/Jasa
@@ -45,6 +45,7 @@ Peraturan LKPP Nomor 7 Tahun 2021 mendefinisikan Jabatan Fungsional Pengelola Pe
 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 1 angka 18 sampai dengan angka 18d, Pasal 74, Pasal 74A, Pasal 74B, dan Pasal 91 ayat (1) huruf t.
 - Peraturan LKPP Nomor 7 Tahun 2021 tentang Sumber Daya Manusia Pengadaan Barang/Jasa ([lihat peraturan](../regulasi/peraturan-lkpp-7-2021.md)): Pasal 1 angka 9.
+- Keputusan Kepala LKPP Nomor 142 Tahun 2026 tentang Perubahan atas Keputusan Kepala LKPP Nomor 201 Tahun 2024 ([lihat peraturan](../regulasi/keputusan-kepala-lkpp-142-2026.md)): Lampiran Bab II huruf A dan huruf C.
 
 ## Ketentuan pokok
 
@@ -81,6 +82,10 @@ Sumber tabel: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah te
 
 Kementerian/Lembaga yang pengelolaan pengadaannya dilakukan oleh Personel Lainnya menyusun rencana aksi pemenuhan Personel Lainnya. Pasal 74B ayat (3b) mengatur pelaksanaan tugas Pokja Pemilihan dan Pejabat Pengadaan bila jumlah Personel Lainnya yang memiliki Sertifikat Kompetensi belum mencukupi.[^9]
 
+### Lembaga penyelenggara pelatihan
+
+Pelatihan Pengadaan Barang/Jasa Pemerintah diselenggarakan oleh Pusat Pelatihan SDM PBJ LKPP dan lembaga penyelenggara pelatihan yang akreditasinya ditetapkan Kepala LKPP (LPPBJ). Lembaga nonpemerintah dan organisasi kemasyarakatan di bidang pengadaan dapat ditetapkan sebagai LPPBJ bila memenuhi persyaratan. LPPBJ dengan Akreditasi A menyelenggarakan pelatihan kompetensi level-1 sampai dengan level-4, dan Akreditasi B level-1 sampai dengan level-3, di seluruh wilayah Indonesia.[^11]
+
 ### Penghargaan dan pengaturan lebih lanjut
 
 Sumber daya pengelola fungsi Pengadaan Barang/Jasa diberikan penghargaan dan pengakuan sesuai dengan ketentuan peraturan perundang-undangan.[^8] Ketentuan lebih lanjut mengenai Sumber Daya Manusia Pengadaan Barang/Jasa ditetapkan dengan Peraturan Kepala Lembaga.[^10]
@@ -116,5 +121,6 @@ Kewajiban sertifikat kompetensi bagi PPK dan kecukupan sertifikat PBJ level-1 di
 [^8]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 74A ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 74A](../kutipan/KUT-2103.md)).
 [^9]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 74B ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 74B](../kutipan/KUT-2104.md)).
 [^10]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 91 ayat (1) huruf t ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 91 ayat 1](../kutipan/KUT-2091.md)).
+[^11]: Keputusan Kepala LKPP Nomor 142 Tahun 2026, Lampiran Bab II huruf A dan huruf C angka 4 dan angka 5 ([Keputusan Kepala LKPP 142/2026, Lampiran Bab II huruf A dan huruf C angka 4 5](../kutipan/KUT-3111.md)); penetapan akreditasi pada Gambar 3.2 ([lihat peraturan](../regulasi/keputusan-kepala-lkpp-142-2026.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

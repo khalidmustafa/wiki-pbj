@@ -526,6 +526,7 @@ Istilah dan singkatan pengadaan barang/jasa pemerintah beserta definisinya menur
 - [Pelayanan terpadu satu pintu](./pelayanan-terpadu-satu-pintu.md)
 - [Peleburan](./peleburan.md)
 - [Pelelangan](./pelelangan.md)
+- [Pelelangan Umum](./pelelangan-umum.md)
 - [Pelepasan Hak](./pelepasan-hak.md)
 - [Pelestarian](./pelestarian.md)
 - [Pemagangan](./pemagangan.md)

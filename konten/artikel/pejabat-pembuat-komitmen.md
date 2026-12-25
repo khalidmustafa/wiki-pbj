@@ -5,7 +5,7 @@ kategori:
 - Pelaku PBJ
 - Kontrak
 tanggal_acuan: '2026-11-24'
-tanggal_reviu: '2026-11-24'
+tanggal_reviu: '2026-12-25'
 ---
 
 > [!infobox] Pejabat Pembuat Komitmen
@@ -40,6 +40,7 @@ Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah, sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([Perpres 16/2018](../regulasi/perpres-16-2018.md), [Perpres 46/2025](../regulasi/perpres-46-2025.md)): Pasal 1 angka 10 dan angka 18d, Pasal 9 ayat (1), Pasal 10, Pasal 11, Pasal 74A ayat (3), dan Pasal 82.
 - Peraturan LKPP Nomor 3 Tahun 2026 tentang Pedoman Persiapan dan Pelaksanaan Pengadaan Barang/Jasa Pemerintah melalui Penyedia ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Lampiran I angka I, angka 2.1, angka III, dan angka 6.1.
 - Untuk satuan kerja pengelola APBN: Peraturan Menteri Keuangan Nomor 62 Tahun 2023 tentang Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan, sebagaimana telah diubah terakhir dengan Peraturan Menteri Keuangan Nomor 41 Tahun 2026 ([PMK 62/2023](../regulasi/pmk-62-2023.md), [PMK 41/2026](../regulasi/pmk-41-2026.md)): Pasal 187 dan Pasal 191.
+- Peraturan LKPP Nomor 15 Tahun 2018 tentang Pelaku Pengadaan Barang/Jasa ([lihat peraturan](../regulasi/peraturan-lkpp-15-2018.md)), sebagaimana telah diubah dengan Peraturan LKPP Nomor 19 Tahun 2019 ([lihat peraturan](../regulasi/peraturan-lkpp-19-2019.md)): Pasal 5 dan Pasal 6.
 
 ## Riwayat pengaturan
 
@@ -79,6 +80,14 @@ Selain tugas itu, PPK melaksanakan tugas pelimpahan kewenangan dari PA/KPA, yait
 ### Peran dalam tahapan pengadaan
 
 Dalam persiapan pengadaan, PPK mereviu spesifikasi teknis/kerangka acuan kerja berdasarkan data/informasi pasar terkini, lalu menetapkannya setelah disetujui PA/KPA.[^9] Setelah pemilihan, PPK mereviu berita acara hasil pemilihan dari Pokja Pemilihan/Pejabat Pengadaan, lalu memutuskan untuk menerima atau menolak hasil pemilihan Penyedia itu.[^10]
+
+### Persyaratan
+
+Persyaratan untuk ditetapkan sebagai PPK adalah memiliki integritas dan disiplin, menandatangani Pakta Integritas, memiliki sertifikat kompetensi di bidang Pengadaan Barang/Jasa, dan berpendidikan paling rendah Sarjana Strata Satu (S1) atau setara. Bila syarat S1 tidak dapat terpenuhi, syarat itu dapat diganti dengan golongan ruang paling rendah III/a atau yang disetarakan.[^21] Sertifikat kompetensinya mengikuti tipologi PPK.[^11]
+
+### Larangan perangkapan jabatan
+
+PPK tidak boleh dirangkap oleh Pejabat Penandatangan Surat Perintah Membayar (PPSPM) atau Bendahara. Untuk paket yang sama, PPK juga tidak boleh dirangkap oleh Pejabat Pengadaan atau Pokja Pemilihan.[^22]
 
 ### Kompetensi
 
@@ -149,5 +158,7 @@ PMK 62/2023 mengatur penetapan PPK untuk satu DIPA.[^18] Penetapan satu pejabat 
 [^18]: Peraturan Menteri Keuangan Nomor 62 Tahun 2023 sebagaimana telah diubah terakhir dengan Peraturan Menteri Keuangan Nomor 41 Tahun 2026, Pasal 187 ([PMK 41/2026, Pasal I angka 31 Pasal 187](../kutipan/KUT-0594.md)).
 [^19]: Peraturan Menteri Keuangan Nomor 62 Tahun 2023, Pasal 191 ([PMK 62/2023, Pasal 191](../kutipan/KUT-0595.md)).
 [^20]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 82 ayat (1) dan ayat (2) ([Perpres 16/2018, Pasal 82 ayat 1 2](../kutipan/KUT-0073.md)).
+[^21]: Peraturan LKPP Nomor 15 Tahun 2018 sebagaimana telah diubah dengan Peraturan LKPP Nomor 19 Tahun 2019, Pasal 6 ayat (1) dan ayat (4) ([Peraturan LKPP 19/2019, Pasal I angka 2 Pasal 6](../kutipan/KUT-3074.md)).
+[^22]: Peraturan LKPP Nomor 15 Tahun 2018 sebagaimana telah diubah dengan Peraturan LKPP Nomor 19 Tahun 2019, Pasal 5 ayat (4) ([Peraturan LKPP 19/2019, Pasal I angka 1 Pasal 5](../kutipan/KUT-3073.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-24. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

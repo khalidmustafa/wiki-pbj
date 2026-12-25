@@ -36,3 +36,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 - **2000-02-21** · Mencabut · [Keputusan Presiden Nomor 18 Tahun 2000 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Instansi Pemerintah](../regulasi/keppres-18-2000.md)
 - **2003-11-03** · Peraturan ini · Keputusan Presiden Nomor 80 Tahun 2003 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah
 - **2010-08-06** · Dicabut dengan · [Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-54-2010.md)
+
+## Kutipan pasal
+
+- [Pasal 17 ayat 2](../kutipan/KUT-3069.md)

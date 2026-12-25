@@ -503,7 +503,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Artikel terkait
 
 <details>
-<summary>Tampilkan 36 tautan</summary>
+<summary>Tampilkan 37 tautan</summary>
 
 - [Agen Pengadaan](../artikel/agen-pengadaan.md)
 - [Dokumen Pemilihan dan Pemberian Penjelasan](../artikel/dokumen-pemilihan-dan-pemberian-penjelasan.md)
@@ -523,6 +523,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Pemaketan dan Konsolidasi Pengadaan Barang/Jasa](../artikel/pemaketan-dan-konsolidasi-pengadaan-barang-jasa.md)
 - [Penelitian dalam Pengadaan Barang/Jasa](../artikel/penelitian-dalam-pengadaan-barang-jasa.md)
 - [Pengadaan Barang/Jasa Internasional dan Dana Pinjaman atau Hibah Luar Negeri](../artikel/pengadaan-barang-jasa-internasional.md)
+- [Pengadaan Barang/Jasa oleh BUMN dan BUMD](../artikel/pengadaan-oleh-bumn-dan-bumd.md)
 - [Pengadaan Berkelanjutan](../artikel/pengadaan-berkelanjutan.md)
 - [Pengadaan Langsung](../artikel/pengadaan-langsung.md)
 - [Pengawasan dan Pengaduan Pengadaan Barang/Jasa](../artikel/pengawasan-dan-pengaduan-pengadaan.md)
