@@ -26,3 +26,5 @@ Artikel bersandar pada tiga jenis halaman sumber:
 ## Tentang wiki ini
 
 Wiki ini bukan sumber hukum. Baca [Penafian](./penafian). Tulisan karya KMP dilisensikan [CC BY 4.0](./lisensi). Menemukan kekeliruan? [Usulkan perbaikan](./usulkan-perbaikan).
+
+Ingin belajar langsung dengan praktisi? KMP menyelenggarakan [bimtek pengadaan barang/jasa](https://kmp.co.id/bimtek-pengadaan-barang-jasa/).
