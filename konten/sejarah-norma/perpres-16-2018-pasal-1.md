@@ -503,7 +503,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Artikel terkait
 
 <details>
-<summary>Tampilkan 37 tautan</summary>
+<summary>Tampilkan 38 tautan</summary>
 
 - [Agen Pengadaan](../artikel/agen-pengadaan.md)
 - [Dokumen Pemilihan dan Pemberian Penjelasan](../artikel/dokumen-pemilihan-dan-pemberian-penjelasan.md)
@@ -532,6 +532,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Penunjukan Langsung](../artikel/penunjukan-langsung.md)
 - [Penyedia Barang/Jasa Pemerintah](../artikel/penyedia-barang-jasa-pemerintah.md)
 - [Penyedia Perseorangan dan Perseroan Perorangan](../artikel/penyedia-perseorangan-dan-perseroan-perorangan.md)
+- [Peran APIP dalam Pengadaan Barang/Jasa](../artikel/peran-apip-dalam-pengadaan.md)
 - [Peran Usaha Mikro, Usaha Kecil, dan Koperasi](../artikel/peran-usaha-mikro-usaha-kecil-dan-koperasi.md)
 - [Rencana Umum Pengadaan](../artikel/rencana-umum-pengadaan.md)
 - [Seleksi](../artikel/seleksi.md)

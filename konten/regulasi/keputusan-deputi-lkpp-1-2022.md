@@ -5,6 +5,7 @@ title: Keputusan Deputi Bidang Pengembangan Strategi dan Kebijakan Lembaga Kebij
   Sistem Verifikasi Legalitas dan Kelestarian
 aliases:
 - ./reg-0406
+- ./reg-0573
 status_hukum: Berlaku
 tanggal_cek: '2026-12-25'
 ---

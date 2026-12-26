@@ -20,6 +20,7 @@ tanggal_cek: '2026-11-25'
 
 **Mencabut:**
 
+- [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 5 Tahun 2019 tentang Model Pengukuran Tingkat Kematangan Unit Kerja Pengadaan Barang/Jasa](../regulasi/peraturan-lkpp-5-2019.md)
 - [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 14 Tahun 2018 tentang Unit Kerja Pengadaan Barang/Jasa](../regulasi/peraturan-lkpp-14-2018.md)
 
 ## Linimasa peraturan terkait
@@ -27,6 +28,7 @@ tanggal_cek: '2026-11-25'
 Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
 
 - **2018-06-08** · Mencabut · [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 14 Tahun 2018 tentang Unit Kerja Pengadaan Barang/Jasa](../regulasi/peraturan-lkpp-14-2018.md)
+- **2019-09-10** · Mencabut · [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 5 Tahun 2019 tentang Model Pengukuran Tingkat Kematangan Unit Kerja Pengadaan Barang/Jasa](../regulasi/peraturan-lkpp-5-2019.md)
 - **2021-05-18** · Peraturan ini · Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 10 Tahun 2021 tentang Unit Kerja Pengadaan Barang/Jasa
 
 ## Kutipan pasal

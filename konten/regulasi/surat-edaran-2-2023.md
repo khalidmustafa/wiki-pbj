@@ -4,6 +4,7 @@ title: Surat Edaran Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia
   Kompetensi Pengadaan Barang/Jasa Pemerintah bagi Personel Lainnya
 aliases:
 - ./reg-0198
+- ./reg-0536
 status_hukum: Berlaku
 tanggal_cek: '2026-12-09'
 ---
@@ -24,3 +25,4 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 ## Kutipan pasal
 
 - [angka 5 huruf a c](../kutipan/KUT-0695.md)
+- [huruf E angka 3](../kutipan/KUT-3168.md)

@@ -4,7 +4,7 @@ id: ART-0047
 kategori:
 - Asas dan Kebijakan
 tanggal_acuan: '2026-11-25'
-tanggal_reviu: '2026-12-25'
+tanggal_reviu: '2026-12-26'
 ---
 
 > [!infobox] Sistem Pengadaan Secara Elektronik
@@ -41,6 +41,7 @@ Peraturan Presiden Nomor 16 Tahun 2018 menyatakan bahwa penyelenggaraan Pengadaa
 - Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 1 angka 20 dan angka 21, Pasal 70 sampai dengan Pasal 73, dan Pasal 75 ayat (2) dan ayat (4).
 - Peraturan LKPP Nomor 3 Tahun 2026 ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Pasal 3.
 - Keputusan Deputi Bidang Transformasi Pengadaan Digital LKPP Nomor 21 Tahun 2025 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-21-2025.md)): Lampiran I dan Lampiran II.
+- Keputusan Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem Informasi LKPP Nomor 26 Tahun 2022 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-26-2022.md)) dan Nomor 152 Tahun 2022 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-152-2022.md)): Lampiran.
 
 ## Ketentuan pokok
 
@@ -69,6 +70,8 @@ Pengadaan Barang/Jasa secara elektronik dilaksanakan dengan memanfaatkan Lokapas
 Kementerian/Lembaga/Pemerintah Daerah menyelenggarakan fungsi Layanan Pengadaan Secara Elektronik, yang meliputi pengelolaan seluruh sistem informasi Pengadaan Barang/Jasa dan infrastrukturnya, registrasi dan verifikasi pengguna, serta pengembangan sistem informasi yang dibutuhkan pemangku kepentingan.[^6] Pengelolaan Layanan Pengadaan Secara Elektronik merupakan salah satu fungsi UKPBJ dan dapat dilaksanakan oleh unit kerja terpisah.[^7][^8]
 
 LKPP menetapkan standar layanan, kapasitas, dan keamanan informasi SPSE dan sistem pendukung, serta melakukan pembinaan Layanan Pengadaan Secara Elektronik.[^6]
+
+Pengelolaan Layanan Pengadaan Secara Elektronik berbentuk *system provider*, yang mengelola sendiri infrastruktur teknologi informasinya, atau *service provider*, yang hanya mengelola pengguna dan informasi pengadaan.[^11] Kementerian/Lembaga/Pemerintah Daerah mengajukan permohonan, LKPP mereviunya, lalu keduanya menandatangani kesepakatan tingkat layanan.[^12] Pengelolanya menerapkan 17 standar yang ditetapkan LKPP, antara lain standar pengelolaan risiko layanan, keamanan server dan jaringan, serta kelangsungan pelayanan.[^13]
 
 ### Penanganan permasalahan aplikasi
 
@@ -123,5 +126,8 @@ Hubungan dokumen unggahan SPSE dan dokumen fisik dalam evaluasi dibahas dalam [T
 [^8]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 75 ayat (4) ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 75 ayat 1a 1b 3 3a 3b 4 5 6 7 8](../kutipan/KUT-2073.md)).
 [^9]: Peraturan LKPP Nomor 3 Tahun 2026, Pasal 3 ([Peraturan LKPP 3/2026, Pasal 3 ayat 1 5](../kutipan/KUT-0389.md)).
 [^10]: Keputusan Deputi Bidang Transformasi Pengadaan Digital LKPP Nomor 21 Tahun 2025, Lampiran I dan Lampiran II huruf A dan huruf B ([Keputusan Deputi LKPP 21/2025, Lampiran I huruf A sampai D dan Lampiran II huruf A B](../kutipan/KUT-3085.md)).
+[^11]: Keputusan Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem Informasi LKPP Nomor 26 Tahun 2022, Lampiran huruf A angka 8 dan angka 9 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-26-2022.md)).
+[^12]: Keputusan Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem Informasi LKPP Nomor 152 Tahun 2022, Lampiran angka 2.1 huruf a ([Keputusan Deputi LKPP 152/2022, Lampiran angka 2.1 huruf a](../kutipan/KUT-3183.md)).
+[^13]: Keputusan Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem Informasi LKPP Nomor 152 Tahun 2022, Lampiran angka 2.1 huruf b ([Keputusan Deputi LKPP 152/2022, Lampiran angka 2.1 huruf b](../kutipan/KUT-3184.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

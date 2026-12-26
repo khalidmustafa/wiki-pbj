@@ -4,7 +4,7 @@ id: ART-0006
 kategori:
 - Persiapan Pengadaan
 tanggal_acuan: '2026-11-25'
-tanggal_reviu: '2026-11-25'
+tanggal_reviu: '2026-12-26'
 ---
 
 > [!infobox] Harga Perkiraan Sendiri
@@ -40,6 +40,7 @@ Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah, sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([Perpres 16/2018](../regulasi/perpres-16-2018.md), [Perpres 46/2025](../regulasi/perpres-46-2025.md)): Pasal 1 angka 33, Pasal 11 ayat (1) huruf e, dan Pasal 26.
 - Peraturan LKPP Nomor 3 Tahun 2026 tentang Pedoman Persiapan dan Pelaksanaan Pengadaan Barang/Jasa melalui Penyedia ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Lampiran I angka 2.2.2 sampai dengan angka 2.2.5 dan angka 3.1 huruf c; Lampiran II angka 2.2.2 dan angka 2.2.4.
 - Peraturan LKPP Nomor 2 Tahun 2026 tentang Katalog Elektronik ([lihat peraturan](../regulasi/peraturan-lkpp-2-2026.md)): Pasal 13.
+- Surat Edaran Kepala LKPP Nomor 2 Tahun 2023 tentang Penjelasan atas Implementasi dan Penggunaan Kodifikasi Barang/Jasa pada SPSE ([lihat peraturan](../regulasi/surat-edaran-2-2023.md)): huruf E.
 
 ## Riwayat pengaturan
 
@@ -94,6 +95,8 @@ Penyusunan HPS dikecualikan untuk Pengadaan Barang/Jasa dengan pagu anggaran pal
 ### Penetapan dan reviu
 
 PPK mendokumentasikan data riwayat dan informasi pendukung penyusunan HPS, lalu menetapkan HPS dengan menandatangani lembar persetujuan/penetapan. HPS yang sah adalah yang telah ditandatangani PPK. Agar relevan dengan harga pasar terkini, penetapan HPS dilakukan menjelang persiapan pemilihan, dan PPK menginput HPS pada fitur rincian HPS di sistem pengadaan secara elektronik.[^15] Dalam persiapan pemilihan, Pokja Pemilihan mereviu HPS untuk memastikan nilainya cukup dan sesuai dengan spesifikasi teknis/kerangka acuan kerja dan ruang lingkup pekerjaan.[^16]
+
+Saat mengisi HPS pada SPSE, PPK mengisi kodifikasi barang/jasa untuk setiap item pekerjaan. Bila itemnya lebih dari 10, kodifikasi diisi pada 10 item dengan nilai rincian HPS terbesar.[^17]
 
 ## Permasalahan dalam praktik
 
@@ -155,5 +158,6 @@ Hubungan antara ketentuan bahwa HPS tidak menjadi dasar perhitungan kerugian neg
 [^14]: Peraturan LKPP Nomor 2 Tahun 2026, Pasal 13 ([Peraturan LKPP 2/2026, Pasal 13](../kutipan/KUT-0228.md)).
 [^15]: Peraturan LKPP Nomor 3 Tahun 2026, Lampiran I angka 2.2.5 ([Peraturan LKPP 3/2026, Lampiran I angka 2.2.5](../kutipan/KUT-0229.md)).
 [^16]: Peraturan LKPP Nomor 3 Tahun 2026, Lampiran I angka 3.1 huruf c ([Peraturan LKPP 3/2026, Lampiran I angka 3.1 huruf c](../kutipan/KUT-0113.md)).
+[^17]: Surat Edaran Kepala LKPP Nomor 2 Tahun 2023, huruf E angka 3 ([Surat Edaran 2/2023, huruf E angka 3](../kutipan/KUT-3168.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

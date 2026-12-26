@@ -18,7 +18,16 @@ tanggal_cek: '2026-10-23'
 
 ## Riwayat perubahan
 
-Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+**Mencabut:**
+
+- [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 6 Tahun 2021 tentang Standar Kegiatan Usaha dan Produk pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Pekerjaan Umum dan Perumahan Rakyat](../regulasi/permen-pupr-6-tahun-2021.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2021-04-01** · Mencabut · [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 6 Tahun 2021 tentang Standar Kegiatan Usaha dan Produk pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Pekerjaan Umum dan Perumahan Rakyat](../regulasi/permen-pupr-6-tahun-2021.md)
+- **Tanggal belum tercatat** · Peraturan ini · Peraturan Menteri Pekerjaan Umum Nomor 6 Tahun 2025 tentang Standar Kegiatan Usaha dan/atau Standar Produk/Jasa, Pelaksanaan Pengawasan, dan Pengenaan Sanksi pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Pekerjaan Umum
 
 ## Kutipan pasal
 

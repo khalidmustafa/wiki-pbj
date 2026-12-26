@@ -18,7 +18,16 @@ tanggal_cek: '2026-12-26'
 
 ## Riwayat perubahan
 
-Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+**Mencabut:**
+
+- [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 4 Tahun 2018 tentang Pelatihan Pengadaan Barang/Jasa](../regulasi/peraturan-lkpp-4-2018.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2018-05-21** · Mencabut · [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 4 Tahun 2018 tentang Pelatihan Pengadaan Barang/Jasa](../regulasi/peraturan-lkpp-4-2018.md)
+- **2020-05-28** · Peraturan ini · Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 4 Tahun 2020 tentang Pelatihan Pengadaan Barang/Jasa
 
 ## Kutipan pasal
 

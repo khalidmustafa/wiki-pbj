@@ -18,7 +18,16 @@ tanggal_cek: '2026-12-13'
 
 ## Riwayat perubahan
 
-Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+**Mencabut:**
+
+- [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 18/PRT/M/2018 tentang Penggunaan Aspal Buton untuk Pembangunan dan Preservasi Jalan](../regulasi/permen-pupr-18-prt-m-2018.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2018-07-13** · Mencabut · [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 18/PRT/M/2018 tentang Penggunaan Aspal Buton untuk Pembangunan dan Preservasi Jalan](../regulasi/permen-pupr-18-prt-m-2018.md)
+- **2026-05-26** · Peraturan ini · Peraturan Menteri Pekerjaan Umum Nomor 10 Tahun 2026 tentang Penggunaan Aspal Buton Olahan untuk Pembangunan dan Preservasi Jalan
 
 ## Kutipan pasal
 

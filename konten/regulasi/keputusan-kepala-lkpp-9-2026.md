@@ -19,7 +19,16 @@ tanggal_cek: '2026-12-26'
 
 ## Riwayat perubahan
 
-Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+**Mencabut:**
+
+- [Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 44 Tahun 2022 tentang Kurikulum Pelatihan Kompetensi Pengadaan Barang/Jasa Pemerintah untuk Pejabat Pembuat Komitmen Tipe C (Model Pembelajaran Blended Learning)](../regulasi/keputusan-deputi-lkpp-44-2022.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2022-11-25** · Mencabut · [Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 44 Tahun 2022 tentang Kurikulum Pelatihan Kompetensi Pengadaan Barang/Jasa Pemerintah untuk Pejabat Pembuat Komitmen Tipe C (Model Pembelajaran Blended Learning)](../regulasi/keputusan-deputi-lkpp-44-2022.md)
+- **2026-01-28** · Peraturan ini · Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 9 Tahun 2026 tentang Kurikulum Pelatihan Kompetensi Pengadaan Barang/Jasa Pemerintah untuk Pejabat Pembuat Komitmen Tipe C (Model Pembelajaran Blended Learning)
 
 ## Kutipan pasal
 

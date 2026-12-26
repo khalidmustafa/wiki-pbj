@@ -93,6 +93,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Artikel terkait
 
 - [Pengawasan dan Pengaduan Pengadaan Barang/Jasa](../artikel/pengawasan-dan-pengaduan-pengadaan.md)
+- [Peran APIP dalam Pengadaan Barang/Jasa](../artikel/peran-apip-dalam-pengadaan.md)
 
 ## Tanya jawab terkait
 

@@ -19,7 +19,16 @@ tanggal_cek: '2026-12-26'
 
 ## Riwayat perubahan
 
-Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+**Mencabut:**
+
+- [Keputusan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 524/KPTS/M/2022 tentang Besaran Remunerasi Minimal Tenaga Kerja Konstruksi pada Jenjang Jabatan Ahli untuk Layanan Jasa Konsultansi Konstruksi](../regulasi/keputusan-menteri-pekerjaan-umum-dan-perumahan-rakyat-nomor-524-kpts-m-2022-tentang-besaran-remunerasi-minimal-tenaga-kerja-konstruksi-pada-jenjang-jabatan-ahli-untuk-layanan-jasa-konsultansi-konstruksi.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2022-05-27** · Mencabut · [Keputusan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 524/KPTS/M/2022 tentang Besaran Remunerasi Minimal Tenaga Kerja Konstruksi pada Jenjang Jabatan Ahli untuk Layanan Jasa Konsultansi Konstruksi](../regulasi/keputusan-menteri-pekerjaan-umum-dan-perumahan-rakyat-nomor-524-kpts-m-2022-tentang-besaran-remunerasi-minimal-tenaga-kerja-konstruksi-pada-jenjang-jabatan-ahli-untuk-layanan-jasa-konsultansi-konstruksi.md)
+- **2025-01-14** · Peraturan ini · Keputusan Menteri Pekerjaan Umum Nomor 33/KPTS/M/2025 tentang Besaran Remunerasi Minimal Tenaga Kerja Konstruksi pada Jenjang Kualifikasi Ahli untuk Layanan Jasa Konsultansi Konstruksi
 
 ## Kutipan pasal
 

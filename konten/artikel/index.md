@@ -103,6 +103,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 - [Penyedia Perseorangan dan Perseroan Perorangan](./penyedia-perseorangan-dan-perseroan-perorangan.md)
 - [Penyelesaian Sengketa Kontrak](./penyelesaian-sengketa-kontrak.md)
 - [Penyesuaian Harga](./penyesuaian-harga.md)
+- [Peran APIP dalam Pengadaan Barang/Jasa](./peran-apip-dalam-pengadaan.md)
 - [Peran Usaha Mikro, Usaha Kecil, dan Koperasi](./peran-usaha-mikro-usaha-kecil-dan-koperasi.md)
 - [Permintaan Berulang (Repeat Order)](./permintaan-berulang-repeat-order.md)
 - [Persekongkolan dalam Tender](./persekongkolan-dalam-tender.md)

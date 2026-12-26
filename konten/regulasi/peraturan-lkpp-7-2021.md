@@ -18,7 +18,16 @@ tanggal_cek: '2026-11-19'
 
 ## Riwayat perubahan
 
-Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+**Mencabut:**
+
+- [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 6 Tahun 2019 tentang Sertifikasi Pengadaan Barang/Jasa Pemerintah](../regulasi/peraturan-lkpp-6-2019.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2019-08-23** · Mencabut · [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 6 Tahun 2019 tentang Sertifikasi Pengadaan Barang/Jasa Pemerintah](../regulasi/peraturan-lkpp-6-2019.md)
+- **2021-05-06** · Peraturan ini · Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 7 Tahun 2021 tentang Sumber Daya Manusia Pengadaan Barang/Jasa
 
 ## Kutipan pasal
 

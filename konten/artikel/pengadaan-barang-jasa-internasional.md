@@ -4,7 +4,7 @@ id: ART-0046
 kategori:
 - Pemilihan Penyedia
 tanggal_acuan: '2026-11-25'
-tanggal_reviu: '2026-12-25'
+tanggal_reviu: '2026-12-26'
 ---
 
 > [!infobox] Pengadaan Barang/Jasa Internasional dan Dana Pinjaman atau Hibah Luar Negeri
@@ -40,6 +40,7 @@ Kedua hal ini diatur dalam Bagian Kelima BAB VIII Pengadaan Khusus Peraturan Pre
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/perpres-16-2018.md)), sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 1 angka 38, Pasal 63, Pasal 64, dan Pasal 91 ayat (1) huruf q.
 - Peraturan LKPP Nomor 3 Tahun 2026 ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Lampiran I angka 1.1 dan angka 3.1 huruf h; Lampiran II angka 1.1 dan angka 3.1 huruf h.
 - Peraturan LKPP Nomor 1 Tahun 2022 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Internasional ([lihat peraturan](../regulasi/peraturan-lkpp-1-2022.md)): Pasal 3, Pasal 4, dan Pasal 9.
+- Surat Edaran Kepala LKPP Nomor 7 Tahun 2023 tentang Percepatan Pelaksanaan Pengadaan Barang/Jasa Pemerintah yang Bersumber dari Pinjaman/Hibah Luar Negeri ([lihat peraturan](../regulasi/surat-edaran-7-2023.md)): angka 6.
 
 ## Riwayat
 
@@ -86,6 +87,10 @@ Proses pengadaan untuk kegiatan yang didanai pinjaman luar negeri dapat dilaksan
 
 *Executing Agency* membuat kesepakatan tata cara pengadaan dengan pemberi pinjaman atau hibah pada saat negosiasi, berkoordinasi dengan kementerian yang membidangi keuangan, perencanaan pembangunan nasional, dan/atau LKPP. Kesepakatan itu dituangkan dalam perjanjian pinjaman atau hibah.[^9]
 
+Surat Edaran Kepala LKPP Nomor 7 Tahun 2023 menegaskan bahwa pengadaan yang perjanjiannya telah disepakati atau sedang berjalan mengikuti perjanjian itu. Bila ketentuannya belum disepakati, *Executing Agency* menyusun rencana strategis pengadaan sebagai masukan penyusunan perjanjian.[^10]
+
+*Advance procurement* dilakukan sepanjang ada dokumen yang mengindikasikan ketentuan pembiayaan. Dananya harus sudah dialokasikan dalam pagu anggaran, dan organisasi pelaksananya sudah terbentuk. Bila Kontrak ditandatangani sebelum perjanjian pinjaman atau hibah, *Executing Agency* memastikan ada dokumen resmi bahwa pemberi pinjaman atau hibah akan membiayai Kontrak itu.[^11]
+
 ### Pengaturan lebih lanjut
 
 Ketentuan lebih lanjut mengenai Pengadaan Barang/Jasa Internasional ditetapkan dengan Peraturan Kepala Lembaga.[^7] Peraturan LKPP Nomor 3 Tahun 2026 menyatakan bahwa perencanaan pengadaan yang dibiayai APBN/APBD dengan sumber pendanaan sebagian atau seluruhnya melalui pinjaman luar negeri/hibah luar negeri yang terbuka bagi pelaku usaha nasional dan pelaku usaha asing dilaksanakan sesuai dengan Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Internasional.[^5]
@@ -112,5 +117,7 @@ Belum ada tanya jawab dalam basis pengetahuan ini yang membahas Pengadaan Barang
 [^7]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 91 ayat (1) huruf q ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 91 ayat 1](../kutipan/KUT-2091.md)).
 [^8]: Peraturan LKPP Nomor 1 Tahun 2022, Pasal 3 dan Pasal 4 ayat (1) sampai dengan ayat (4) ([Peraturan LKPP 1/2022, Pasal 3 dan Pasal 4 ayat 1 sampai ayat 4](../kutipan/KUT-3046.md)).
 [^9]: Peraturan LKPP Nomor 1 Tahun 2022, Pasal 9 ([Peraturan LKPP 1/2022, Pasal 9](../kutipan/KUT-3047.md)).
+[^10]: Surat Edaran Kepala LKPP Nomor 7 Tahun 2023, angka 6 huruf b angka 2 ([Surat Edaran 7/2023, angka 6 huruf b angka 2](../kutipan/KUT-3170.md)).
+[^11]: Surat Edaran Kepala LKPP Nomor 7 Tahun 2023, angka 6 huruf b angka 7 dan angka 9 ([Surat Edaran 7/2023, angka 6 huruf b angka 7 8 9](../kutipan/KUT-3171.md)) serta huruf d ([Surat Edaran 7/2023, angka 6 huruf d](../kutipan/KUT-3172.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

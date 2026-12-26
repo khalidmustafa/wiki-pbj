@@ -12,6 +12,6 @@ title: Kategori
 - [Kontrak](./kontrak.md) (20 artikel, 205 tanya jawab)
 - [Pelaksanaan dan Serah Terima](./pelaksanaan-dan-serah-terima.md) (10 artikel, 113 tanya jawab)
 - [Pembayaran dan Jaminan](./pembayaran-dan-jaminan.md) (5 artikel, 122 tanya jawab)
-- [Sanksi dan Pengawasan](./sanksi-dan-pengawasan.md) (8 artikel, 123 tanya jawab)
+- [Sanksi dan Pengawasan](./sanksi-dan-pengawasan.md) (9 artikel, 123 tanya jawab)
 - [Usaha Kecil dan Produk Dalam Negeri](./usaha-kecil-dan-produk-dalam-negeri.md) (4 artikel, 45 tanya jawab)
 - [Sejarah](./sejarah.md) (1 artikel)

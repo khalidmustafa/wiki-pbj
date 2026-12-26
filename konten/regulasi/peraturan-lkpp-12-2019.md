@@ -18,7 +18,18 @@ tanggal_cek: '2026-11-19'
 
 ## Riwayat perubahan
 
-Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+**Mencabut:**
+
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 22 Tahun 2015 tentang Perubahan atas Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 13 Tahun 2013 tentang Pedoman Tata Cara Pengadaan Barang/Jasa di Desa](../regulasi/peraturan-lkpp-22-2015.md)
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 13 Tahun 2013 tentang Pedoman Tata Cara Pengadaan Barang/Jasa di Desa](../regulasi/peraturan-lkpp-13-2013.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2013-11-19** · Mencabut · [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 13 Tahun 2013 tentang Pedoman Tata Cara Pengadaan Barang/Jasa di Desa](../regulasi/peraturan-lkpp-13-2013.md)
+- **2015-10-08** · Mencabut · [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 22 Tahun 2015 tentang Perubahan atas Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 13 Tahun 2013 tentang Pedoman Tata Cara Pengadaan Barang/Jasa di Desa](../regulasi/peraturan-lkpp-22-2015.md)
+- **2019-11-13** · Peraturan ini · Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 12 Tahun 2019 tentang Pedoman Penyusunan Tata Cara Pengadaan Barang/Jasa di Desa
 
 ## Kutipan pasal
 

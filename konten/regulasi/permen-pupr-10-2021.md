@@ -18,7 +18,16 @@ tanggal_cek: '2026-11-19'
 
 ## Riwayat perubahan
 
-Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+**Mencabut:**
+
+- [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 21/PRT/M/2019 tentang Pedoman Sistem Manajemen Keselamatan Konstruksi](../regulasi/permen-pupr-21-prt-m-2019.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2019-12-30** · Mencabut · [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 21/PRT/M/2019 tentang Pedoman Sistem Manajemen Keselamatan Konstruksi](../regulasi/permen-pupr-21-prt-m-2019.md)
+- **2021-04-01** · Peraturan ini · Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 10 Tahun 2021 tentang Pedoman Sistem Manajemen Keselamatan Konstruksi
 
 ## Kutipan pasal
 

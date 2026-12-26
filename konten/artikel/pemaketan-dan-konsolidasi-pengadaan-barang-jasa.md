@@ -4,7 +4,7 @@ id: ART-0070
 kategori:
 - Perencanaan
 tanggal_acuan: '2026-11-26'
-tanggal_reviu: '2026-11-26'
+tanggal_reviu: '2026-12-26'
 ---
 
 > [!infobox] Pemaketan dan Konsolidasi Pengadaan Barang/Jasa
@@ -42,6 +42,8 @@ Peraturan LKPP Nomor 11 Tahun 2021 tentang Pedoman Perencanaan Pengadaan Barang/
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/perpres-16-2018.md)), sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 1 angka 51, Pasal 18 ayat (7), Pasal 20, Pasal 20A, Pasal 20B, dan Pasal 21.
 - Peraturan LKPP Nomor 11 Tahun 2021 tentang Pedoman Perencanaan Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/peraturan-lkpp-11-2021.md)): Lampiran angka 2.4.1 dan angka 2.4.3.
 - Peraturan LKPP Nomor 3 Tahun 2026 tentang Pedoman Persiapan dan Pelaksanaan Pengadaan Barang/Jasa Pemerintah melalui Penyedia ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Lampiran I angka 2.3.3.1 huruf d.
+- Peraturan LKPP Nomor 2 Tahun 2026 tentang Katalog Elektronik ([lihat peraturan](../regulasi/peraturan-lkpp-2-2026.md)): Pasal 10 ayat (2).
+- Keputusan Kepala LKPP Nomor 121 Tahun 2023 tentang Pelaksanaan Konsolidasi Pengadaan Barang/Jasa Pemerintah untuk Katalog Elektronik ([lihat peraturan](../regulasi/keputusan-kepala-lkpp-121-2023.md)): diktum KESEPULUH.
 
 ## Ketentuan pokok
 
@@ -86,6 +88,8 @@ Kepala LKPP melaksanakan Konsolidasi Pengadaan Barang/Jasa secara nasional dan d
 
 Peraturan LKPP Nomor 3 Tahun 2026 menyatakan bahwa Kontrak payung di antaranya dapat digunakan untuk pengadaan barang/jasa lainnya yang dilakukan dengan konsolidasi. Jangka waktu Kontrak payung dapat melebihi 1 (satu) tahun anggaran, sesuai kebutuhan dan/atau model bisnis pekerjaan, dan dapat ditindaklanjuti dengan Kontrak pemesanan, Kontrak pembelian, atau bentuk lainnya.[^9] Uraian Kontrak payung dibahas dalam artikel [Jenis Kontrak](../artikel/jenis-kontrak.md).
 
+Barang/jasa hasil konsolidasi LKPP atau Kementerian/Lembaga/Pemerintah Daerah/Institusi Lainnya dapat dicantumkan dalam Katalog Elektronik.[^10] Menurut Keputusan Kepala LKPP Nomor 121 Tahun 2023, pemenang konsolidasi untuk katalog dapat lebih dari satu, dan harganya dapat bersifat tetap atau masih dapat dinegosiasikan saat *E-purchasing*.[^11]
+
 ## Permasalahan dalam praktik
 
 ### Menyatukan atau memisahkan paket
@@ -122,5 +126,7 @@ Paket di DPA yang mencakup dua jenis barang dan kemungkinan memecahnya menjadi d
 [^7]: Peraturan LKPP Nomor 11 Tahun 2021, Lampiran angka 2.4.3 ([Peraturan LKPP 11/2021, Lampiran angka II 2.4.3](../kutipan/KUT-1297.md)).
 [^8]: Peraturan Presiden Nomor 46 Tahun 2025, Pasal I angka 13 (Pasal 21 ayat (3)) ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 21 ayat 3](../kutipan/KUT-1266.md)).
 [^9]: Peraturan LKPP Nomor 3 Tahun 2026, Lampiran I angka 2.3.3.1 huruf d ([Peraturan LKPP 3/2026, Lampiran I angka 2.3.3.1 huruf d paragraf konsolidasi](../kutipan/KUT-2227.md)).
+[^10]: Peraturan LKPP Nomor 2 Tahun 2026, Pasal 10 ayat (2) ([Peraturan LKPP 2/2026, Pasal 10 Pasal 11 ayat 1 3 4 5](../kutipan/KUT-1281.md)).
+[^11]: Keputusan Kepala LKPP Nomor 121 Tahun 2023, diktum KESEPULUH ([Keputusan Kepala LKPP 121/2023, diktum KESEPULUH huruf a b](../kutipan/KUT-3174.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-26. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

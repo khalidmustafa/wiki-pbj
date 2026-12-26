@@ -18,7 +18,16 @@ tanggal_cek: '2026-12-04'
 
 ## Riwayat perubahan
 
-Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+**Mencabut:**
+
+- [Peraturan Menteri Pekerjaan Umum Nomor 45/PRT/M/2007 tentang Pedoman Teknis Pembangunan Bangunan Gedung Negara](../regulasi/permen-pu-45-prt-m-2007.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2007-12-27** · Mencabut · [Peraturan Menteri Pekerjaan Umum Nomor 45/PRT/M/2007 tentang Pedoman Teknis Pembangunan Bangunan Gedung Negara](../regulasi/permen-pu-45-prt-m-2007.md)
+- **2018-10-15** · Peraturan ini · Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 22/PRT/M/2018 tentang Pembangunan Bangunan Gedung Negara
 
 ## Kutipan pasal
 
