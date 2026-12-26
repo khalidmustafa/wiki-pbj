@@ -54,7 +54,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 11 tautan</summary>
+<summary>Tampilkan 12 tautan</summary>
 
 - [Apakah surat pernyataan wanprestasi dikenal dalam Kontrak PBJ Pemerintah, dan apa kedudukannya terhadap pemutusan Kontrak, pengembalian uang muka, dan klaim jaminan](../tanya-jawab/TJ-0472.md)
 - [Bolehkah Penyedia menahan barang (mebel) sampai dibayar bila pembayaran sering ditunda ke tahun berikutnya](../tanya-jawab/TJ-0018.md)
@@ -62,6 +62,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Dasar hukum serah terima pekerjaan sebagian (parsial)](../tanya-jawab/TJ-0218.md)
 - [Denda keterlambatan pada kontrak yang sebagian sudah dimanfaatkan](../tanya-jawab/TJ-0144.md)
 - [Denda keterlambatan pengadaan barang: dihitung sampai tanggal BAST atau tanggal berita acara pemeriksaan](../tanya-jawab/TJ-0804.md)
+- [Kontrak pengadaan barang diputus karena barang terlambat dikirim 2 hari, sedangkan pemberian kesempatan diatur di SSUK tetapi tidak disebut di SSKK: apa langkah Penyedia](../tanya-jawab/TJ-1000.md)
 - [Langkah Penyedia setelah Kontrak diputus karena kontrak kritis: gugatan PTUN, kelemahan prosedur PPK, permintaan penundaan pencairan jaminan, dan mitigasi risiko pidana](../tanya-jawab/TJ-0305.md)
 - [Pembayaran jasa konsultansi perencanaan ditolak karena BAST bertanggal satu hari setelah Kontrak berakhir](../tanya-jawab/TJ-0484.md)
 - [Pemutusan Kontrak konstruksi tahun jamak setelah SCM III gagal, dengan dalih penggelapan dana oleh oknum internal Penyedia, pada Kontrak yang ditandatangani sebelum Perlem 3/2026](../tanya-jawab/TJ-0304.md)

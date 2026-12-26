@@ -22,6 +22,7 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 
 ## Kutipan pasal
 
+- [Lampiran BAB IV huruf A angka 2 3 5 7](../kutipan/KUT-3130.md)
 - [Pasal 1 angka 1](../kutipan/KUT-1472.md)
 - [Pasal 1 angka 2](../kutipan/KUT-1479.md)
 - [Pasal 1 angka 3](../kutipan/KUT-1483.md)

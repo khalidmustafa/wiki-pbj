@@ -20,7 +20,16 @@ tanggal_cek: '2026-12-25'
 
 ## Riwayat perubahan
 
-Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+**Mencabut:**
+
+- [Keputusan Deputi Bidang Transformasi Pengadaan Digital Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 12 Tahun 2024 tentang Alur Penanganan Permasalahan pada Aplikasi Layanan Dukungan Pengguna di Direktorat Sistem Pengadaan Digital](../regulasi/keputusan-deputi-lkpp-12-2024.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2024-12-20** · Mencabut · [Keputusan Deputi Bidang Transformasi Pengadaan Digital Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 12 Tahun 2024 tentang Alur Penanganan Permasalahan pada Aplikasi Layanan Dukungan Pengguna di Direktorat Sistem Pengadaan Digital](../regulasi/keputusan-deputi-lkpp-12-2024.md)
+- **2025-12-30** · Peraturan ini · Keputusan Deputi Bidang Transformasi Pengadaan Digital Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 21 Tahun 2025 tentang Alur Penanganan Permasalahan pada Aplikasi Layanan Dukungan Pengguna untuk Sistem Pengadaan Secara Elektronik dan Sistem Pendukungnya
 
 ## Kutipan pasal
 

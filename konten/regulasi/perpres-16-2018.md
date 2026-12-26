@@ -19,6 +19,7 @@ tanggal_cek: '2026-10-23'
 
 **Mencabut:**
 
+- [Peraturan Presiden Nomor 4 Tahun 2015 tentang Perubahan Keempat atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-4-2015.md)
 - [Peraturan Presiden Nomor 70 Tahun 2012 tentang Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-70-2012.md)
 - [Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-54-2010.md)
 
@@ -33,6 +34,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 
 - **2010-08-06** · Mencabut · [Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-54-2010.md)
 - **2012-08-01** · Mencabut · [Peraturan Presiden Nomor 70 Tahun 2012 tentang Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-70-2012.md)
+- **2015-01-16** · Mencabut · [Peraturan Presiden Nomor 4 Tahun 2015 tentang Perubahan Keempat atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-4-2015.md)
 - **2018-03-22** · Peraturan ini · Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah
 - **2021-02-02** · Diubah dengan · [Peraturan Presiden Nomor 12 Tahun 2021 tentang Perubahan atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-12-2021.md)
 - **2025-04-30** · Diubah dengan · [Peraturan Presiden Nomor 46 Tahun 2025 tentang Perubahan Kedua atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-46-2025.md)

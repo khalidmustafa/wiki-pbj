@@ -48,13 +48,19 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 
 ## Tanya jawab terkait
 
+<details>
+<summary>Tampilkan 9 tautan</summary>
+
 - [Apakah batas pengumuman RUP TA 2027 paling lambat 31 Desember 2026 dalam SE Kepala LKPP 6/2026 bersifat wajib](../tanya-jawab/TJ-0867.md)
 - [Bolehkah pemeliharaan gedung skala kecil dan penambahan item bangunan yang muncul setelah DIPA terbit dilaksanakan secara swakelola](../tanya-jawab/TJ-0032.md)
 - [E-purchasing alat kesehatan rumah sakit bernilai miliaran hanya dengan Surat Pesanan tanpa RUP demi akreditasi](../tanya-jawab/TJ-0966.md)
 - [KPA ditetapkan setelah anggaran disahkan, padahal perencanaan pengadaan disusun sebelumnya](../tanya-jawab/TJ-0247.md)
+- [Kapan RUP harus diumumkan dan apakah berlaku untuk semua kegiatan](../tanya-jawab/TJ-0336.md)
 - [PPK sudah ditetapkan tetapi belum memiliki Sertifikat Kompetensi PPK (hanya sertifikat pelatihan) saat input RUP di SIRUP](../tanya-jawab/TJ-0331.md)
 - [RUP baru diumumkan menjelang tender: melanggar atau tidak, dan adakah sanksinya](../tanya-jawab/TJ-0348.md)
 - [Staf tidak kebagian barang padahal sangat membutuhkannya: penyelesaian melalui perencanaan kebutuhan](../tanya-jawab/TJ-0794.md)
 - [Swakelola tipe I: anggaran bertambah setelah pencairan tahap I, apakah SPK perlu diubah](../tanya-jawab/TJ-0264.md)
+
+</details>
 
 > Ringkasan perubahan di halaman ini adalah alat bantu baca, bukan bunyi norma. Sumber hukum adalah naskah resmi di JDIH.

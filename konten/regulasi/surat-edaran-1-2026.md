@@ -6,6 +6,7 @@ title: Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah No
   Air pada Kementerian Pekerjaan Umum di Wilayah Papua Selatan
 aliases:
 - ./reg-0359
+- ./reg-0461
 status_hukum: Berlaku
 tanggal_cek: '2026-12-25'
 ---
@@ -23,3 +24,7 @@ tanggal_cek: '2026-12-25'
 ## Riwayat perubahan
 
 Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+
+## Kutipan pasal
+
+- [angka 5](../kutipan/KUT-3134.md)

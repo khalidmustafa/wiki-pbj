@@ -184,5 +184,6 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Pokja Pemilihan memproses e-purchasing bed 3 crank rumah sakit di atas Rp1 miliar dengan negosiasi harga: boleh dan apa dasar pertimbangannya](../tanya-jawab/TJ-0456.md)
 - [Produk ber-TKDN di katalog tidak sesuai kebutuhan dan lebih mahal dari produk tanpa TKDN](../tanya-jawab/TJ-0230.md)
 - [Produk bersertifikat TKDN Kemenperin tetapi TKDN tidak tampil di Katalog Elektronik dan selalu gagal kurasi: apa solusinya](../tanya-jawab/TJ-0719.md)
+- [RSUD tidak dapat memenuhi target 95% belanja produk dalam negeri karena reagen, obat, dan bahan habis pakai masih impor: cara memetakan dan dasar penggunaan produk impor](../tanya-jawab/TJ-0928.md)
 
 > Ringkasan perubahan di halaman ini adalah alat bantu baca, bukan bunyi norma. Sumber hukum adalah naskah resmi di JDIH.

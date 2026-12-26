@@ -281,7 +281,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 26 tautan</summary>
+<summary>Tampilkan 29 tautan</summary>
 
 - [Apakah e-purchasing tetap wajib untuk nilai di bawah Rp50 juta, Rp100 juta, atau Rp200 juta](../tanya-jawab/TJ-0714.md)
 - [Apakah semua pekerjaan konstruksi wajib melalui e-purchasing](../tanya-jawab/TJ-0210.md)
@@ -296,16 +296,19 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [E-purchasing oleh Pejabat Pengadaan/Pokja: harga katalog lebih tinggi dari harga pasar atau penawaran distributor](../tanya-jawab/TJ-0920.md)
 - [E-purchasing pekerjaan konstruksi: pemilihan Penyedia Desember 2026, surat pesanan Januari 2027 (semacam tender dini)](../tanya-jawab/TJ-0764.md)
 - [Jawaban sanggah Pokja pada tender barang dinilai tidak sesuai aturan: langkah peserta](../tanya-jawab/TJ-0649.md)
+- [Kapan RUP harus diumumkan dan apakah berlaku untuk semua kegiatan](../tanya-jawab/TJ-0336.md)
 - [Kontrak payung makan minum pasien rumah sakit berakhir 31 Desember: langkah pengadaan untuk tahun berikutnya](../tanya-jawab/TJ-0895.md)
 - [Laptop: beli di luar e-purchasing bila spesifikasi tidak ada di katalog, dan menyesuaikan spesifikasi dengan anggaran](../tanya-jawab/TJ-0959.md)
 - [Meneruskan langganan lisensi aplikasi radiologi sekitar Rp1 miliar yang dibayar bulanan dan tersedia di Katalog Elektronik](../tanya-jawab/TJ-0881.md)
 - [Metode pengadaan tenaga alih daya (security dan pramubakti) senilai sekitar Rp400 juta dan kemungkinan melalui Katalog Elektronik](../tanya-jawab/TJ-0497.md)
+- [Mini kompetisi pekerjaan konstruksi gedung: item pekerjaan di HPS tidak ada di master produk katalog (keramik 40x40 vs 50x50), bolehkah disesuaikan lewat klarifikasi](../tanya-jawab/TJ-0991.md)
 - [Papua: belum ada Penyedia Katalog jasa pemeriksaan kesehatan untuk mini kompetisi, metode apa yang dipakai](../tanya-jawab/TJ-0842.md)
 - [Pemaketan satu paket yang berisi peralatan khusus dan kendaraan khusus (tidak ada di katalog), peralatan dan kendaraan pendukung (ada di katalog), serta garasi](../tanya-jawab/TJ-0819.md)
 - [Pembelian langganan aplikasi secara online (AI, ChatGPT, atau sejenisnya): apakah cukup dengan bukti pembayaran online, dan bagaimana pertanggungjawabannya](../tanya-jawab/TJ-0443.md)
 - [Pengadaan ATK OPD: wajib e-purchasing bila tersedia di katalog, selain itu tetap melalui sistem pengadaan elektronik](../tanya-jawab/TJ-0692.md)
 - [Pengadaan barang untuk diserahkan kepada Masyarakat Peduli Api desa dengan dana bantuan Presiden (Banpres) melalui penunjukan langsung](../tanya-jawab/TJ-0451.md)
 - [Pengadaan di atas Rp200 juta: wajib tender atau mini kompetisi](../tanya-jawab/TJ-0340.md)
+- [Petugas shift Data Center (16 personel eksisting) selama transisi 2 bulan sambil menunggu tender 2027: bolehkah pengadaan langsung kontrak perorangan per personel oleh Pejabat Pengadaan untuk menghindari management fee](../tanya-jawab/TJ-0999.md)
 - [Proses Kontrak tahun 2027 dilakukan Desember oleh PPK lama: apakah berpengaruh pada administrasi PPK baru tahun depan](../tanya-jawab/TJ-0771.md)
 - [RUP baru diumumkan menjelang tender: melanggar atau tidak, dan adakah sanksinya](../tanya-jawab/TJ-0348.md)
 - [Tender dini untuk kegiatan tahun anggaran berikutnya](../tanya-jawab/TJ-0170.md)

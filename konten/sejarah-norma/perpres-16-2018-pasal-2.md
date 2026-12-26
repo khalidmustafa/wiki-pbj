@@ -79,7 +79,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 10 tautan</summary>
+<summary>Tampilkan 11 tautan</summary>
 
 - [Adendum Kontrak berbasis diskon atas harga yang ditetapkan pemerintah setelah harga itu tidak ditetapkan lagi, dan penerapannya di BUMN/BUMD](../tanya-jawab/TJ-0318.md)
 - [Apakah Perpres PBJ dan proses tender berlaku di lingkungan TNI](../tanya-jawab/TJ-0755.md)
@@ -87,6 +87,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [BUMD dan penggunaan SPSE/LPSE serta Katalog Elektronik](../tanya-jawab/TJ-0790.md)
 - [BUMN memakai dana penyertaan modal negara atau dana penugasan/PSO yang diganti APBN: apakah pengadaannya tunduk pada Perpres PBJ](../tanya-jawab/TJ-0861.md)
 - [HPS tidak menjadi dasar perhitungan kerugian negara, tetapi mengapa jaminan penawaran dan jaminan sanggah banding dihitung dari HPS; berlaku untuk APBN atau APBD](../tanya-jawab/TJ-0477.md)
+- [Pengadaan oleh penerima hibah uang dari pemerintah](../tanya-jawab/TJ-0138.md)
 - [Penyusunan RUP Perumda dan tenggat 31 Desember 2026 dalam SE Kepala LKPP 6/2026](../tanya-jawab/TJ-0903.md)
 - [Proyek yang didanai hibah: wajib mengikuti Perpres PBJ atau boleh membuat ketentuan sendiri](../tanya-jawab/TJ-0808.md)
 - [Ruang lingkup berlakunya Perpres PBJ](../tanya-jawab/TJ-0108.md)

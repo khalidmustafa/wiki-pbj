@@ -548,7 +548,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 62 tautan</summary>
+<summary>Tampilkan 64 tautan</summary>
 
 - [Adendum Kontrak berbasis diskon atas harga yang ditetapkan pemerintah setelah harga itu tidak ditetapkan lagi, dan penerapannya di BUMN/BUMD](../tanya-jawab/TJ-0318.md)
 - [Apakah PPK memerlukan surat tertulis dari PA/KPA untuk menandatangani kontrak](../tanya-jawab/TJ-0003.md)
@@ -595,12 +595,14 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Pemutusan Kontrak konstruksi tahun jamak setelah SCM III gagal, dengan dalih penggelapan dana oleh oknum internal Penyedia, pada Kontrak yang ditandatangani sebelum Perlem 3/2026](../tanya-jawab/TJ-0304.md)
 - [Pengadaan AC central disatukan dalam satu paket dengan pekerjaan konstruksi](../tanya-jawab/TJ-0892.md)
 - [Pengadaan dan pemasangan lampu apron bandara pagu Rp362 juta: bolehkah pengadaan langsung](../tanya-jawab/TJ-0979.md)
+- [Pengadaan oleh penerima hibah uang dari pemerintah](../tanya-jawab/TJ-0138.md)
 - [Pengembangan website sekolah dasar dan kanal informasi: jasa lainnya atau jasa konsultansi](../tanya-jawab/TJ-0558.md)
 - [Penulisan identitas penanda tangan dalam Kontrak: Pejabat Penandatangan Kontrak atau jabatannya (PA/KPA/PPK)](../tanya-jawab/TJ-0974.md)
 - [Penyekatan ruangan kantor bernilai kecil: perlukah perencana dan pengawas, dan apakah termasuk Perawatan bangunan gedung negara](../tanya-jawab/TJ-0866.md)
 - [Penyusunan RUP Perumda dan tenggat 31 Desember 2026 dalam SE Kepala LKPP 6/2026](../tanya-jawab/TJ-0903.md)
 - [Perbedaan PPK dan PPTK](../tanya-jawab/TJ-0119.md)
 - [Perubahan Kontrak karena kenaikan harga BBM pada Kontrak yang bahan utamanya BBM (subsidi angkutan perintis)](../tanya-jawab/TJ-0425.md)
+- [Petugas shift Data Center (16 personel eksisting) selama transisi 2 bulan sambil menunggu tender 2027: bolehkah pengadaan langsung kontrak perorangan per personel oleh Pejabat Pengadaan untuk menghindari management fee](../tanya-jawab/TJ-0999.md)
 - [Pokja melaksanakan e-purchasing barang atas justifikasi PA meski reviu menilai jasa konstruksi, lalu PA baru menilai cacat karena tanpa persetujuan wali kota](../tanya-jawab/TJ-0624.md)
 - [Proses pemilihan pengembang PLTA: pembelian tenaga listrik oleh PLN, tender APBN/APBD, dan posisi pihak yang lebih dulu membeli tanah atau punya izin](../tanya-jawab/TJ-0656.md)
 - [Proyek yang didanai hibah: wajib mengikuti Perpres PBJ atau boleh membuat ketentuan sendiri](../tanya-jawab/TJ-0808.md)

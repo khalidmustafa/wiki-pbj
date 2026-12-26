@@ -241,8 +241,9 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 103 tautan</summary>
+<summary>Tampilkan 106 tautan</summary>
 
+- [Apa yang dimaksud rancangan Kontrak, dan bisakah rancangan surat pesanan atau SPK disebut rancangan Kontrak](../tanya-jawab/TJ-0985.md)
 - [Apakah HPS dibuat oleh jasa konsultan](../tanya-jawab/TJ-0317.md)
 - [Apakah Kabid, Kabag, dan Lurah otomatis KPA, dan apakah di Pemerintah Daerah tidak ada PPK](../tanya-jawab/TJ-0299.md)
 - [Apakah PA/KPA dapat melaksanakan tugas PPK walaupun belum memiliki sertifikat pengadaan barang/jasa?](../tanya-jawab/TJ-0428.md)
@@ -264,6 +265,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Apakah pekerjaan cukup dilaksanakan sesuai spesifikasi dalam Kontrak](../tanya-jawab/TJ-0323.md)
 - [Apakah pembangunan MCK boleh tanpa konsultan perencana dan pengawas karena tidak ada anggaran](../tanya-jawab/TJ-0606.md)
 - [Apakah sertifikat PBJ tingkat dasar terbitan tahun 2011 masih berlaku](../tanya-jawab/TJ-0964.md)
+- [Apakah spesifikasi teknis sama dengan kerangka acuan kerja (KAK)](../tanya-jawab/TJ-0986.md)
 - [Banyak PPK belum memiliki sertifikat tipologi A, B, atau C sehingga kewenangan dilimpahkan kembali kepada PA/KPA: arahan](../tanya-jawab/TJ-0585.md)
 - [Batas fungsi pendampingan ahli pengadaan, ahli hukum kontrak, dan APH dalam PBJ](../tanya-jawab/TJ-0293.md)
 - [Bentuk kontrak pembelian barang dalam pelaksanaan swakelola](../tanya-jawab/TJ-0010.md)
@@ -293,6 +295,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Mengapa negosiasi harga e-purchasing di atas Rp200 juta dilaksanakan Pokja Pemilihan dan apa kelebihannya](../tanya-jawab/TJ-0731.md)
 - [Mengubah spesifikasi belanja modal (TV 65 inci menjadi 75 inci) dengan justifikasi PPK tanpa perubahan DPA](../tanya-jawab/TJ-0272.md)
 - [Merevisi spesifikasi teknis pada e-purchasing metode pembelian langsung](../tanya-jawab/TJ-0797.md)
+- [Mini kompetisi layanan internet: spesifikasi tambahan berupa izin RUMIJA, izin jaringan, keanggotaan asosiasi, dan SKLO, dievaluasi siapa](../tanya-jawab/TJ-0988.md)
 - [PA (kepala dinas) bertindak sebagai PPK lalu menunjuk orang lain sebagai Pelaksana Tugas PPK](../tanya-jawab/TJ-0733.md)
 - [PA APBD menetapkan kepala bidang sebagai PPK: siapa yang menandatangani Kontrak](../tanya-jawab/TJ-0320.md)
 - [PA pada APBD menunjuk staf bidang bersertifikat PPK Tipe C sebagai PPK untuk paket bernilai besar, sementara SDM Tipe B masih minim](../tanya-jawab/TJ-0581.md)

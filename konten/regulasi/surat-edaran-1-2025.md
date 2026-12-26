@@ -5,6 +5,7 @@ title: Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah No
   Pengadaan Barang/Jasa Pemerintah pada Masa Transisi
 aliases:
 - ./reg-0197
+- ./reg-0481
 status_hukum: Berlaku
 tanggal_cek: '2026-11-30'
 ---
@@ -25,4 +26,5 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 ## Kutipan pasal
 
 - [angka 2 dan angka 5](../kutipan/KUT-0694.md)
+- [angka 5 huruf b c e](../kutipan/KUT-3156.md)
 - [angka 6 huruf a](../kutipan/KUT-0693.md)

@@ -48,7 +48,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 10 tautan</summary>
+<summary>Tampilkan 11 tautan</summary>
 
 - [Adendum perpanjangan waktu karena kelangkaan pasokan dan stok di lapangan: bolehkah, dan apa syaratnya](../tanya-jawab/TJ-0941.md)
 - [Adendum waktu karena keadaan kahar](../tanya-jawab/TJ-0161.md)
@@ -58,6 +58,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Curah hujan tinggi sebagai alasan keterlambatan Kontrak tahun jamak: apakah otomatis keadaan kahar](../tanya-jawab/TJ-0777.md)
 - [Langkah Penyedia setelah Kontrak diputus karena kontrak kritis: gugatan PTUN, kelemahan prosedur PPK, permintaan penundaan pencairan jaminan, dan mitigasi risiko pidana](../tanya-jawab/TJ-0305.md)
 - [Pekerjaan belum selesai karena sebagian item tidak dapat dikerjakan akibat bencana: bolehkah dibayar sesuai progres](../tanya-jawab/TJ-0980.md)
+- [Pekerjaan pengaspalan terlambat karena masalah lahan atau curah hujan tinggi: tetap didenda saat diberi kesempatan 50 hari](../tanya-jawab/TJ-0987.md)
 - [Pemutusan Kontrak konstruksi tahun jamak setelah SCM III gagal, dengan dalih penggelapan dana oleh oknum internal Penyedia, pada Kontrak yang ditandatangani sebelum Perlem 3/2026](../tanya-jawab/TJ-0304.md)
 - [Perubahan Kontrak karena kenaikan harga BBM pada Kontrak yang bahan utamanya BBM (subsidi angkutan perintis)](../tanya-jawab/TJ-0425.md)
 

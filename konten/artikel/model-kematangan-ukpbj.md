@@ -4,7 +4,7 @@ id: ART-0053
 kategori:
 - Pelaku PBJ
 tanggal_acuan: '2026-11-25'
-tanggal_reviu: '2026-12-25'
+tanggal_reviu: '2026-12-26'
 ---
 
 > [!infobox] Model Kematangan UKPBJ
@@ -39,6 +39,7 @@ Peraturan LKPP Nomor 10 Tahun 2021 tentang Unit Kerja Pengadaan Barang/Jasa memu
 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/perpres-16-2018.md)), sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 75 ayat (6) sampai dengan ayat (8).
 - Peraturan LKPP Nomor 10 Tahun 2021 tentang Unit Kerja Pengadaan Barang/Jasa ([lihat peraturan](../regulasi/peraturan-lkpp-10-2021.md)): Pasal 1 angka 23 sampai dengan angka 26, Pasal 24 sampai dengan Pasal 35, dan Lampiran II.
+- Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia LKPP Nomor 19 Tahun 2025 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-19-2025.md)): Lampiran I Bab II.
 - Keputusan Kepala LKPP Nomor 74 Tahun 2026 tentang Penilaian Indeks Tata Kelola Pengadaan Sebagai Aspek Indikator Meso Dalam Indeks Reformasi Birokrasi Tahun 2026-2029 ([lihat peraturan](../regulasi/keputusan-kepala-lkpp-74-2026.md)): Lampiran.
 
 ## Ketentuan pokok
@@ -82,6 +83,16 @@ PKP-BJ terdiri atas tiga kategori sesuai tingkat kematangan yang dicapai: PKP-BJ
 - Permohonan dapat diajukan paling cepat 1 tahun setelah pencapaian tingkat kematangan.
 - UKPBJ yang dinyatakan layak oleh LKPP diberikan sertifikat UKPBJ sebagai PKP-BJ. Prosedur penetapan dan masa berlaku sertifikatnya diatur dalam Keputusan Deputi.[^5]
 
+Kriteria penetapannya antara lain sebagai berikut.
+
+| Kriteria | Proaktif | Strategis | Unggul |
+| --- | --- | --- | --- |
+| Tujuan pengadaan yang dicapai, dari 8 tujuan | Minimal 2 | Minimal 4 | Minimal 5 |
+| Keterisian JF PPBJ terhadap penetapan kebutuhan | Minimal 60% | Minimal 70% | Minimal 80% |
+| Nilai ITKP tahun penilaian terakhir | Di atas 70 | Di atas 80 | Di atas 90 |
+
+Sumber tabel: Keputusan Deputi III LKPP Nomor 19 Tahun 2025, Lampiran I Bab II angka 2.[^10]
+
 ### Kerja sama antar-UKPBJ
 
 Kerja sama peningkatan kapabilitas dilakukan melalui skema pembinaan oleh UKPBJ Pembina kepada UKPBJ Binaan. UKPBJ yang telah menjadi PKP-BJ dapat menjadi UKPBJ Pembina. UKPBJ pemerintah provinsi yang telah mencapai paling kurang tingkat kematangan Proaktif wajib menjadi UKPBJ Pembina bagi UKPBJ kabupaten/kota di wilayahnya.[^6]
@@ -112,5 +123,6 @@ Belum ada tanya jawab dalam basis pengetahuan ini yang membahas Model Kematangan
 [^7]: Keputusan Kepala LKPP Nomor 74 Tahun 2026, Lampiran, Tabel Indikator Indeks Tata Kelola Pengadaan 2026-2029 ([lihat peraturan](../regulasi/keputusan-kepala-lkpp-74-2026.md)).
 [^8]: Keputusan Kepala LKPP Nomor 74 Tahun 2026, Lampiran, Tabel Predikat ([Keputusan Kepala LKPP 74/2026, Lampiran Tabel Predikat](../kutipan/KUT-3056.md)).
 [^9]: Keputusan Kepala LKPP Nomor 74 Tahun 2026, Lampiran, manual indikator huruf A butir 3 ([Keputusan Kepala LKPP 74/2026, Lampiran Manual Indikator huruf A butir 3 Gambaran Umum](../kutipan/KUT-3057.md)).
+[^10]: Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia LKPP Nomor 19 Tahun 2025, Lampiran I Bab II angka 2 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-19-2025.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

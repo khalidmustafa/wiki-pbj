@@ -45,6 +45,10 @@ Peraturan LKPP Nomor 7 Tahun 2021 mendefinisikan Jabatan Fungsional Pengelola Pe
 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 1 angka 18 sampai dengan angka 18d, Pasal 74, Pasal 74A, Pasal 74B, dan Pasal 91 ayat (1) huruf t.
 - Peraturan LKPP Nomor 7 Tahun 2021 tentang Sumber Daya Manusia Pengadaan Barang/Jasa ([lihat peraturan](../regulasi/peraturan-lkpp-7-2021.md)): Pasal 1 angka 9.
+- Peraturan LKPP Nomor 4 Tahun 2020 tentang Pelatihan Pengadaan Barang/Jasa ([lihat peraturan](../regulasi/peraturan-lkpp-4-2020.md)): Pasal 14 dan Pasal 17.
+- Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 6 Tahun 2026 tentang Jabatan Fungsional Pengelola Pengadaan Barang/Jasa ([lihat peraturan](../regulasi/permen-panrb-6-2026.md)): Pasal 11.
+- Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia LKPP Nomor 28 Tahun 2024 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-28-2024.md)): Lampiran I Bab II dan Bab VI.
+- Surat Edaran Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia LKPP Nomor 4 Tahun 2025 ([lihat peraturan](../regulasi/surat-edaran-4-2025.md)) dan Nomor 1 Tahun 2026 ([lihat peraturan](../regulasi/surat-edaran-1-2026.md)): angka 5.
 - Keputusan Kepala LKPP Nomor 142 Tahun 2026 tentang Perubahan atas Keputusan Kepala LKPP Nomor 201 Tahun 2024 ([lihat peraturan](../regulasi/keputusan-kepala-lkpp-142-2026.md)): Lampiran Bab II huruf A dan huruf C.
 
 ## Ketentuan pokok
@@ -64,6 +68,8 @@ Sumber daya pengelola fungsi dan sumber daya perancang kebijakan dan sistem Peng
 ### Pengelola Pengadaan Barang/Jasa
 
 Kementerian/Lembaga/Pemerintah Daerah wajib memiliki Pengelola Pengadaan Barang/Jasa sebagai Pokja Pemilihan. Pengelola Pengadaan Barang/Jasa berkedudukan di UKPBJ dan dapat ditugaskan sebagai Pejabat Pengadaan dan/atau PPK, membantu tugas PA/KPA dalam perencanaan, pengelolaan Kontrak, dan serah terima, melaksanakan persiapan pencantuman Barang/jasa dalam katalog elektronik, serta ditugaskan sebagai sumber daya pendukung ekosistem Pengadaan Barang/Jasa.[^8] Kementerian/Lembaga/Pemerintah Daerah memprioritaskan dan mengoptimalkan penugasan Pengelola Pengadaan Barang/Jasa sebagai Pokja Pemilihan/Pejabat Pengadaan.[^8]
+
+JF PPBJ juga dapat diisi melalui perpindahan dari jabatan lain. Syaratnya antara lain pengalaman di bidang pengadaan paling singkat 2 tahun, sertifikat tingkat dasar/level-1 dan/atau Sertifikat Kompetensi, serta lulus uji kompetensi.[^15] Pengalaman itu dapat berupa gabungan beberapa penugasan, misalnya sebagai PPK, Pokja Pemilihan, atau Pejabat Pengadaan, dan dihitung sejak diangkat sebagai CPNS. Sertifikat Kompetensi dari jalur ini berlaku 2 tahun dan tidak dapat diperpanjang bila pemegangnya belum diangkat.[^16]
 
 ### Personel Lainnya
 
@@ -86,6 +92,8 @@ Kementerian/Lembaga yang pengelolaan pengadaannya dilakukan oleh Personel Lainny
 
 Pelatihan Pengadaan Barang/Jasa Pemerintah diselenggarakan oleh Pusat Pelatihan SDM PBJ LKPP dan lembaga penyelenggara pelatihan yang akreditasinya ditetapkan Kepala LKPP (LPPBJ). Lembaga nonpemerintah dan organisasi kemasyarakatan di bidang pengadaan dapat ditetapkan sebagai LPPBJ bila memenuhi persyaratan. LPPBJ dengan Akreditasi A menyelenggarakan pelatihan kompetensi level-1 sampai dengan level-4, dan Akreditasi B level-1 sampai dengan level-3, di seluruh wilayah Indonesia.[^11]
 
+Peraturan LKPP Nomor 4 Tahun 2020 mewajibkan instansi/lembaga yang menyelenggarakan Pelatihan Pengadaan Barang/Jasa terakreditasi. Program pelatihannya terdiri atas program fungsional dan program teknis.[^12]
+
 ### Penghargaan dan pengaturan lebih lanjut
 
 Sumber daya pengelola fungsi Pengadaan Barang/Jasa diberikan penghargaan dan pengakuan sesuai dengan ketentuan peraturan perundang-undangan.[^8] Ketentuan lebih lanjut mengenai Sumber Daya Manusia Pengadaan Barang/Jasa ditetapkan dengan Peraturan Kepala Lembaga.[^10]
@@ -95,6 +103,10 @@ Sumber daya pengelola fungsi Pengadaan Barang/Jasa diberikan penghargaan dan pen
 ### Sertifikat
 
 Kewajiban sertifikat kompetensi bagi PPK dan kecukupan sertifikat PBJ level-1 dibahas dalam [TJ-0033](../tanya-jawab/TJ-0033.md). Masa berlaku sertifikat kompetensi PBJ dibahas dalam [TJ-0178](../tanya-jawab/TJ-0178.md). Penunjukan PPK yang belum bersertifikat kompetensi sesuai tipologi pada tahun anggaran 2027 dibahas dalam [TJ-0251](../tanya-jawab/TJ-0251.md).
+
+Sertifikasi kompetensi PPK, Pokja Pemilihan, dan Pejabat Pengadaan mengacu pada Kamus Kompetensi Teknis dalam Peraturan LKPP Nomor 3 Tahun 2023. Peserta yang mengikuti uji, terdaftar, atau dilatih berdasarkan kamus sebelumnya masih dikecualikan. Bila belum kompeten sampai dengan 31 Desember 2026, peserta itu mengikuti uji kembali berdasarkan peraturan tersebut.[^13]
+
+Pengajuan pelatihan dan/atau uji kompetensi penjenjangan JF PPBJ dan PPK kepada LKPP disertai rencana aksi pemenuhan yang telah diverifikasi LKPP. Jumlah yang difasilitasi paling banyak 200% dari kebutuhan yang belum terpenuhi.[^14]
 
 ## Pertanyaan terkait
 
@@ -122,5 +134,10 @@ Kewajiban sertifikat kompetensi bagi PPK dan kecukupan sertifikat PBJ level-1 di
 [^9]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 74B ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 74B](../kutipan/KUT-2104.md)).
 [^10]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 91 ayat (1) huruf t ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 91 ayat 1](../kutipan/KUT-2091.md)).
 [^11]: Keputusan Kepala LKPP Nomor 142 Tahun 2026, Lampiran Bab II huruf A dan huruf C angka 4 dan angka 5 ([Keputusan Kepala LKPP 142/2026, Lampiran Bab II huruf A dan huruf C angka 4 5](../kutipan/KUT-3111.md)); penetapan akreditasi pada Gambar 3.2 ([lihat peraturan](../regulasi/keputusan-kepala-lkpp-142-2026.md)).
+[^12]: Peraturan LKPP Nomor 4 Tahun 2020, Pasal 14 ayat (2) ([Peraturan LKPP 4/2020, Pasal 14](../kutipan/KUT-3125.md)) dan Pasal 17 ayat (1) ([Peraturan LKPP 4/2020, Pasal 17](../kutipan/KUT-3126.md)).
+[^13]: Surat Edaran Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia LKPP Nomor 1 Tahun 2026, angka 5 ([Surat Edaran 1/2026, angka 5](../kutipan/KUT-3134.md)).
+[^14]: Surat Edaran Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia LKPP Nomor 4 Tahun 2025, angka 5 huruf c sampai dengan huruf e ([Surat Edaran 4/2025, angka 5 huruf c d](../kutipan/KUT-3157.md), [Surat Edaran 4/2025, angka 5 huruf e](../kutipan/KUT-3158.md)).
+[^15]: Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 6 Tahun 2026, Pasal 11 ayat (1) ([Permen PANRB 6/2026, Pasal 11 ayat 1 huruf e f h i](../kutipan/KUT-2540.md)).
+[^16]: Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia LKPP Nomor 28 Tahun 2024, Lampiran I Bab II huruf C angka 5 ([Keputusan Deputi LKPP 28/2024, Lampiran I Bab II huruf C angka 5](../kutipan/KUT-3162.md)) dan Bab VI huruf A angka 2 dan angka 3 ([Keputusan Deputi LKPP 28/2024, Lampiran I Bab VI huruf A angka 2 3](../kutipan/KUT-3163.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

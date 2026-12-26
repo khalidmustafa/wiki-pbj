@@ -71,6 +71,7 @@ title: 'Kategori: Pelaksanaan dan Serah Terima'
 - [Lanjutan TJ-0463: dokumen sesuai KAK dan dipakai, tetapi penggantian tenaga ahli tidak sesuai syarat SSUK dan SSKK](../tanya-jawab/TJ-0521.md)
 - [Lanjutan TJ-0908 dan TJ-0911: dampak hukum bagi PPK yang menandatangani Kontrak tanpa memastikan SBU Penyedia masih berlaku](../tanya-jawab/TJ-0914.md)
 - [Lanjutan TJ-0908: SBU Penyedia baru diketahui habis saat pengajuan termin dan pekerjaan sudah selesai](../tanya-jawab/TJ-0911.md)
+- [Lokasi pengiriman kendaraan dipindah atas perintah pimpinan di akhir Desember: ulang pengadaan atau adendum Kontrak pengiriman](../tanya-jawab/TJ-0984.md)
 - [Makan minum rapat Rp9 juta dengan nota pembelian: apakah perlu berita acara serah terima dan berita acara pemeriksaan, atau itu hanya untuk belanja modal](../tanya-jawab/TJ-0853.md)
 - [Masa berlaku Kontrak di SSKK Surat Pesanan dimulai setelah jadwal pelaksanaan selesai: perlukah adendum](../tanya-jawab/TJ-0851.md)
 - [Mekanisme dan batas kewenangan PPK dalam perubahan Kontrak (CCO/adendum) pekerjaan konstruksi karena perubahan kondisi lapangan](../tanya-jawab/TJ-0816.md)

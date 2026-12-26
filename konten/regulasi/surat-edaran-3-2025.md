@@ -4,6 +4,7 @@ title: Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah No
   Barang/Jasa Pemerintah
 aliases:
 - ./reg-0325
+- ./reg-0482
 status_hukum: Berlaku
 tanggal_cek: '2026-12-25'
 ---

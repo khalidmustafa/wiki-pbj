@@ -47,7 +47,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 19 tautan</summary>
+<summary>Tampilkan 21 tautan</summary>
 
 - [Adendum perpanjangan waktu karena kelangkaan pasokan dan stok di lapangan: bolehkah, dan apa syaratnya](../tanya-jawab/TJ-0941.md)
 - [Apakah Penyedia dapat mengajukan serah terima pertama (PHO) pada progres pekerjaan 98 persen](../tanya-jawab/TJ-0286.md)
@@ -58,8 +58,10 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Bolehkah Kontrak ditandatangani November dengan waktu pelaksanaan sampai Desember](../tanya-jawab/TJ-0026.md)
 - [Contoh bunyi adendum pemberian kesempatan](../tanya-jawab/TJ-0217.md)
 - [Keterlambatan Kontrak konstruksi APBD karena perubahan volume, hujan, dan jalan umum rusak: perpanjangan waktu atau pemberian kesempatan dengan denda](../tanya-jawab/TJ-0845.md)
+- [Kontrak pengadaan barang diputus karena barang terlambat dikirim 2 hari, sedangkan pemberian kesempatan diatur di SSUK tetapi tidak disebut di SSKK: apa langkah Penyedia](../tanya-jawab/TJ-1000.md)
 - [Lanjutan TJ-0935: penalti kontraktual pada setiap kegagalan SCM I–III dan klausul ganti rugi kompensatoris atas pemutusan Kontrak karena wanprestasi Penyedia](../tanya-jawab/TJ-0936.md)
 - [Pekerjaan pengaspalan jalan dengan progres di bawah 70%: diberi kesempatan atau langsung diputus](../tanya-jawab/TJ-0981.md)
+- [Pekerjaan pengaspalan terlambat karena masalah lahan atau curah hujan tinggi: tetap didenda saat diberi kesempatan 50 hari](../tanya-jawab/TJ-0987.md)
 - [Pekerjaan tetap tidak selesai setelah kesempatan 50 hari, dan adendum belum dibuat sebelum waktunya lewat](../tanya-jawab/TJ-0022.md)
 - [Pembayaran jasa konsultansi perencanaan ditolak karena BAST bertanggal satu hari setelah Kontrak berakhir](../tanya-jawab/TJ-0484.md)
 - [Pemberian kesempatan 50 hari pada Kontrak lumsum jasa konsultansi perancangan yang akan melewati tahun anggaran: apakah prosedurnya sama dengan pekerjaan konstruksi](../tanya-jawab/TJ-0982.md)

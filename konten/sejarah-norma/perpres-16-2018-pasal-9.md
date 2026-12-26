@@ -212,7 +212,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 52 tautan</summary>
+<summary>Tampilkan 53 tautan</summary>
 
 - [Apakah KPA hanya ada pada pekerjaan yang dibiayai APBN](../tanya-jawab/TJ-0532.md)
 - [Apakah Kabid, Kabag, dan Lurah otomatis KPA, dan apakah di Pemerintah Daerah tidak ada PPK](../tanya-jawab/TJ-0299.md)
@@ -235,6 +235,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [KPA ditetapkan setelah anggaran disahkan, padahal perencanaan pengadaan disusun sebelumnya](../tanya-jawab/TJ-0247.md)
 - [KPA meneruskan kewenangan delegasi PA kepada PPK](../tanya-jawab/TJ-0208.md)
 - [Kabid, Kabag, dan Lurah sebagai KPA, serta keberadaan PPK di pemerintah kabupaten (termasuk Permendagri 77/2020)](../tanya-jawab/TJ-0300.md)
+- [Kapan RUP harus diumumkan dan apakah berlaku untuk semua kegiatan](../tanya-jawab/TJ-0336.md)
 - [Kedudukan KPA dibandingkan PA](../tanya-jawab/TJ-0160.md)
 - [Kepala bidang tanpa pelimpahan KPA yang menyusun perencanaan, HPS, spesifikasi/KAK, dan rancangan Kontrak: disebut apa](../tanya-jawab/TJ-0319.md)
 - [Kewenangan Plt kepala perangkat daerah menetapkan PPK](../tanya-jawab/TJ-0116.md)

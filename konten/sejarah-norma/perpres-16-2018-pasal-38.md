@@ -253,7 +253,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 43 tautan</summary>
+<summary>Tampilkan 44 tautan</summary>
 
 - [Afirmasi pelaku usaha lokal pada mini kompetisi barang (paket sembako HPS Rp208 juta)](../tanya-jawab/TJ-0783.md)
 - [Apakah Perpres PBJ dan proses tender berlaku di lingkungan TNI](../tanya-jawab/TJ-0755.md)
@@ -291,6 +291,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Penunjukan Langsung pekerjaan konstruksi Rp12 miliar dimenangkan BUMN Karya: sah?](../tanya-jawab/TJ-0724.md)
 - [Penunjukan Langsung servis alat kepada pemegang LoA/sole agent: kriteria Pasal 38 ayat (5), bukan LoA](../tanya-jawab/TJ-0688.md)
 - [Perpanjangan lisensi software tidak otomatis termasuk pengadaan yang dikecualikan](../tanya-jawab/TJ-0222.md)
+- [Petugas shift Data Center (16 personel eksisting) selama transisi 2 bulan sambil menunggu tender 2027: bolehkah pengadaan langsung kontrak perorangan per personel oleh Pejabat Pengadaan untuk menghindari management fee](../tanya-jawab/TJ-0999.md)
 - [Ruang lingkup afirmasi pelaku usaha lokal: semua metode untuk pekerjaan konstruksi, semua jenis untuk pengadaan langsung](../tanya-jawab/TJ-0292.md)
 - [Sewa gedung kantor di bawah Rp200 juta dari pemilik perorangan: wajib Pengadaan Langsung di SPSE transaksional atau sewa langsung](../tanya-jawab/TJ-0346.md)
 - [Sewa helikopter sebagai pengadaan dikecualikan](../tanya-jawab/TJ-0097.md)

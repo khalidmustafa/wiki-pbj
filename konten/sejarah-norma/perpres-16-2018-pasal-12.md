@@ -57,6 +57,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Apakah e-purchasing barang/jasa lainnya di bawah Rp200 juta wajib dilaksanakan Pejabat Pengadaan](../tanya-jawab/TJ-0613.md)
 - [BLUD: apakah pengadaan barang/jasa lainnya di atas Rp200 juta juga diproses Pokja Pemilihan](../tanya-jawab/TJ-0547.md)
 - [Bukti dokumen bahwa Pejabat Pengadaan melaksanakan Penunjukan Langsung, di bawah dan di atas 10 juta](../tanya-jawab/TJ-0737.md)
+- [Petugas shift Data Center (16 personel eksisting) selama transisi 2 bulan sambil menunggu tender 2027: bolehkah pengadaan langsung kontrak perorangan per personel oleh Pejabat Pengadaan untuk menghindari management fee](../tanya-jawab/TJ-0999.md)
 - [Transaksi e-purchasing kedua untuk tambahan jam sewa alat berat oleh Pejabat Pengadaan: pemecahan paket atau tidak](../tanya-jawab/TJ-0847.md)
 
 > Ringkasan perubahan di halaman ini adalah alat bantu baca, bukan bunyi norma. Sumber hukum adalah naskah resmi di JDIH.

@@ -113,7 +113,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 27 tautan</summary>
+<summary>Tampilkan 28 tautan</summary>
 
 - [Adendum volume Surat Pesanan setelah BAST](../tanya-jawab/TJ-0632.md)
 - [Anomali fitur e-Audit Katalog Elektronik (perubahan harga, transaksi berulang, produk baru tayang, kecepatan persetujuan, kesamaan alamat IP): ketentuan apa yang diuji APIP](../tanya-jawab/TJ-0922.md)
@@ -139,6 +139,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Pengadaan AC central disatukan dalam satu paket dengan pekerjaan konstruksi](../tanya-jawab/TJ-0892.md)
 - [Pengadaan alat dan bahan di atas Rp100 juta dari beberapa toko karena barang tidak tersedia di satu penyedia](../tanya-jawab/TJ-0796.md)
 - [Pengadaan perawatan kendaraan dinas setahun Rp400 juta saat jenis kerusakan dan suku cadang belum diketahui](../tanya-jawab/TJ-0350.md)
+- [Petugas shift Data Center (16 personel eksisting) selama transisi 2 bulan sambil menunggu tender 2027: bolehkah pengadaan langsung kontrak perorangan per personel oleh Pejabat Pengadaan untuk menghindari management fee](../tanya-jawab/TJ-0999.md)
 - [SKP pada pengadaan langsung jasa konsultansi konstruksi dan langkah Pejabat Pengadaan bila SKP penyedia lokal penuh (afirmasi pelaku usaha lokal)](../tanya-jawab/TJ-0458.md)
 - [Satu Kontrak dibiayai dari dua kegiatan sehingga termin 1 dibayar dengan lebih dari satu SPM](../tanya-jawab/TJ-0658.md)
 - [Transaksi e-purchasing kedua untuk tambahan jam sewa alat berat oleh Pejabat Pengadaan: pemecahan paket atau tidak](../tanya-jawab/TJ-0847.md)

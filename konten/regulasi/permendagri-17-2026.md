@@ -26,6 +26,7 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [Lampiran angka 3.2.2.1.3.1 huruf g](../kutipan/KUT-0556.md)
 - [Lampiran angka 3.3.1.2.1 huruf c](../kutipan/KUT-0557.md)
 - [Lampiran angka 3.3.1.2.2 huruf d](../kutipan/KUT-0558.md)
+- [Lampiran angka 3.3.1.5 huruf a angka 7 huruf b angka 1 huruf c angka 10](../kutipan/KUT-3133.md)
 - [Lampiran angka 4.1.2 huruf q angka 1 5](../kutipan/KUT-0559.md)
 - [Lampiran angka 4.6](../kutipan/KUT-0553.md)
 - [Lampiran angka 5.2.10](../kutipan/KUT-0554.md)

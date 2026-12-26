@@ -143,7 +143,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 24 tautan</summary>
+<summary>Tampilkan 25 tautan</summary>
 
 - [Apakah BLU/BLUD tetap wajib menggunakan produk dalam negeri dan produk usaha mikro, usaha kecil, dan koperasi walaupun pengadaannya dikecualikan](../tanya-jawab/TJ-0855.md)
 - [Apakah Perpres PBJ dan proses tender berlaku di lingkungan TNI](../tanya-jawab/TJ-0755.md)
@@ -165,6 +165,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Perpanjangan lisensi software tidak otomatis termasuk pengadaan yang dikecualikan](../tanya-jawab/TJ-0222.md)
 - [Proses pengadaan jasa notaris (akta perjanjian) senilai sekitar Rp125 juta](../tanya-jawab/TJ-0525.md)
 - [Proses pengadaan sewa gedung kantor](../tanya-jawab/TJ-0039.md)
+- [RSUD tidak dapat memenuhi target 95% belanja produk dalam negeri karena reagen, obat, dan bahan habis pakai masih impor: cara memetakan dan dasar penggunaan produk impor](../tanya-jawab/TJ-0928.md)
 - [Ruang lingkup berlakunya Perpres PBJ](../tanya-jawab/TJ-0108.md)
 - [Sewa gedung kantor di bawah Rp200 juta dari pemilik perorangan: wajib Pengadaan Langsung di SPSE transaksional atau sewa langsung](../tanya-jawab/TJ-0346.md)
 - [Sewa helikopter sebagai pengadaan dikecualikan](../tanya-jawab/TJ-0097.md)

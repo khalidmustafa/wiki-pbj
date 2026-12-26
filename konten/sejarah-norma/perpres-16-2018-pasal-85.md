@@ -84,6 +84,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 
 - [Kontrak konstruksi 2025 diputus karena kesalahan Penyedia setelah termin 32%, Penyedia tetap bekerja pada 2026 tanpa SPK hingga bobot 58% lalu mensomasi Pemda: bagaimana administrasi pembayarannya](../tanya-jawab/TJ-0571.md)
 - [Kontrak konstruksi diputus karena tidak sesuai spesifikasi dan waktu habis, belum dibayar, lalu bangunannya dilanjutkan Pemda dengan struktur lama: masih adakah hak Penyedia atas pembayaran](../tanya-jawab/TJ-0923.md)
+- [Kontrak pengadaan barang diputus karena barang terlambat dikirim 2 hari, sedangkan pemberian kesempatan diatur di SSUK tetapi tidak disebut di SSKK: apa langkah Penyedia](../tanya-jawab/TJ-1000.md)
 - [Langkah Penyedia setelah Kontrak diputus karena kontrak kritis: gugatan PTUN, kelemahan prosedur PPK, permintaan penundaan pencairan jaminan, dan mitigasi risiko pidana](../tanya-jawab/TJ-0305.md)
 - [Lanjutan lahan pengganti Kontrak lumsum: harga baru vegetasi sedang–berat ditolak PPK karena batas Rp35 juta/hektare](../tanya-jawab/TJ-0432.md)
 - [Pemutusan Kontrak konstruksi tahun jamak setelah SCM III gagal, dengan dalih penggelapan dana oleh oknum internal Penyedia, pada Kontrak yang ditandatangani sebelum Perlem 3/2026](../tanya-jawab/TJ-0304.md)

@@ -174,9 +174,10 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 29 tautan</summary>
+<summary>Tampilkan 30 tautan</summary>
 
 - [Adendum volume Surat Pesanan setelah BAST](../tanya-jawab/TJ-0632.md)
+- [Apa yang dimaksud rancangan Kontrak, dan bisakah rancangan surat pesanan atau SPK disebut rancangan Kontrak](../tanya-jawab/TJ-0985.md)
 - [Apakah Kontrak e-purchasing (Surat Pesanan) dapat dibatalkan](../tanya-jawab/TJ-0354.md)
 - [Belanja modal Rp7 juta: SPM LS nonkontrak dan pembayaran talangan kepada pihak yang menalangi](../tanya-jawab/TJ-0657.md)
 - [Bentuk Kontrak dan tata cara pengadaan langsung jasa konsultansi untuk konsultan perorangan](../tanya-jawab/TJ-0607.md)

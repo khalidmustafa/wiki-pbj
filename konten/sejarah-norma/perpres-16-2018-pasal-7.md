@@ -140,7 +140,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 33 tautan</summary>
+<summary>Tampilkan 34 tautan</summary>
 
 - [Anomali fitur e-Audit Katalog Elektronik (perubahan harga, transaksi berulang, produk baru tayang, kecepatan persetujuan, kesamaan alamat IP): ketentuan apa yang diuji APIP](../tanya-jawab/TJ-0922.md)
 - [Apakah ASN boleh menjadi penyedia perorangan, termasuk melalui e-purchasing?](../tanya-jawab/TJ-0420.md)
@@ -151,6 +151,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Bolehkah PNS, PPPK, TNI, atau Polri memiliki usaha sampingan (perusahaan atau CV) untuk ikut tender pengadaan barang/jasa](../tanya-jawab/TJ-0449.md)
 - [Bolehkah PPK di BP2JK menjadi Pokja Pemilihan untuk paket pengadaan unit organisasi lain (Bina Marga, SDA, Cipta Karya, Prasarana Strategis)](../tanya-jawab/TJ-0448.md)
 - [Bolehkah Pokja Pemilihan mempersyaratkan surat dukungan bahan](../tanya-jawab/TJ-0358.md)
+- [Bolehkah RAB kontrak EO sosialisasi memuat transport panitia dari satker pengguna anggaran](../tanya-jawab/TJ-0464.md)
 - [Dalam pemeriksaan ditemukan rincian penawaran pemenang sama dengan rincian HPS: apakah dapat menjadi dugaan persekongkolan](../tanya-jawab/TJ-0530.md)
 - [Film promosi wisata daerah melalui Swakelola tipe III kepada ormas yang dimasuki calon pelaksana pilihan kepala daerah, di luar Renja dan KUA-PPAS, dengan SPJ tidak sesuai penerimaan riil: bagian mana yang berpotensi pidana](../tanya-jawab/TJ-0848.md)
 - [Intervensi pihak tertentu dalam pemilihan Penyedia Swakelola](../tanya-jawab/TJ-0079.md)

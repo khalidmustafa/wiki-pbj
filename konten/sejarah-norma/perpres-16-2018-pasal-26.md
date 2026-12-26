@@ -175,7 +175,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 25 tautan</summary>
+<summary>Tampilkan 26 tautan</summary>
 
 - [Apa itu HPS: pengertian, kerahasiaan, dan fungsinya](../tanya-jawab/TJ-0753.md)
 - [Apakah pemeriksa eksternal seperti BPK berwenang menyatakan HPS terlalu tinggi atau terdapat mark up harga pada HPS](../tanya-jawab/TJ-0493.md)
@@ -198,6 +198,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Pengadaan ATK rutin di atas Rp10 juta wajib HPS, termasuk acuan harga pada e-purchasing](../tanya-jawab/TJ-0695.md)
 - [Pengadaan asuransi dengan premi di atas Rp1 miliar per tahun: apakah perlu HPS](../tanya-jawab/TJ-0955.md)
 - [Pengadaan langsung jasa lainnya perorangan Rp48 juta lewat pencatatan: dokumen apa saja selain bukti pembayaran](../tanya-jawab/TJ-0608.md)
+- [Petugas shift Data Center (16 personel eksisting) selama transisi 2 bulan sambil menunggu tender 2027: bolehkah pengadaan langsung kontrak perorangan per personel oleh Pejabat Pengadaan untuk menghindari management fee](../tanya-jawab/TJ-0999.md)
 - [Rincian HPS dibocorkan Pokja kepada satu peserta: sanksi bagi peserta dan Pokja Pemilihan](../tanya-jawab/TJ-0747.md)
 - [Survei harga barang secara online sebagai dasar HPS ketika harga online berbeda dengan harga offline](../tanya-jawab/TJ-0461.md)
 - [Survei harga lapangan untuk HPS e-purchasing](../tanya-jawab/TJ-0212.md)
