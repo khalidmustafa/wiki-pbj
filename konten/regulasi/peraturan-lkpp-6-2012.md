@@ -22,4 +22,11 @@ tanggal_cek: '2026-12-26'
 
 **Dicabut dengan:**
 
-- Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 14 Tahun 2012 tentang Petunjuk Teknis Peraturan Presiden Nomor 70 Tahun 2012 tentang Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 14 Tahun 2012 tentang Petunjuk Teknis Peraturan Presiden Nomor 70 Tahun 2012 tentang Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/peraturan-lkpp-14-2012.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2012-08-09** · Peraturan ini · Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 6 Tahun 2012 tentang Petunjuk Teknis Peraturan Presiden Nomor 70 Tahun 2012 tentang Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah
+- **2012-12-11** · Dicabut dengan · [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 14 Tahun 2012 tentang Petunjuk Teknis Peraturan Presiden Nomor 70 Tahun 2012 tentang Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/peraturan-lkpp-14-2012.md)

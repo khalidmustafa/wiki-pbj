@@ -29,3 +29,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 
 - **2019-12-23** · Peraturan ini · Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 75 Tahun 2019 tentang Sistem Manajemen Mutu Sertifikasi Pengadaan Barang/Jasa
 - **2022-03-01** · Dicabut dengan · [Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2022 tentang Sistem Manajemen Mutu Sertifikasi Kompetensi Pengadaan Barang/Jasa Pemerintah](../regulasi/keputusan-deputi-lkpp-2-2022.md)
+
+## Kutipan pasal
+
+- [Lampiran IV angka 3.1 angka 5](../kutipan/KUT-3243.md)

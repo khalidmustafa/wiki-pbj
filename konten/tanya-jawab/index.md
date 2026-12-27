@@ -2,7 +2,7 @@
 title: Tanya jawab
 ---
 
-Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 990. Satu tanya jawab dapat muncul di lebih dari satu kategori.
+Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 992. Satu tanya jawab dapat muncul di lebih dari satu kategori.
 
 **Kategori:** [Asas dan Kebijakan](#asas-dan-kebijakan) · [Pelaku PBJ](#pelaku-pbj) · [Perencanaan](#perencanaan) · [Persiapan Pengadaan](#persiapan-pengadaan) · [Pemilihan Penyedia](#pemilihan-penyedia) · [E-purchasing dan Katalog](#e-purchasing-dan-katalog) · [Swakelola](#swakelola) · [Kontrak](#kontrak) · [Pelaksanaan dan Serah Terima](#pelaksanaan-dan-serah-terima) · [Pembayaran dan Jaminan](#pembayaran-dan-jaminan) · [Sanksi dan Pengawasan](#sanksi-dan-pengawasan) · [Usaha Kecil dan Produk Dalam Negeri](#usaha-kecil-dan-produk-dalam-negeri)
 
@@ -162,6 +162,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Apakah pejabat Plt dapat menandatangani SPM](./TJ-0499.md)
 - [Apakah pembangunan gedung kantor setelah kebakaran dapat dilakukan melalui pengadaan dalam penanganan keadaan darurat](./TJ-0283.md)
 - [Apakah pengadaan barang diperiksa tim teknis sebelum barang diadakan atau setelah barang ada](./TJ-0435.md)
+- [Apakah penyelenggara bimbingan teknis PBJ wajib terakreditasi LKPP](./TJ-1001.md)
 - [Apakah Plt mendapat tunjangan](./TJ-0349.md)
 - [Apakah Plt/Plh dapat menandatangani kontrak](./TJ-0205.md)
 - [Apakah PPK (pejabat penandatangan Kontrak) sama dengan PPK (Pejabat Pembuat Komitmen)](./TJ-0740.md)
@@ -176,6 +177,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Apakah PPK wajib mendapat persetujuan PA sebelum menetapkan SPPBJ atau Surat Pesanan atas hasil pemilihan](./TJ-0625.md)
 - [Apakah PPTK wajib menandatangani kontrak pengadaan](./TJ-0005.md)
 - [Apakah satu pejabat dapat menjadi PPK pada beberapa DIPA](./TJ-0489.md)
+- [Apakah sertifikat ahli pengadaan L2, L4, dan L5 masih berlaku](./TJ-1002.md)
 - [Apakah sertifikat PBJ tingkat dasar terbitan tahun 2011 masih berlaku](./TJ-0964.md)
 - [Apakah Surat Perintah Tugas cukup sebagai dasar Pokja Pemilihan tanpa SK penetapan Pokja](./TJ-0008.md)
 - [Arti komitmen dalam jabatan PPK dan hubungannya dengan penandatanganan kontrak](./TJ-0118.md)

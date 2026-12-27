@@ -49,6 +49,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 
 ## Tanya jawab terkait
 
+- [Apakah sertifikat ahli pengadaan L2, L4, dan L5 masih berlaku](../tanya-jawab/TJ-1002.md)
 - [Tim teknis yang diangkat PPK belum memiliki sertifikat PBJ: bolehkah](../tanya-jawab/TJ-0339.md)
 
 > Ringkasan perubahan di halaman ini adalah alat bantu baca, bukan bunyi norma. Sumber hukum adalah naskah resmi di JDIH.

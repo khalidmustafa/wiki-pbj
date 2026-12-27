@@ -22,6 +22,7 @@ tanggal_cek: '2026-10-23'
 - [Peraturan Presiden Nomor 4 Tahun 2015 tentang Perubahan Keempat atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-4-2015.md)
 - [Peraturan Presiden Nomor 172 Tahun 2014 tentang Perubahan Ketiga atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-172-2014.md)
 - [Peraturan Presiden Nomor 70 Tahun 2012 tentang Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-70-2012.md)
+- [Peraturan Presiden Nomor 35 Tahun 2011 tentang Perubahan atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-35-2011.md)
 - [Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-54-2010.md)
 
 **Diubah dengan:**
@@ -34,6 +35,7 @@ tanggal_cek: '2026-10-23'
 Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
 
 - **2010-08-06** · Mencabut · [Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-54-2010.md)
+- **2011-06-30** · Mencabut · [Peraturan Presiden Nomor 35 Tahun 2011 tentang Perubahan atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-35-2011.md)
 - **2012-08-01** · Mencabut · [Peraturan Presiden Nomor 70 Tahun 2012 tentang Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-70-2012.md)
 - **2014-12-01** · Mencabut · [Peraturan Presiden Nomor 172 Tahun 2014 tentang Perubahan Ketiga atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-172-2014.md)
 - **2015-01-16** · Mencabut · [Peraturan Presiden Nomor 4 Tahun 2015 tentang Perubahan Keempat atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](../regulasi/perpres-4-2015.md)

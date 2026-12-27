@@ -60,3 +60,4 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 - [Pasal 4 ayat 2 3](../kutipan/KUT-0492.md)
 - [Pasal 11 ayat 1 dan 3](../kutipan/KUT-0493.md)
 - [Pasal 14 ayat 2 Pasal 22 ayat 1 3 4](../kutipan/KUT-0570.md)
+- [Pasal 23](../kutipan/KUT-3237.md)

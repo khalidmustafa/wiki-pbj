@@ -19,6 +19,10 @@ tanggal_cek: '2026-12-26'
 
 ## Riwayat perubahan
 
+**Mencabut:**
+
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 8 Tahun 2010 tentang Sertifikasi Keahlian Pengadaan Barang/Jasa Pemerintah](../regulasi/peraturan-lkpp-8-2010.md)
+
 **Dicabut dengan:**
 
 - [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 23 Tahun 2015 tentang Petunjuk Teknis Operasional Sertifikasi Keahlian Tingkat Dasar Pengadaan Barang/Jasa Pemerintah](../regulasi/peraturan-lkpp-23-2015.md)
@@ -27,5 +31,6 @@ tanggal_cek: '2026-12-26'
 
 Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
 
+- **2010-12-31** · Mencabut · [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 8 Tahun 2010 tentang Sertifikasi Keahlian Pengadaan Barang/Jasa Pemerintah](../regulasi/peraturan-lkpp-8-2010.md)
 - **2014-04-21** · Peraturan ini · Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 9 Tahun 2014 tentang Petunjuk Teknis Operasional Sertifikasi Keahlian Pengadaan Barang/Jasa Pemerintah
 - **2015-10-23** · Dicabut dengan · [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 23 Tahun 2015 tentang Petunjuk Teknis Operasional Sertifikasi Keahlian Tingkat Dasar Pengadaan Barang/Jasa Pemerintah](../regulasi/peraturan-lkpp-23-2015.md)

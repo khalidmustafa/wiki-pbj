@@ -22,4 +22,11 @@ tanggal_cek: '2026-12-26'
 
 **Dicabut dengan:**
 
-- Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 16/SE/M/2022 tentang Susunan Tenaga Ahli Penyedia Jasa Konsultansi Pengawasan Konstruksi di Kementerian Pekerjaan Umum dan Perumahan Rakyat
+- [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 16/SE/M/2022 tentang Susunan Tenaga Ahli Penyedia Jasa Konsultansi Pengawasan Konstruksi di Kementerian Pekerjaan Umum dan Perumahan Rakyat](../regulasi/surat-edaran-16-se-m-2022.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2019-11-18** · Peraturan ini · Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 21/SE/M/2019 tentang Standar Susunan Tenaga Ahli untuk Pengawasan Pekerjaan Konstruksi melalui Penyedia Jasa
+- **2022-08-04** · Dicabut dengan · [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 16/SE/M/2022 tentang Susunan Tenaga Ahli Penyedia Jasa Konsultansi Pengawasan Konstruksi di Kementerian Pekerjaan Umum dan Perumahan Rakyat](../regulasi/surat-edaran-16-se-m-2022.md)

@@ -25,6 +25,7 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 
 ## Kutipan pasal
 
+- [angka 5 huruf a](../kutipan/KUT-3241.md)
 - [angka 5 huruf c d](../kutipan/KUT-3157.md)
 - [angka 5 huruf e](../kutipan/KUT-3158.md)
 - [angka 5 huruf h i](../kutipan/KUT-3153.md)

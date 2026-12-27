@@ -33,6 +33,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 
 ## Kutipan pasal
 
+- [Lampiran Bab I huruf F angka 4](../kutipan/KUT-3240.md)
 - [Lampiran Bab II huruf A dan huruf C angka 4 5](../kutipan/KUT-3111.md)
 - [Lampiran Bab II huruf D angka 2 dan Bab III huruf A angka 1 huruf b angka 5](../kutipan/KUT-3113.md)
 - [Lampiran Bab III huruf A angka 1 huruf a angka 2](../kutipan/KUT-3112.md)

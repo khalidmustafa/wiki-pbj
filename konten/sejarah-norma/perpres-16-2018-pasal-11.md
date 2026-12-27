@@ -241,7 +241,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 106 tautan</summary>
+<summary>Tampilkan 107 tautan</summary>
 
 - [Apa yang dimaksud rancangan Kontrak, dan bisakah rancangan surat pesanan atau SPK disebut rancangan Kontrak](../tanya-jawab/TJ-0985.md)
 - [Apakah HPS dibuat oleh jasa konsultan](../tanya-jawab/TJ-0317.md)
@@ -265,6 +265,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Apakah pekerjaan cukup dilaksanakan sesuai spesifikasi dalam Kontrak](../tanya-jawab/TJ-0323.md)
 - [Apakah pembangunan MCK boleh tanpa konsultan perencana dan pengawas karena tidak ada anggaran](../tanya-jawab/TJ-0606.md)
 - [Apakah sertifikat PBJ tingkat dasar terbitan tahun 2011 masih berlaku](../tanya-jawab/TJ-0964.md)
+- [Apakah sertifikat ahli pengadaan L2, L4, dan L5 masih berlaku](../tanya-jawab/TJ-1002.md)
 - [Apakah spesifikasi teknis sama dengan kerangka acuan kerja (KAK)](../tanya-jawab/TJ-0986.md)
 - [Banyak PPK belum memiliki sertifikat tipologi A, B, atau C sehingga kewenangan dilimpahkan kembali kepada PA/KPA: arahan](../tanya-jawab/TJ-0585.md)
 - [Batas fungsi pendampingan ahli pengadaan, ahli hukum kontrak, dan APH dalam PBJ](../tanya-jawab/TJ-0293.md)

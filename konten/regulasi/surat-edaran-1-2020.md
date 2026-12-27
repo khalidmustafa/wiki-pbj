@@ -4,6 +4,7 @@ title: Surat Edaran Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem In
   Verifikasi Dokumen Pelaku Usaha pada Layanan Pengadaan Secara Elektronik
 aliases:
 - ./reg-0686
+- ./reg-0690
 - ./reg-0696
 status_hukum: Tidak berlaku (masa berlaku berakhir)
 tanggal_cek: '2026-12-26'

@@ -4,7 +4,7 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 664. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 695. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
 ## Undang-Undang (74)
@@ -136,7 +136,7 @@ Jumlah peraturan: 664. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Pemerintah Nomor 55 Tahun 1957 tentang Perubahan Peraturan Pemerintah No. 7 Tahun 1952 (Lembaran-Negara Tahun 1952 No. 11) tentang Pembelian Barang-Barang untuk Perlengkapan Jawatan-Jawatan dan Organisasi-Organisasi Pemerintah](./pp-55-1957.md) _(Dicabut)_
 - [Peraturan Pemerintah Nomor 7 Tahun 1952 tentang Pembelian Barang-Barang untuk Perlengkapan Jawatan-Jawatan dan Organisasi-Organisasi Pemerintah](./pp-7-1952.md) _(Dicabut)_
 
-## Peraturan Presiden (33)
+## Peraturan Presiden (34)
 
 - [Peraturan Presiden Nomor 26 Tahun 2026 tentang Pengadaan Minyak Bumi, Bahan Bakar Minyak, dan/atau Liquefied Petroleum Gas untuk Ketahanan Energi Nasional](./perpres-26-2026.md) _(Berlaku)_
 - [Peraturan Presiden Nomor 21 Tahun 2026 tentang Penugasan Khusus dalam Rangka Percepatan Pelaksanaan Pembangunan Infrastruktur](./perpres-21-2026.md) _(Berlaku)_
@@ -168,6 +168,7 @@ Jumlah peraturan: 664. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Presiden Nomor 84 Tahun 2012 tentang Pengadaan Barang/Jasa Pemerintah dalam Rangka Percepatan Pembangunan Provinsi Papua dan Provinsi Papua Barat](./perpres-84-2012.md) _(Dicabut)_
 - [Peraturan Presiden Nomor 71 Tahun 2012 tentang Penyelenggaraan Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum](./perpres-71-2012.md) _(Dicabut)_
 - [Peraturan Presiden Nomor 70 Tahun 2012 tentang Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](./perpres-70-2012.md) _(Dicabut)_
+- [Peraturan Presiden Nomor 35 Tahun 2011 tentang Perubahan atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](./perpres-35-2011.md) _(Dicabut)_
 - [Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](./perpres-54-2010.md) _(Dicabut)_
 - [Peraturan Presiden Nomor 106 Tahun 2007 tentang Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah](./perpres-106-2007.md) _(Berlaku dengan perubahan)_
 - [Peraturan Presiden Nomor 95 Tahun 2007 tentang Perubahan Ketujuh atas Keputusan Presiden Nomor 80 Tahun 2003 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Pemerintah](./perpres-95-2007.md) _(Dicabut)_
@@ -190,7 +191,7 @@ Jumlah peraturan: 664. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Keputusan Presiden Nomor 14 Tahun 1971 tentang Pedoman Pelaksanaan Anggaran Pendapatan dan Belandja Negara Tahun 1971/1972](./keppres-14-1971.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Keputusan Presiden Nomor 33 Tahun 1969 tentang Pedoman Pelaksanaan Anggaran dan Pendapatan dan Belanja Negara Tahun 1969/1970](./keppres-33-1969.md) _(Tidak berlaku (masa berlaku berakhir))_
 
-## Peraturan Menteri (146)
+## Peraturan Menteri (151)
 
 - [Peraturan Menteri Keuangan Nomor 91 Tahun 2026 tentang Pembinaan dan Pengembangan Kompetensi Pejabat Perbendaharaan Pengelola Anggaran Pendapatan dan Belanja Negara](./pmk-91-2026.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 87 Tahun 2026 tentang Mekanisme Pelaksanaan Anggaran atas Pekerjaan yang Belum Diselesaikan pada Akhir Tahun Anggaran](./pmk-87-2026.md) _(Berlaku)_
@@ -315,6 +316,8 @@ Jumlah peraturan: 664. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Keuangan Nomor 173/PMK.05/2016 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 168/PMK.05/2015 tentang Mekanisme Pelaksanaan Anggaran Bantuan Pemerintah pada Kementerian Negara/Lembaga](./pmk-173-pmk-05-2016.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 126/PMK.05/2016 tentang Tata Cara Pelaksanaan Sertifikasi Bendahara pada Satuan Kerja Pengelola Anggaran Pendapatan dan Belanja Negara](./pmk-126-pmk-05-2016.md) _(Dicabut)_
 - [Peraturan Menteri Dalam Negeri Nomor 108 Tahun 2016 tentang Penggolongan dan Kodefikasi Barang Milik Daerah](./permendagri-108-2016.md) _(Berlaku)_
+- [Peraturan Menteri Keuangan Nomor 65/PMK.06/2016 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 164/PMK.06/2014 tentang Tata Cara Pelaksanaan Pemanfaatan Barang Milik Negara dalam Rangka Penyediaan Infrastruktur](./pmk-65-pmk-06-2016.md) _(Dicabut)_
+- [Peraturan Menteri Keuangan Nomor 57/PMK.06/2016 tentang Tata Cara Pelaksanaan Sewa Barang Milik Negara](./pmk-57-pmk-06-2016.md) _(Dicabut)_
 - [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 28/PRT/M/2016 tentang Pedoman Analisis Harga Satuan Pekerjaan Bidang Pekerjaan Umum](./permen-pupr-28-prt-m-2016.md) _(Dicabut)_
 - [Peraturan Menteri Dalam Negeri Nomor 19 Tahun 2016 tentang Pedoman Pengelolaan Barang Milik Daerah](./permendagri-19-2016.md) _(Berlaku dengan perubahan)_
 - [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 06/PRT/M/2016 tentang Pelayanan Advokasi Hukum di Kementerian Pekerjaan Umum dan Perumahan Rakyat](./permen-pupr-06-prt-m-2016.md) _(Dicabut)_
@@ -322,12 +325,15 @@ Jumlah peraturan: 664. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Keuangan Nomor 141/PMK.03/2015 tentang Jenis Jasa Lain sebagaimana dimaksud dalam Pasal 23 Ayat (1) Huruf c Angka 2 Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 36 Tahun 2008](./pmk-141-pmk-03-2015.md) _(Berlaku)_
 - [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 31/PRT/M/2015 tentang Perubahan Ketiga atas Peraturan Menteri Pekerjaan Umum Nomor 07/PRT/M/2011 tentang Standar dan Pedoman Pengadaan Pekerjaan Konstruksi dan Jasa Konsultansi](./permen-pupr-31-prt-m-2015.md) _(Dicabut)_
 - [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 19/PRT/M/2015 tentang Standar dan Pedoman Pengadaan Pekerjaan Konstruksi Terintegrasi Rancang dan Bangun (Design and Build)](./permen-pupr-19-prt-m-2015.md) _(Dicabut)_
+- [Peraturan Menteri Keuangan Nomor 164/PMK.06/2014 tentang Tata Cara Pelaksanaan Pemanfaatan Barang Milik Negara dalam Rangka Penyediaan Infrastruktur](./pmk-164-pmk-06-2014.md) _(Dicabut)_
+- [Peraturan Menteri Keuangan Nomor 78/PMK.06/2014 tentang Tata Cara Pelaksanaan Pemanfaatan Barang Milik Negara](./pmk-78-pmk-06-2014.md) _(Dicabut)_
 - [Peraturan Menteri Pekerjaan Umum Nomor 07/PRT/M/2014 tentang Perubahan Kedua Peraturan Menteri Pekerjaan Umum Nomor 07/PRT/M/2011 tentang Standar dan Pedoman Pengadaan Pekerjaan Konstruksi dan Jasa Konsultansi](./permen-pu-07-prt-m-2014.md) _(Dicabut)_
 - [Peraturan Menteri Pekerjaan Umum Nomor 05/PRT/M/2014 tentang Pedoman Sistem Manajemen Keselamatan dan Kesehatan Kerja (SMK3) Konstruksi Bidang Pekerjaan Umum](./permen-pu-05-prt-m-2014.md) _(Dicabut)_
 - [Peraturan Menteri Pekerjaan Umum Nomor 14/PRT/M/2013 tentang Perubahan Peraturan Menteri Pekerjaan Umum Nomor 07/PRT/M/2011 tentang Standar dan Pedoman Pengadaan Pekerjaan Konstruksi dan Jasa Konsultansi](./permen-pu-14-prt-m-2013.md) _(Dicabut)_
 - [Peraturan Menteri Pekerjaan Umum Nomor 11/PRT/M/2013 tentang Pedoman Analisis Harga Satuan Pekerjaan Bidang Pekerjaan Umum](./permen-pu-11-prt-m-2013.md) _(Dicabut)_
 - [Peraturan Menteri Keuangan Nomor 113/PMK.05/2012 tentang Perjalanan Dinas Dalam Negeri bagi Pejabat Negara, Pegawai Negeri, dan Pegawai Tidak Tetap](./pmk-113-pmk-05-2012.md) _(Berlaku dengan perubahan)_
 - [Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 37 Tahun 2012 tentang Pedoman Umum Penanganan Benturan Kepentingan](./permen-panrb-37-tahun-2012.md) _(Dicabut)_
+- [Peraturan Menteri Pekerjaan Umum Nomor 21/PRT/M/2012 tentang Perubahan atas Peraturan Menteri Pekerjaan Umum Nomor 13/PRT/M/2010 tentang Pedoman Pengadaan Pengusahaan Jalan Tol](./permen-pu-21-prt-m-2012.md) _(Dicabut)_
 - [Peraturan Menteri Badan Usaha Milik Negara Nomor PER-15/MBU/2012 tentang Perubahan atas Peraturan Menteri Negara Badan Usaha Milik Negara Nomor PER-05/MBU/2008 tentang Pedoman Umum Pelaksanaan Pengadaan Barang dan Jasa Badan Usaha Milik Negara](./permen-bumn-per-15-mbu-2012.md) _(Dicabut)_
 - [Peraturan Menteri Perindustrian Nomor 16/M-IND/PER/2/2011 tentang Ketentuan dan Tata Cara Penghitungan Tingkat Komponen Dalam Negeri](./permenperin-16-m-ind-per-2-2011.md) _(Dicabut)_
 - [Peraturan Menteri Pekerjaan Umum Nomor 07/PRT/M/2011 tentang Standar dan Pedoman Pengadaan Pekerjaan Konstruksi dan Jasa Konsultansi](./permen-pu-07-prt-m-2011.md) _(Dicabut)_
@@ -339,7 +345,7 @@ Jumlah peraturan: 664. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Pekerjaan Umum Nomor 27/PRT/M/2006 tentang Pedoman Pengadaan Pengusahaan Jalan Tol](./permen-pu-27-prt-m-2006.md) _(Dicabut)_
 - [Peraturan Menteri Dalam Negeri Nomor 13 Tahun 2006 tentang Pedoman Pengelolaan Keuangan Daerah](./permendagri-13-2006.md) _(Dicabut)_
 
-## Peraturan Lembaga dan Badan (95)
+## Peraturan Lembaga dan Badan (110)
 
 - [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2026 tentang Pedoman Persiapan dan Pelaksanaan Pengadaan Barang/Jasa Pemerintah melalui Penyedia](./peraturan-lkpp-3-2026.md) _(Berlaku)_
 - [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2026 tentang Katalog Elektronik dalam Pengadaan Barang/Jasa Pemerintah](./peraturan-lkpp-2-2026.md) _(Berlaku)_
@@ -419,7 +425,9 @@ Jumlah peraturan: 664. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 7 Tahun 2015 tentang Pencabutan Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2014 tentang Pelimpahan Kewenangan dari Pengguna Anggaran kepada Kuasa Pengguna Anggaran dalam Pengadaan Barang/Jasa Pemerintah](./peraturan-lkpp-7-2015.md) _(Berlaku)_
 - [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 5 Tahun 2015 tentang Perubahan Kedua atas Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 5 Tahun 2012 tentang Unit Layanan Pengadaan](./peraturan-lkpp-5-2015.md) _(Dicabut)_
 - [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2015 tentang Perubahan atas Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 5 Tahun 2012 tentang Unit Layanan Pengadaan](./peraturan-lkpp-2-2015.md) _(Dicabut)_
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2015 tentang E-Tendering](./peraturan-lkpp-1-2015.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 22 Tahun 2014 tentang Petunjuk Pelaksanaan Pengadaan Badan Usaha dalam Rangka Kerjasama Pemerintah dan Badan Usaha untuk Pasar Tradisional](./peraturan-lkpp-22-2014.md) _(Dicabut)_
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 19 Tahun 2014 tentang Pembayaran Prestasi Pekerjaan pada Pekerjaan Konstruksi](./peraturan-lkpp-19-2014.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 18 Tahun 2014 tentang Daftar Hitam dalam Pengadaan Barang/Jasa Pemerintah](./peraturan-lkpp-18-2014.md) _(Dicabut)_
 - [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 12 Tahun 2014 tentang Perubahan atas Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 10 Tahun 2014 tentang Pelaksanaan Pengadaan Buku Kurikulum 2013 Melalui E-Purchasing](./peraturan-lkpp-12-2014.md) _(Dicabut)_
 - [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 11 Tahun 2014 tentang Whistleblowing System Pengadaan Barang/Jasa Pemerintah](./peraturan-lkpp-11-2014.md) _(Dicabut)_
@@ -432,10 +440,23 @@ Jumlah peraturan: 664. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2013 tentang Sertifikat Kehormatan sebagai Pengajar/Narasumber Pengadaan Barang/Jasa Pemerintah](./peraturan-lkpp-3-2013.md) _(Dicabut)_
 - [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 18 Tahun 2012 tentang E-Tendering](./peraturan-lkpp-18-2012.md) _(Dicabut)_
 - [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 17 Tahun 2012 tentang E-Purchasing](./peraturan-lkpp-17-2012.md) _(Dicabut)_
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 14 Tahun 2012 tentang Petunjuk Teknis Peraturan Presiden Nomor 70 Tahun 2012 tentang Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](./peraturan-lkpp-14-2012.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 13 Tahun 2012 tentang Pengumuman Rencana Umum Pengadaan Barang/Jasa Pemerintah](./peraturan-lkpp-13-2012.md) _(Dicabut)_
 - [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 7 Tahun 2012 tentang Whistleblowing System dalam Pengadaan Barang/Jasa Pemerintah](./peraturan-lkpp-7-2012.md) _(Dicabut)_
 - [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 6 Tahun 2012 tentang Petunjuk Teknis Peraturan Presiden Nomor 70 Tahun 2012 tentang Perubahan Kedua atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah](./peraturan-lkpp-6-2012.md) _(Dicabut)_
 - [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 5 Tahun 2012 tentang Unit Layanan Pengadaan](./peraturan-lkpp-5-2012.md) _(Dicabut)_
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2012 tentang Pedoman Penunjukan Langsung Pengadaan Kendaraan Pemerintah di Lingkungan Kementerian/Lembaga/Satuan Kerja Perangkat Daerah/Institusi Lainnya](./peraturan-lkpp-3-2012.md) _(Tidak berlaku (masa berlaku berakhir))_
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 13 Tahun 2011 tentang Tata Cara Pengelolaan Pengaduan Orang Dalam (Whistleblower) pada Pengadaan Barang/Jasa Pemerintah](./peraturan-lkpp-13-2011.md) _(Dicabut)_
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 12 Tahun 2011 tentang Pedoman Umum Perencanaan Pengadaan Barang/Jasa Pemerintah](./peraturan-lkpp-12-2011.md) _(Dicabut)_
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 7 Tahun 2011 tentang Petunjuk Teknis Operasional Daftar Hitam](./peraturan-lkpp-7-2011.md) _(Dicabut)_
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 6 Tahun 2011 tentang Pedoman Penunjukan Langsung Pengadaan Kendaraan Pemerintah di Lingkungan Kementerian/Lembaga/Satuan Kerja Perangkat Daerah/Instansi Lainnya](./peraturan-lkpp-6-2011.md) _(Dicabut)_
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 5 Tahun 2011 tentang Standar Dokumen Pengadaan Barang/Jasa Pemerintah Secara Elektronik](./peraturan-lkpp-5-2011.md) _(Dicabut)_
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 4 Tahun 2011 tentang Pedoman Penetapan Acuan Harga Perkiraan Sendiri (HPS) Kendaraan Pemerintah](./peraturan-lkpp-4-2011.md) _(Tidak berlaku (masa berlaku berakhir))_
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2011 tentang Akreditasi Program Pelatihan Pengadaan Barang/Jasa Pemerintah](./peraturan-lkpp-3-2011.md) _(Dicabut)_
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2011 tentang Perubahan Kesatu atas Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 6 Tahun 2010 tentang Standar Dokumen Pengadaan Barang/Jasa Pemerintah (Standard Bidding Document)](./peraturan-lkpp-2-2011.md) _(Dicabut)_
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2011 tentang Tata Cara E-Tendering](./peraturan-lkpp-1-2011.md) _(Dicabut)_
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 8 Tahun 2010 tentang Sertifikasi Keahlian Pengadaan Barang/Jasa Pemerintah](./peraturan-lkpp-8-2010.md) _(Dicabut)_
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2010 tentang Layanan Pengadaan Secara Elektronik](./peraturan-lkpp-2-2010.md) _(Dicabut)_
 
 ## Peraturan Pejabat Lain (4)
 
@@ -600,7 +621,7 @@ Jumlah peraturan: 664. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Keputusan Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem Informasi Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 21 Tahun 2015 tentang Penyelenggaraan Peningkatan Layanan](./keputusan-deputi-lkpp-21-2015.md) _(Berlaku)_
 - [Keputusan Deputi Bidang Pengembangan Strategi dan Kebijakan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2015 tentang Standar Dokumen Pengadaan Secara Elektronik](./keputusan-deputi-lkpp-1-2015.md) _(Dicabut)_
 
-## Surat Edaran (76)
+## Surat Edaran (85)
 
 - [Surat Direktur Pasar Digital Pengadaan LKPP Nomor 23536/D.2.3/09/2026 tanggal 4 September 2026 hal Himbauan Pelaksanaan E-Purchasing melalui Mini Kompetisi Pasca Terbitnya Peraturan LKPP Nomor 2 Tahun 2026](./surat-edaran-23536-d-2-3-09-2026.md) _(Berlaku)_
 - [Surat Edaran Direktur Jenderal Bina Konstruksi Nomor 47/SE/Dk/2026 tentang Tata Cara Penyusunan Perkiraan Biaya Pekerjaan Konstruksi Bidang Pekerjaan Umum](./surat-edaran-47-se-dk-2026.md) _(Berlaku)_
@@ -620,11 +641,13 @@ Jumlah peraturan: 664. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2025 tentang Penonaktifan Katalog Elektronik Versi 5 untuk Etalase Konstruksi dan Kesehatan](./surat-edaran-2-2025.md) _(Berlaku)_
 - [Surat Edaran Bersama Menteri Dalam Negeri dan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 000.4.1/648/SJ / Nomor 1 Tahun 2025 tentang Percepatan Pelaksanaan Pengadaan Barang/Jasa melalui Katalog Elektronik Versi 6 pada Pemerintah Daerah](./surat-edaran-bersama-1-2025.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2025 tentang Penjelasan atas Pelaksanaan Peraturan Presiden Nomor 46 Tahun 2025 tentang Perubahan Kedua atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah pada Masa Transisi](./surat-edaran-1-2025.md) _(Berlaku)_
+- [Surat Edaran Menteri Pekerjaan Umum Nomor 1/SE/M/2025 tentang Pedoman Layanan Sertifikasi Badan Usaha bagi Lembaga Sertifikasi Badan Usaha Bidang Jasa Konstruksi yang Tidak Dapat Beroperasi karena Status Lisensi](./surat-edaran-1-se-m-2025.md) _(Berlaku)_
 - [Surat Edaran Direktur Jenderal Bina Konstruksi Nomor 68/SE/Dk/2024 tentang Tata Cara Penyusunan Perkiraan Biaya Pekerjaan Konstruksi Bidang Pekerjaan Umum dan Perumahan Rakyat](./surat-edaran-68-se-dk-2024.md) _(Dicabut)_
 - [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 20/SE/M/2024 tentang Pedoman Permohonan Persetujuan Kontrak Tahun Jamak Kementerian Pekerjaan Umum dan Perumahan Rakyat](./surat-edaran-20-se-m-2024.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 9 Tahun 2024 tentang Implementasi Katalog Elektronik Versi 6](./surat-edaran-9-2024.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 8 Tahun 2024 tentang Pencegahan Korupsi dalam Pengadaan Barang/Jasa Pemerintah pada Tahap Pemilihan Penyedia dan Pelaksanaan Kontrak](./surat-edaran-8-2024.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 7 Tahun 2024 tentang Pelaksanaan E-Purchasing Katalog Laptop Produk Dalam Negeri Hasil Konsolidasi Pengadaan Laptop Produk Dalam Negeri Secara Nasional untuk Tahun Anggaran 2024 dan Tahun Anggaran 2025](./surat-edaran-7-2024.md) _(Tidak berlaku (masa berlaku berakhir))_
+- [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 07/SE/M/2024 tentang Standar Susunan Tenaga Ahli Layanan Usaha Jasa Konsultansi Perancangan melalui Penyedia Jasa Perancangan Konstruksi](./surat-edaran-07-se-m-2024.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 6 Tahun 2024 tentang Pengadaan Barang/Jasa Pemerintah di Lingkungan Kementerian/Lembaga yang Terdampak Penataan Tugas dan Fungsi Kementerian/Lembaga Kabinet Merah Putih](./surat-edaran-6-2024.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 5 Tahun 2024 tentang Pencegahan Korupsi dalam Pengadaan Barang/Jasa Pemerintah pada Tahap Perencanaan dan Persiapan Pengadaan](./surat-edaran-5-2024.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 4 Tahun 2024 tentang Pembuatan Surat Keputusan, Penayangan, dan Penurunan Tayang Sanksi Daftar Hitam pada Daftar Hitam Nasional Versi 3](./surat-edaran-4-2024.md) _(Berlaku)_
@@ -642,7 +665,9 @@ Jumlah peraturan: 664. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 22/SE/M/2022 tentang Standar Operasional Prosedur Penyiapan Pelaksanaan Penugasan Khusus dalam Rangka Percepatan Pelaksanaan Pembangunan Infrastruktur](./surat-edaran-22-se-m-2022.md) _(Dicabut)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 17 Tahun 2022 tentang Percepatan Pelaksanaan Pengadaan Barang/Jasa Pemerintah Tahun Anggaran 2023](./surat-edaran-17-2022.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 16 Tahun 2022 tentang Penjelasan atas Pelaksanaan Pengadaan Barang/Jasa yang Terdampak atas Kenaikan Harga Bahan Bakar Minyak dan/atau Aspal pada Tahun Anggaran 2022](./surat-edaran-16-2022.md) _(Tidak berlaku (masa berlaku berakhir))_
+- [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 16/SE/M/2022 tentang Susunan Tenaga Ahli Penyedia Jasa Konsultansi Pengawasan Konstruksi di Kementerian Pekerjaan Umum dan Perumahan Rakyat](./surat-edaran-16-se-m-2022.md) _(Berlaku)_
 - [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 12/SE/M/2022 tentang Mekanisme Pemberian Pendapat Kontrak Kerja Konstruksi yang Bersifat Kompleks dan Pekerjaan Konstruksi Terintegrasi Rancang dan Bangun di Kementerian Pekerjaan Umum dan Perumahan Rakyat](./surat-edaran-12-se-m-2022.md) _(Berlaku)_
+- [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 11/SE/M/2022 tentang Pedoman Penggunaan Aplikasi Sistem Informasi Harga Perkiraan Sendiri Terintegrasi](./surat-edaran-11-se-m-2022.md) _(Berlaku)_
 - [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 10/SE/M/2022 tentang Panduan Operasional Tertib Penyelenggaraan Keselamatan Konstruksi di Kementerian Pekerjaan Umum dan Perumahan Rakyat](./surat-edaran-10-se-m-2022.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 9 Tahun 2022 tentang Pelaksanaan E-Purchasing Katalog Laptop Produk Dalam Negeri Hasil Konsolidasi Pengadaan Laptop Produk Dalam Negeri Secara Nasional Tahun Anggaran 2022](./surat-edaran-9-2022.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 8 Tahun 2022 tentang Penjelasan atas Pelaksanaan Pengadaan Barang/Jasa Dalam Rangka Penanganan Darurat Penyakit Mulut dan Kuku (PMK) pada Hewan Ternak](./surat-edaran-8-2022.md) _(Tidak berlaku (masa berlaku berakhir))_
@@ -655,12 +680,16 @@ Jumlah peraturan: 664. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Edaran Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem Informasi Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2021 tentang Panduan Penyelenggaraan E-Purchasing Katalog Melalui Metode Negosiasi Harga Bagi Pejabat Pembuat Komitmen dan Pejabat Pengadaan](./surat-edaran-2-2021.md) _(Dicabut)_
 - [Surat Edaran Kepala Badan Kepegawaian Negara Nomor 1/SE/I/2021 tentang Kewenangan Pelaksana Harian dan Pelaksana Tugas dalam Aspek Kepegawaian](./surat-edaran-1-se-i-2021.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2021 tentang Penjelasan atas Pelaksanaan Peraturan Presiden Nomor 12 Tahun 2021 tentang Perubahan atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah](./surat-edaran-1-2021.md) _(Tidak berlaku (masa berlaku berakhir))_
+- [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 01/SE/M/2021 tentang Kode Etik dan Kode Perilaku Pegawai Unit Kerja Pengadaan Barang/Jasa dan Unit Pelaksana Teknis Pengadaan Barang/Jasa Kementerian Pekerjaan Umum dan Perumahan Rakyat](./surat-edaran-01-se-m-2021.md) _(Berlaku)_
+- [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 33 Tahun 2020 tentang Penjelasan atas Penugasan Sumber Daya Manusia Pengadaan Barang/Jasa Dalam Pelaksanaan Pengadaan Barang/Jasa Pemerintah](./surat-edaran-33-2020.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 32 Tahun 2020 tentang Penegasan atas Pelaksanaan Pengadaan Barang/Jasa pada Masa Bencana Nasional Nonalam Penyebaran Corona Virus Disease 2019 (COVID-19)](./surat-edaran-32-2020.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 30 Tahun 2020 tentang Pelaksanaan Pengumuman Rencana Umum Pengadaan Melalui Aplikasi Sistem Informasi Rencana Umum Pengadaan (SIRUP) Sebelum Tahun Anggaran 2021 Berjalan](./surat-edaran-30-2020.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 29 Tahun 2020 tentang Panduan Penyusunan Peraturan Pengadaan Barang/Jasa pada Badan Layanan Umum](./surat-edaran-29-2020.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 26 Tahun 2020 tentang Panduan Pengawasan Intern atas Pengadaan Barang/Jasa Pemerintah Dalam Rangka Percepatan Penanganan Corona Virus Disease 2019](./surat-edaran-26-2020.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 26/SE/M/2020 tentang Penyesuaian Paket Pekerjaan Jasa Konstruksi yang Terdampak Refocussing Kegiatan dan Realokasi Anggaran pada Tahun Anggaran 2020 Akibat Penanganan Pandemi Corona Virus Disease 2019 di Kementerian Pekerjaan Umum dan Perumahan Rakyat](./surat-edaran-26-se-m-2020.md) _(Tidak berlaku (masa berlaku berakhir))_
+- [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 22/SE/M/2020 tentang Persyaratan Pemilihan dan Evaluasi Dokumen Penawaran Pengadaan Jasa Konstruksi Sesuai Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 14 Tahun 2020 tentang Standar dan Pedoman Pengadaan Jasa Konstruksi melalui Penyedia](./surat-edaran-22-se-m-2020.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 21 Tahun 2020 tentang Pengadaan Langsung untuk Pelaku Usaha Mikro dan Kecil Melalui Aplikasi Bela Pengadaan](./surat-edaran-21-2020.md) _(Dicabut)_
+- [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 17/SE/M/2020 tentang Penambahan Persyaratan dalam Pelaksanaan Paket Tender pada Satu Kesatuan Pekerjaan](./surat-edaran-17-se-m-2020.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 16 Tahun 2020 tentang Penetapan Produk Hijau/Hasil Industri Hijau untuk Dapat Digunakan dalam Pengadaan Barang/Jasa Pemerintah yang Berkelanjutan](./surat-edaran-16-2020.md) _(Berlaku)_
 - [Surat Edaran Bersama Menteri Dalam Negeri dan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 119/3039/SJ / Nomor 11 Tahun 2020 tentang Tindaklanjut atas Kontrak Pengadaan Barang/Jasa Terhadap Penyesuaian Anggaran Pendapatan dan Belanja Daerah Tahun 2020 Sebagai Dampak Keadaan Kedaruratan Kesehatan Masyarakat Sebagai Bencana Nasional Corona Virus Disease-2019 (COVID-19)](./surat-edaran-bersama-11-2020.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 4 Tahun 2020 tentang Tata Cara Pelaksanaan Pembuktian Kualifikasi/Klarifikasi dan Negosiasi pada Pemilihan Penyedia dalam Masa Wabah Virus Corona (COVID-19)](./surat-edaran-4-2020.md) _(Tidak berlaku (masa berlaku berakhir))_
@@ -675,11 +704,12 @@ Jumlah peraturan: 664. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 10/SE/M/2018 tentang Pemberlakuan Standar Dokumen Pemilihan Pengadaan Jasa Konstruksi dalam Rangka Lelang Dini di Kementerian Pekerjaan Umum dan Perumahan Rakyat untuk Tahun Anggaran 2019](./surat-edaran-10-se-m-2018.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 01/SE/M/2017 tentang Penentuan Biaya Langsung Personil (Remuneration/Billing Rate) dalam Penyusunan Harga Perkiraan Sendiri (HPS) Pengadaan Jasa Konsultansi Konstruksi di Lingkungan Kementerian Pekerjaan Umum dan Perumahan Rakyat](./surat-edaran-01-se-m-2017.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 13 Tahun 2016 tentang Pengumuman Rencana Umum Pengadaan Tahun Anggaran 2017](./surat-edaran-13-2016.md) _(Tidak berlaku (masa berlaku berakhir))_
+- [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 11/SE/M/2016 tentang Penjelasan Persyaratan Klasifikasi Bidang dan Kualifikasi Usaha dalam Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 31/PRT/M/2015 tentang Perubahan Ketiga atas Peraturan Menteri Pekerjaan Umum Nomor 07/PRT/M/2011 tentang Standar dan Pedoman Pengadaan Pekerjaan Konstruksi dan Jasa Konsultansi](./surat-edaran-11-se-m-2016.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2016 tentang Pengumuman Rencana Umum Pengadaan Tahun Anggaran 2016](./surat-edaran-2-2016.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 66/SE/M/2015 tentang Biaya Penyelenggaraan Sistem Manajemen Keselamatan dan Kesehatan Kerja (SMK3) Konstruksi Bidang Pekerjaan Umum](./surat-edaran-66-se-m-2015.md) _(Dicabut)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2015 tentang Pengumuman Pengadaan Barang/Jasa di Surat Kabar](./surat-edaran-1-2015.md) _(Dicabut)_
 
-## Lainnya (19)
+## Lainnya (20)
 
 - [Peraturan Menteri Ketenagakerjaan Nomor 7 Tahun 2026 tentang Pekerjaan Alih Daya](./peraturan-menteri-ketenagakerjaan-nomor-7-tahun-2026-tentang-pekerjaan-alih-daya.md) _(Berlaku)_
 - [Peraturan Badan Pengawasan Keuangan dan Pembangunan Nomor 6 Tahun 2026 tentang Pedoman Pengawasan Intern Pengadaan Barang/Jasa Pemerintah](./peraturan-badan-pengawasan-keuangan-dan-pembangunan-nomor-6-tahun-2026-tentang-pedoman-pengawasan-intern-pengadaan-barang-jasa-pemerintah.md) _(Berlaku)_
@@ -696,6 +726,7 @@ Jumlah peraturan: 664. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Otoritas Jasa Keuangan Nomor 9/POJK.05/2022 tentang Pengawasan Lembaga Pembiayaan Ekspor Indonesia](./peraturan-otoritas-jasa-keuangan-nomor-9-pojk-05-2022-tentang-pengawasan-lembaga-pembiayaan-ekspor-indonesia.md) _(Berlaku)_
 - [Instruksi Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 4/IN/M/2022 tentang Strategi Pencegahan Risiko Penyimpangan dalam Proses Pengadaan Barang/Jasa Kementerian Pekerjaan Umum dan Perumahan Rakyat Tahun 2022-2024](./instruksi-menteri-pekerjaan-umum-dan-perumahan-rakyat-nomor-4-in-m-2022-tentang-strategi-pencegahan-risiko-penyimpangan-dalam-proses-pengadaan-barang-jasa-kementerian-pekerjaan-umum-dan-perumahan-rakyat-tahun-2022-2024.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Instruksi Presiden Nomor 2 Tahun 2022 tentang Percepatan Peningkatan Penggunaan Produk Dalam Negeri dan Produk Usaha Mikro, Usaha Kecil, dan Koperasi dalam rangka Menyukseskan Gerakan Nasional Bangga Buatan Indonesia pada Pelaksanaan Pengadaan Barang/Jasa Pemerintah](./instruksi-presiden-nomor-2-tahun-2022-tentang-percepatan-peningkatan-penggunaan-produk-dalam-negeri-dan-produk-usaha.md) _(Berlaku)_
+- [Instruksi Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 01/IN/M/2022 tentang Proses Penetapan Pemenang pada Pengadaan Barang/Jasa Pemerintah dan Kerja Sama Pemerintah dengan Badan Usaha di Kementerian Pekerjaan Umum dan Perumahan Rakyat](./instruksi-menteri-pekerjaan-umum-dan-perumahan-rakyat-nomor-01-in-m-2022-tentang-proses-penetapan-pemenang-pada.md) _(Berlaku)_
 - [Instruksi Presiden Nomor 2 Tahun 2021 tentang Optimalisasi Pelaksanaan Program Jaminan Sosial Ketenagakerjaan](./instruksi-presiden-nomor-2-tahun-2021-tentang-optimalisasi-pelaksanaan-program-jaminan-sosial-ketenagakerjaan.md) _(Berlaku)_
 - [Peraturan Gubernur Nusa Tenggara Barat Nomor 12 Tahun 2020 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Badan Usaha Milik Daerah](./peraturan-gubernur-nusa-tenggara-barat-nomor-12-tahun-2020-tentang-pedoman-pelaksanaan-pengadaan-barang-jasa-badan-usaha-milik-daerah.md) _(Berlaku)_
 - [Peraturan Mahkamah Agung Nomor 6 Tahun 2018 tentang Pedoman Penyelesaian Sengketa Administrasi Pemerintahan Setelah Menempuh Upaya Administratif](./peraturan-mahkamah-agung-nomor-6-tahun-2018-tentang-pedoman-penyelesaian-sengketa-administrasi-pemerintahan-setelah-menempuh-upaya-administratif.md) _(Berlaku)_

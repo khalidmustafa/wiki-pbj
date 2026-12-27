@@ -135,6 +135,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 - [Apakah sertifikat PBJ tingkat dasar terbitan tahun 2011 masih berlaku](../tanya-jawab/TJ-0964.md)
+- [Apakah sertifikat ahli pengadaan L2, L4, dan L5 masih berlaku](../tanya-jawab/TJ-1002.md)
 - [Bolehkah pejabat eselon IV di sekretariat (tata usaha) yang bersertifikat ditetapkan sebagai Pejabat Pengadaan](../tanya-jawab/TJ-0506.md)
 - [PA pada APBD menunjuk staf bidang bersertifikat PPK Tipe C sebagai PPK untuk paket bernilai besar, sementara SDM Tipe B masih minim](../tanya-jawab/TJ-0581.md)
 - [Satker madrasah tanpa Pejabat Pengadaan: dokumen pengadaan barang kecil (laptop) sampai Rp50 juta](../tanya-jawab/TJ-0734.md)
