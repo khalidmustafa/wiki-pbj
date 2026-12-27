@@ -20,3 +20,20 @@ tanggal_cek: '2026-12-26'
 ## Riwayat perubahan
 
 Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+
+## Kutipan pasal
+
+- [Lampiran huruf F angka 6 huruf a](../kutipan/KUT-3362.md)
+- [Pasal 2](../kutipan/KUT-3282.md)
+- [Pasal 8](../kutipan/KUT-3283.md)
+- [Pasal 9](../kutipan/KUT-3284.md)
+- [Pasal 13](../kutipan/KUT-3285.md)
+- [Pasal 14](../kutipan/KUT-3286.md)
+- [Pasal 15 ayat 1](../kutipan/KUT-3287.md)
+- [Pasal 17 ayat 1 sampai ayat 3](../kutipan/KUT-3288.md)
+- [Pasal 19](../kutipan/KUT-3289.md)
+- [Pasal 23](../kutipan/KUT-3290.md)
+- [Pasal 24](../kutipan/KUT-3291.md)
+- [Pasal 27](../kutipan/KUT-3292.md)
+- [Pasal 56 ayat 5 sampai ayat 8](../kutipan/KUT-3293.md)
+- [Pasal 57 ayat 1 dan ayat 2](../kutipan/KUT-3294.md)

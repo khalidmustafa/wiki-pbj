@@ -114,6 +114,7 @@ title: 'Kategori: Perencanaan'
 - [Pengadaan bibit tanaman hutan yang butuh 8–15 bulan: realisasi keuangan T-1 sebagai pesanan dan realisasi fisik T-0](../tanya-jawab/TJ-0807.md)
 - [Pengadaan dan penandatanganan kontrak sebelum tahun anggaran untuk kontrak mulai 1 Januari](../tanya-jawab/TJ-0186.md)
 - [Pengadaan kendaraan dinas listrik: harga di bawah SBM tetapi daya melebihi batas SBSK jabatan](../tanya-jawab/TJ-0751.md)
+- [Pengadaan langsung pekerjaan konstruksi tanpa DED, kebutuhan konsultan perencana, dan fitur SPSE](../tanya-jawab/TJ-0310.md)
 - [Pengadaan Modular Operating Theatre RSUD: wajib kualifikasi kecil atau nonkecil](../tanya-jawab/TJ-0619.md)
 - [Pengadaan oleh penerima hibah uang dari pemerintah](../tanya-jawab/TJ-0138.md)
 - [Pengadaan perawatan kendaraan dinas setahun Rp400 juta saat jenis kerusakan dan suku cadang belum diketahui](../tanya-jawab/TJ-0350.md)

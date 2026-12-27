@@ -21,11 +21,11 @@ tanggal_cek: '2026-12-25'
 
 **Mencabut:**
 
-- [Keputusan Deputi Bidang Hukum dan Penyelesaian Sanggah Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2026 tentang Petunjuk Teknis Layanan Pemberian Keterangan Ahli Pengadaan Barang/Jasa Pemerintah](../regulasi/keputusan-deputi-lkpp-2-2026.md)
+- [Keputusan Deputi Bidang Transformasi Pengadaan Digital Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2026 tentang Penetapan Kategori Produk Katalog Elektronik Sektoral pada Kementerian Perhubungan](../regulasi/keputusan-deputi-lkpp-2-2026-penetapan-kategori-produk-katalog-elektronik-sektoral-pada.md)
 
 ## Linimasa peraturan terkait
 
 Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
 
-- **2026-06-15** · Mencabut · [Keputusan Deputi Bidang Hukum dan Penyelesaian Sanggah Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2026 tentang Petunjuk Teknis Layanan Pemberian Keterangan Ahli Pengadaan Barang/Jasa Pemerintah](../regulasi/keputusan-deputi-lkpp-2-2026.md)
+- **2026-02-24** · Mencabut · [Keputusan Deputi Bidang Transformasi Pengadaan Digital Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2026 tentang Penetapan Kategori Produk Katalog Elektronik Sektoral pada Kementerian Perhubungan](../regulasi/keputusan-deputi-lkpp-2-2026-penetapan-kategori-produk-katalog-elektronik-sektoral-pada.md)
 - **2026-07-02** · Peraturan ini · Keputusan Deputi Bidang Transformasi Pengadaan Digital Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 8 Tahun 2026 tentang Penetapan Kategori Produk Katalog Elektronik Sektoral pada Kementerian Perhubungan

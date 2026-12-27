@@ -40,7 +40,7 @@ Sertifikat Kompetensi PPK adalah tanda atau bukti keterangan tertulis yang sama,
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 1 angka 18c dan 18d, Pasal 11 ayat (2a), Pasal 74A, dan Pasal 74B.
 - Peraturan Lembaga LKPP Nomor 7 Tahun 2021 tentang Sumber Daya Manusia Pengadaan Barang/Jasa ([lihat peraturan](../regulasi/peraturan-lkpp-7-2021.md)): Pasal 1 angka 26, Pasal 12, Pasal 25, dan Pasal 28.
 - Keputusan Deputi Bidang Pengembangan dan Pembinaan SDM LKPP Nomor 2 Tahun 2022 tentang Sistem Manajemen Mutu Sertifikasi Kompetensi PBJ ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-2-2022.md)).
-- Surat Edaran Deputi Bidang Pengembangan dan Pembinaan SDM LKPP Nomor 2 Tahun 2026 tentang integrasi Sertifikasi Kompetensi PBJ Level-1 dengan Sertifikasi Kompetensi PPK Tipe C dan Pejabat Pengadaan ([lihat peraturan](../regulasi/surat-edaran-2-2026.md)).
+- Surat Edaran Deputi Bidang Pengembangan dan Pembinaan SDM LKPP Nomor 2 Tahun 2026 tentang integrasi Sertifikasi Kompetensi PBJ Level-1 dengan Sertifikasi Kompetensi PPK Tipe C dan Pejabat Pengadaan ([lihat peraturan](../regulasi/surat-edaran-2-2026-integrasi-sertifikasi-kompetensi-pengadaan-barang-jasa.md)).
 - Untuk satuan kerja pengelola APBN: Peraturan Menteri Keuangan Nomor 91 Tahun 2026 tentang Pembinaan dan Pengembangan Kompetensi Pejabat Perbendaharaan Pengelola APBN ([lihat peraturan](../regulasi/pmk-91-2026.md)), yang sejak 23 Desember 2026 menggantikan Peraturan Menteri Keuangan Nomor 211/PMK.05/2019 ([lihat peraturan](../regulasi/pmk-211-2019.md)).
 
 ## Ketentuan pokok

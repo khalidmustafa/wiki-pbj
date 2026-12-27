@@ -48,7 +48,7 @@ Peraturan LKPP Nomor 7 Tahun 2021 mendefinisikan Jabatan Fungsional Pengelola Pe
 - Peraturan LKPP Nomor 4 Tahun 2020 tentang Pelatihan Pengadaan Barang/Jasa ([lihat peraturan](../regulasi/peraturan-lkpp-4-2020.md)): Pasal 14 dan Pasal 17.
 - Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 6 Tahun 2026 tentang Jabatan Fungsional Pengelola Pengadaan Barang/Jasa ([lihat peraturan](../regulasi/permen-panrb-6-2026.md)): Pasal 11.
 - Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia LKPP Nomor 28 Tahun 2024 ([lihat peraturan](../regulasi/keputusan-deputi-lkpp-28-2024.md)): Lampiran I Bab II dan Bab VI.
-- Surat Edaran Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia LKPP Nomor 4 Tahun 2025 ([lihat peraturan](../regulasi/surat-edaran-4-2025.md)) dan Nomor 1 Tahun 2026 ([lihat peraturan](../regulasi/surat-edaran-1-2026.md)): angka 5.
+- Surat Edaran Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia LKPP Nomor 4 Tahun 2025 ([lihat peraturan](../regulasi/surat-edaran-4-2025-pengembangan-kompetensi-sumber-daya-pengelola-fungsi.md)) dan Nomor 1 Tahun 2026 ([lihat peraturan](../regulasi/surat-edaran-1-2026-penerapan-kamus-kompetensi-teknis-dalam-penyelenggaraan.md)): angka 5.
 - Keputusan Kepala LKPP Nomor 142 Tahun 2026 tentang Perubahan atas Keputusan Kepala LKPP Nomor 201 Tahun 2024 ([lihat peraturan](../regulasi/keputusan-kepala-lkpp-142-2026.md)): Lampiran Bab II huruf A dan huruf C.
 
 ## Ketentuan pokok

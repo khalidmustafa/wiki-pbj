@@ -4,7 +4,6 @@ title: Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah No
   Penyerapan Anggaran dalam Pengadaan Barang/Jasa Pemerintah Tahun Anggaran 2025
 aliases:
 - ./reg-0478
-- ./reg-0483
 status_hukum: Tidak berlaku (masa berlaku berakhir)
 tanggal_cek: '2026-12-26'
 ---
@@ -26,7 +25,5 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 ## Kutipan pasal
 
 - [angka 5 huruf a](../kutipan/KUT-3241.md)
-- [angka 5 huruf c d](../kutipan/KUT-3157.md)
-- [angka 5 huruf e](../kutipan/KUT-3158.md)
 - [angka 5 huruf h i](../kutipan/KUT-3153.md)
 - [angka 6 huruf b c e](../kutipan/KUT-3154.md)

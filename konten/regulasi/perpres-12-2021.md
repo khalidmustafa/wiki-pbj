@@ -4,10 +4,10 @@ title: Peraturan Presiden Nomor 12 Tahun 2021 tentang Perubahan atas Peraturan P
 aliases:
 - ./reg-0002
 status_hukum: Berlaku dengan perubahan
-tanggal_cek: '2026-10-23'
+tanggal_cek: '2026-12-27'
 ---
 
-> **Status hukum: Berlaku dengan perubahan.** Diperiksa terhadap sumber resmi per 2026-10-23.
+> **Status hukum: Berlaku dengan perubahan.** Diperiksa terhadap sumber resmi per 2026-12-27.
 
 - **Jenis:** Perpres
 - **Nomor:** 12

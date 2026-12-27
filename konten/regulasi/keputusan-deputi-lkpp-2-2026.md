@@ -4,7 +4,6 @@ title: Keputusan Deputi Bidang Hukum dan Penyelesaian Sanggah Lembaga Kebijakan 
   Keterangan Ahli Pengadaan Barang/Jasa Pemerintah
 aliases:
 - ./reg-0349
-- ./reg-0382
 status_hukum: Berlaku
 tanggal_cek: '2026-12-25'
 ---
@@ -20,16 +19,7 @@ tanggal_cek: '2026-12-25'
 
 ## Riwayat perubahan
 
-**Dicabut dengan:**
-
-- [Keputusan Deputi Bidang Transformasi Pengadaan Digital Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 8 Tahun 2026 tentang Penetapan Kategori Produk Katalog Elektronik Sektoral pada Kementerian Perhubungan](../regulasi/keputusan-deputi-lkpp-8-2026.md)
-
-## Linimasa peraturan terkait
-
-Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
-
-- **2026-06-15** · Peraturan ini · Keputusan Deputi Bidang Hukum dan Penyelesaian Sanggah Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2026 tentang Petunjuk Teknis Layanan Pemberian Keterangan Ahli Pengadaan Barang/Jasa Pemerintah
-- **2026-07-02** · Dicabut dengan · [Keputusan Deputi Bidang Transformasi Pengadaan Digital Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 8 Tahun 2026 tentang Penetapan Kategori Produk Katalog Elektronik Sektoral pada Kementerian Perhubungan](../regulasi/keputusan-deputi-lkpp-8-2026.md)
+Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 
 ## Kutipan pasal
 

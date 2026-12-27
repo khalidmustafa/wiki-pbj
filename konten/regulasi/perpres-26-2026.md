@@ -4,10 +4,10 @@ title: Peraturan Presiden Nomor 26 Tahun 2026 tentang Pengadaan Minyak Bumi, Bah
 aliases:
 - ./reg-0022
 status_hukum: Berlaku
-tanggal_cek: '2026-10-23'
+tanggal_cek: '2026-12-27'
 ---
 
-> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-10-23.
+> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-12-27.
 
 - **Jenis:** Perpres
 - **Nomor:** 26

@@ -4,10 +4,10 @@ title: Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 11 Tah
 aliases:
 - ./reg-0057
 status_hukum: Berlaku
-tanggal_cek: '2026-10-26'
+tanggal_cek: '2026-12-27'
 ---
 
-> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-10-26.
+> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-12-27.
 
 - **Jenis:** Peraturan LKPP
 - **Nomor:** 11

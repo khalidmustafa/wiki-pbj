@@ -98,7 +98,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 21 tautan</summary>
+<summary>Tampilkan 22 tautan</summary>
 
 - [Anomali fitur e-Audit Katalog Elektronik (perubahan harga, transaksi berulang, produk baru tayang, kecepatan persetujuan, kesamaan alamat IP): ketentuan apa yang diuji APIP](../tanya-jawab/TJ-0922.md)
 - [Bagaimana mengetahui indikasi kecurangan bila pemenang tender hanya menurunkan harga 1–2% dari HPS](../tanya-jawab/TJ-0611.md)
@@ -118,6 +118,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [PPK/KPA berperan "remang-remang" dan Penyedia dijadikan sapi perah sehingga mutu pekerjaan menjadi korban: petunjuknya](../tanya-jawab/TJ-0324.md)
 - [Pejabat Pengadaan/Pokja meminta KBLI/SBU yang tidak sesuai pekerjaan (gedung lainnya untuk pekerjaan pertamanan): jalur koreksinya](../tanya-jawab/TJ-0831.md)
 - [Pinjam bendera yang dilakukan PPTK: deteksi dan cara menghentikannya](../tanya-jawab/TJ-0642.md)
+- [Reviu APIP sebelum memakai fitur pencatatan untuk pengadaan langsung jasa lainnya perorangan di atas Rp50 juta: substansi, ruang lingkup, dan waktu reviu](../tanya-jawab/TJ-0926.md)
 - [Sanksi pinjam bendera, termasuk bila pekerjaan sudah selesai tanpa masalah](../tanya-jawab/TJ-0639.md)
 - [Setelah pengumuman, pemenang dan HPS tidak memakai analisa AHSP (item LS dan "dihitung"): apa jalurnya](../tanya-jawab/TJ-0556.md)
 - [Siapa APH dan APIP, dan apa bedanya di tingkat kabupaten/kota, provinsi, dan pusat](../tanya-jawab/TJ-0313.md)

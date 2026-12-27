@@ -4,10 +4,10 @@ title: Peraturan Menteri Dalam Negeri Nomor 77 Tahun 2020 tentang Pedoman Teknis
 aliases:
 - ./reg-0041
 status_hukum: Berlaku
-tanggal_cek: '2026-10-24'
+tanggal_cek: '2026-12-27'
 ---
 
-> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-10-24.
+> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-12-27.
 
 - **Jenis:** Permendagri
 - **Nomor:** 77

@@ -549,7 +549,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 64 tautan</summary>
+<summary>Tampilkan 65 tautan</summary>
 
 - [Adendum Kontrak berbasis diskon atas harga yang ditetapkan pemerintah setelah harga itu tidak ditetapkan lagi, dan penerapannya di BUMN/BUMD](../tanya-jawab/TJ-0318.md)
 - [Apakah PPK memerlukan surat tertulis dari PA/KPA untuk menandatangani kontrak](../tanya-jawab/TJ-0003.md)
@@ -576,6 +576,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Jasa layanan koneksi internet dan sewa colocation pemulihan pusat data: barang atau jasa lainnya](../tanya-jawab/TJ-0898.md)
 - [Jasa pengembangan aplikasi oleh badan usaha senilai Rp49 juta: apakah Pengadaan Langsung dengan fitur pencatatan](../tanya-jawab/TJ-0744.md)
 - [Jenis pengadaan untuk pembuatan aplikasi: barang, jasa lainnya, atau jasa konsultansi](../tanya-jawab/TJ-0238.md)
+- [KPPIP masih menjalankan tugasnya atau tidak, dan keberlakuan aturan Panel Konsultan KPPIP](../tanya-jawab/TJ-1010.md)
 - [Kapan suatu pekerjaan harus memakai Kontrak dan kenapa](../tanya-jawab/TJ-0576.md)
 - [Kartu Kredit Pemerintah untuk berlangganan aplikasi produk luar negeri, lewat penjual dalam negeri, dan membeli laptop serta HP kerja](../tanya-jawab/TJ-0937.md)
 - [Konsolidasi pengadaan ATK kabupaten dan Kontrak payung: tahapan membuat "etalase" produk konsolidasi di Katalog Elektronik (INAPROC) menurut Peraturan LKPP 2/2026](../tanya-jawab/TJ-0976.md)

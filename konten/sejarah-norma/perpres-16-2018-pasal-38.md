@@ -253,7 +253,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 44 tautan</summary>
+<summary>Tampilkan 45 tautan</summary>
 
 - [Afirmasi pelaku usaha lokal pada mini kompetisi barang (paket sembako HPS Rp208 juta)](../tanya-jawab/TJ-0783.md)
 - [Apakah Perpres PBJ dan proses tender berlaku di lingkungan TNI](../tanya-jawab/TJ-0755.md)
@@ -287,6 +287,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Pengadaan di atas Rp200 juta: wajib tender atau mini kompetisi](../tanya-jawab/TJ-0340.md)
 - [Pengadaan jasa artis/pekerja seni sebagai pengadaan dikecualikan: wajib lewat sistem atau tidak, dan mengundang manajemen atau IO](../tanya-jawab/TJ-0471.md)
 - [Pengadaan langsung dengan pagu Rp400 juta: apakah Penyedia tetap wajib menyerahkan jaminan pelaksanaan](../tanya-jawab/TJ-0669.md)
+- [Pengadaan langsung pekerjaan konstruksi tanpa DED, kebutuhan konsultan perencana, dan fitur SPSE](../tanya-jawab/TJ-0310.md)
 - [Pengadaan perawatan kendaraan dinas setahun Rp400 juta saat jenis kerusakan dan suku cadang belum diketahui](../tanya-jawab/TJ-0350.md)
 - [Penunjukan Langsung pekerjaan konstruksi Rp12 miliar dimenangkan BUMN Karya: sah?](../tanya-jawab/TJ-0724.md)
 - [Penunjukan Langsung servis alat kepada pemegang LoA/sole agent: kriteria Pasal 38 ayat (5), bukan LoA](../tanya-jawab/TJ-0688.md)

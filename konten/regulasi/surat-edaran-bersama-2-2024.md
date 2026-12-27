@@ -6,10 +6,10 @@ title: Surat Edaran Bersama Kepala LKPP dan Menteri Dalam Negeri Nomor 2 Tahun 2
 aliases:
 - ./reg-0015
 status_hukum: Berlaku
-tanggal_cek: '2026-10-23'
+tanggal_cek: '2026-12-27'
 ---
 
-> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-10-23.
+> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-12-27.
 
 - **Jenis:** Surat Edaran Bersama
 - **Nomor:** 2

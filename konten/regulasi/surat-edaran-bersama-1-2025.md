@@ -21,3 +21,7 @@ tanggal_cek: '2026-12-25'
 ## Riwayat perubahan
 
 Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+
+## Kutipan pasal
+
+- [angka 2 huruf d](../kutipan/KUT-3450.md)

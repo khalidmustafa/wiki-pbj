@@ -5,10 +5,10 @@ title: Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahu
 aliases:
 - ./reg-0011
 status_hukum: Berlaku
-tanggal_cek: '2026-10-23'
+tanggal_cek: '2026-12-27'
 ---
 
-> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-10-23.
+> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-12-27.
 
 - **Jenis:** Peraturan LKPP
 - **Nomor:** 3
@@ -455,17 +455,48 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 - [Lampiran II angka III paragraf pengajuan huruf a d dan penetapan Pokja](../kutipan/KUT-0622.md)
 - [Lampiran II butir 6.18](../kutipan/KUT-0164.md)
 - [Lampiran III angka 1.1.1](../kutipan/KUT-2220.md)
+- [Lampiran III angka 1.1.2](../kutipan/KUT-3245.md)
+- [Lampiran III angka 2.1 bagian mengikat dan harga satuan](../kutipan/KUT-3247.md)
+- [Lampiran III angka 2.1 isi dokumen ketentuan PPK](../kutipan/KUT-3246.md)
 - [Lampiran III angka 2.2](../kutipan/KUT-2221.md)
+- [Lampiran III angka 2.3.2.1 harga satuan dan tahun jamak](../kutipan/KUT-3248.md)
 - [Lampiran III angka 2.3.2.1 paragraf 1 2](../kutipan/KUT-2732.md)
 - [Lampiran III angka 2.3.2.4 huruf b](../kutipan/KUT-0398.md)
 - [Lampiran III angka 2.3.2.6](../kutipan/KUT-2149.md)
 - [Lampiran III angka 3.2](../kutipan/KUT-2222.md)
+- [Lampiran III angka 3.3](../kutipan/KUT-3249.md)
+- [Lampiran III angka 3.4](../kutipan/KUT-3250.md)
+- [Lampiran III angka 3.4.1 huruf a sampai huruf d](../kutipan/KUT-3251.md)
+- [Lampiran III angka 3.4.1 huruf i sampai huruf m](../kutipan/KUT-3252.md)
+- [Lampiran III angka 3.4.2](../kutipan/KUT-3253.md)
 - [Lampiran III angka 3.5.1](../kutipan/KUT-2223.md)
+- [Lampiran III angka 3.5.2 unsur teknis dan proposal rancangan](../kutipan/KUT-3254.md)
+- [Lampiran III angka 3.6](../kutipan/KUT-3255.md)
 - [Lampiran III angka 4.2.3 paragraf adendum dokumen pemilihan](../kutipan/KUT-2457.md)
+- [Lampiran III angka 4.2.10](../kutipan/KUT-3256.md)
+- [Lampiran III angka 4.2.11](../kutipan/KUT-3257.md)
+- [Lampiran III angka 4.2.12 huruf a](../kutipan/KUT-3345.md)
+- [Lampiran III angka 4.2.12 huruf b dan huruf c](../kutipan/KUT-3258.md)
+- [Lampiran III angka 5.2](../kutipan/KUT-3259.md)
 - [Lampiran III angka 6.10 huruf d e](../kutipan/KUT-2551.md)
+- [Lampiran III angka 6.11.1](../kutipan/KUT-3260.md)
+- [Lampiran III angka 6.11.2](../kutipan/KUT-3261.md)
+- [Lampiran III angka 6.13 batas dan larangan perubahan](../kutipan/KUT-3263.md)
 - [Lampiran III angka 6.13 kalimat akhir](../kutipan/KUT-0799.md)
+- [Lampiran III angka 6.13 penyebab perubahan](../kutipan/KUT-3262.md)
 - [Lampiran III angka 6.15 contoh dan penghentian keadaan kahar](../kutipan/KUT-2357.md)
+- [Lampiran III angka 6.16](../kutipan/KUT-3264.md)
+- [Lampiran III angka 6.17](../kutipan/KUT-3265.md)
+- [Lampiran III angka 6.18](../kutipan/KUT-3266.md)
 - [Lampiran III angka 6.19](../kutipan/KUT-2137.md)
+- [Lampiran III angka 6.21](../kutipan/KUT-3267.md)
+- [Lampiran III angka 6.22 dan angka 6.22.1](../kutipan/KUT-3268.md)
+- [Lampiran III angka 6.22.2](../kutipan/KUT-3269.md)
+- [Lampiran III angka 6.23](../kutipan/KUT-3270.md)
+- [Lampiran III angka 7.1](../kutipan/KUT-3271.md)
+- [Lampiran III angka 7.2](../kutipan/KUT-3272.md)
+- [Lampiran III angka 7.3 sampai angka 7.5](../kutipan/KUT-3273.md)
+- [Lampiran III angka 9.2 dan angka 9.3](../kutipan/KUT-3274.md)
 - [Lampiran III angka I paragraf 1 dan persyaratan penyelenggaraan](../kutipan/KUT-2218.md)
 - [Lampiran III angka I paragraf pengertian PPK pejabat penandatangan Kontrak](../kutipan/KUT-2387.md)
 - [Lampiran III angka I tanggung jawab dan tugas konsultan manajemen konstruksi](../kutipan/KUT-2219.md)

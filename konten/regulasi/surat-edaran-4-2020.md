@@ -4,7 +4,6 @@ title: Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah No
   Negosiasi pada Pemilihan Penyedia dalam Masa Wabah Virus Corona (COVID-19)
 aliases:
 - ./reg-0673
-- ./reg-0689
 status_hukum: Tidak berlaku (masa berlaku berakhir)
 tanggal_cek: '2026-12-26'
 ---

@@ -27,5 +27,7 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [Pasal 10 ayat 1 huruf f dan ayat 2](../kutipan/KUT-2539.md)
 - [Pasal 11 ayat 1 huruf e f h i](../kutipan/KUT-2540.md)
 - [Pasal 13 ayat 1 dan 2](../kutipan/KUT-2541.md)
+- [Pasal 15 ayat (1) (2) (5)](../kutipan/KUT-3391.md)
 - [Pasal 18 ayat 1 ayat 2 huruf a b i dan ayat 3](../kutipan/KUT-2542.md)
+- [Pasal 18 ayat (2) huruf d dan Pasal 21](../kutipan/KUT-3393.md)
 - [Pasal 19 ayat 1 2 dan Pasal 20](../kutipan/KUT-2543.md)

@@ -4,7 +4,6 @@ title: Keputusan Deputi Bidang Pengembangan Strategi dan Kebijakan Lembaga Kebij
   Strategis Pengadaan pada Pelaksanaan Pengadaan Barang/Jasa Internasional
 aliases:
 - ./reg-0353
-- ./reg-0544
 status_hukum: Berlaku
 tanggal_cek: '2026-12-25'
 ---

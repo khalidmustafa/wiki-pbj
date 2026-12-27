@@ -19,3 +19,9 @@ tanggal_cek: '2026-12-22'
 ## Riwayat perubahan
 
 Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+
+## Kutipan pasal
+
+- [Diktum KEDUA angka 4](../kutipan/KUT-3374.md)
+- [Diktum KEDUA angka 11](../kutipan/KUT-3375.md)
+- [Diktum KEDUA angka 25](../kutipan/KUT-3376.md)

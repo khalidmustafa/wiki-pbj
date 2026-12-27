@@ -5,7 +5,6 @@ title: Keputusan Deputi Bidang Hukum dan Penyelesaian Sanggah Lembaga Kebijakan 
   Pemerintah
 aliases:
 - ./reg-0345
-- ./reg-0355
 status_hukum: Berlaku
 tanggal_cek: '2026-12-25'
 ---

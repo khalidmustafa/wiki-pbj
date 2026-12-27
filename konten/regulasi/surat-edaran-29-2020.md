@@ -21,11 +21,11 @@ tanggal_cek: '2026-12-25'
 
 **Mencabut:**
 
-- [Surat Edaran Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem Informasi Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2020 tentang Protokol Verifikasi Dokumen Pelaku Usaha pada Layanan Pengadaan Secara Elektronik](../regulasi/surat-edaran-1-2020.md)
+- [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2020 tentang Model Peraturan Pemimpin Badan Layanan Umum di Lingkungan Kementerian Kesehatan](../regulasi/surat-edaran-1-2020-model-peraturan-pemimpin-badan-layanan-umum-di-lingkungan.md)
 
 ## Linimasa peraturan terkait
 
 Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
 
-- **2020-03-30** · Mencabut · [Surat Edaran Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem Informasi Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2020 tentang Protokol Verifikasi Dokumen Pelaku Usaha pada Layanan Pengadaan Secara Elektronik](../regulasi/surat-edaran-1-2020.md)
+- **2020-01-31** · Mencabut · [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2020 tentang Model Peraturan Pemimpin Badan Layanan Umum di Lingkungan Kementerian Kesehatan](../regulasi/surat-edaran-1-2020-model-peraturan-pemimpin-badan-layanan-umum-di-lingkungan.md)
 - **2020-09-11** · Peraturan ini · Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 29 Tahun 2020 tentang Panduan Penyusunan Peraturan Pengadaan Barang/Jasa pada Badan Layanan Umum

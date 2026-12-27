@@ -25,7 +25,7 @@ tanggal_cek: '2026-12-26'
 
 **Dicabut dengan:**
 
-- [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2023 tentang Afirmasi Belanja Produk Dalam Negeri dan Produk Usaha Mikro, Usaha Kecil, dan Koperasi Melalui E-Purchasing](../regulasi/surat-edaran-3-2023.md)
+- [Surat Edaran Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2023 tentang Contoh Bukti Dukung Model Kematangan Unit Kerja Pengadaan Barang/Jasa Level Proaktif](../regulasi/surat-edaran-3-2023-contoh-bukti-dukung-model-kematangan-unit-kerja-pengadaan.md)
 
 ## Linimasa peraturan terkait
 
@@ -33,4 +33,4 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 
 - **2019-10-14** · Mencabut · [Surat Edaran Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 17 Tahun 2019 tentang Contoh Bukti Dukung Model Kematangan Unit Kerja Pengadaan Barang/Jasa (MK-UKPBJ) Level Proaktif](../regulasi/surat-edaran-17-2019.md)
 - **2022-11-17** · Peraturan ini · Surat Edaran Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2022 tentang Contoh Bukti Dukung Model Kematangan Unit Kerja Pengadaan Barang/Jasa Level Proaktif
-- **2023-02-28** · Dicabut dengan · [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2023 tentang Afirmasi Belanja Produk Dalam Negeri dan Produk Usaha Mikro, Usaha Kecil, dan Koperasi Melalui E-Purchasing](../regulasi/surat-edaran-3-2023.md)
+- **2023-12-20** · Dicabut dengan · [Surat Edaran Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2023 tentang Contoh Bukti Dukung Model Kematangan Unit Kerja Pengadaan Barang/Jasa Level Proaktif](../regulasi/surat-edaran-3-2023-contoh-bukti-dukung-model-kematangan-unit-kerja-pengadaan.md)

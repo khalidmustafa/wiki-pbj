@@ -32,4 +32,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 
 ## Kutipan pasal
 
+- [diktum KEDELAPAN](../kutipan/KUT-3468.md)
+- [diktum KESEMBILAN](../kutipan/KUT-3469.md)
 - [diktum KESEPULUH huruf a b](../kutipan/KUT-3174.md)
+- [diktum KETIGA KEEMPAT](../kutipan/KUT-3467.md)

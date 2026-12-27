@@ -4,7 +4,7 @@ id: ART-0040
 kategori:
 - Pelaksanaan dan Serah Terima
 tanggal_acuan: '2026-11-25'
-tanggal_reviu: '2026-11-25'
+tanggal_reviu: '2026-12-27'
 ---
 
 > [!infobox] Kegagalan Bangunan
@@ -40,7 +40,7 @@ Penilai Ahli adalah orang perseorangan, kelompok, atau lembaga yang diberikan ke
 ## Dasar hukum
 
 - Undang-Undang Nomor 2 Tahun 2017 tentang Jasa Konstruksi ([lihat peraturan](../regulasi/uu-2-2017.md)), sebagaimana telah diubah dengan Undang-Undang Nomor 6 Tahun 2023 ([lihat peraturan](../regulasi/uu-6-2023.md)): Pasal 1 angka 10, Pasal 60, Pasal 63, dan Pasal 65 sampai dengan Pasal 67.
-- Peraturan Pemerintah Nomor 22 Tahun 2020 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 14 Tahun 2021 ([lihat peraturan](../regulasi/pp-14-2021.md)): Pasal 1 angka 35.
+- Peraturan Pemerintah Nomor 22 Tahun 2020 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 14 Tahun 2021 ([lihat peraturan](../regulasi/pp-14-2021.md)): Pasal 1 angka 35, Pasal 85D, Pasal 85L, dan Pasal 85N.
 - Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 78 ayat (3) huruf b.
 
 ## Ketentuan pokok
@@ -49,7 +49,7 @@ Penilai Ahli adalah orang perseorangan, kelompok, atau lembaga yang diberikan ke
 
 Bila penyelenggaraan Jasa Konstruksi tidak memenuhi Standar Keamanan, Keselamatan, Kesehatan, dan Keberlanjutan, Pengguna Jasa dan/atau Penyedia Jasa dapat menjadi pihak yang bertanggung jawab terhadap Kegagalan Bangunan. Kegagalan Bangunan ditetapkan oleh penilai ahli, dan penilai ahli ditetapkan oleh Menteri.[^2][^5]
 
-Pengguna Jasa dan/atau pihak lain yang dirugikan akibat Kegagalan Bangunan dapat melaporkan terjadinya Kegagalan Bangunan kepada Menteri.[^5]
+Pengguna Jasa dan/atau pihak lain yang dirugikan akibat Kegagalan Bangunan dapat melaporkan terjadinya Kegagalan Bangunan kepada Menteri.[^5] Pemilik atau penanggung jawab bangunan juga dapat melapor. Laporan disampaikan kepada Lembaga Pengembangan Jasa Konstruksi (LPJK) dalam jangka waktu 3 hari kalender setelah kejadian, dan LPJK menugaskan Penilai Ahli paling lama 30 hari kerja sejak laporan diterima. Hasil penilaian Penilai Ahli bersifat final dan mengikat.[^7]
 
 ### Jangka waktu tanggung jawab
 
@@ -95,5 +95,6 @@ Tanggul longsor atau jebol setelah serah terima karena musim hujan dibahas dalam
 [^4]: Peraturan Pemerintah Nomor 22 Tahun 2020 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 14 Tahun 2021, Pasal 1 angka 35 ([PP 22/2020 sebagaimana telah diubah terakhir dengan PP 14/2021, Pasal 1 angka 35](../kutipan/KUT-0867.md)).
 [^5]: Undang-Undang Nomor 2 Tahun 2017, Pasal 60 ayat (3), Pasal 63, Pasal 65 ayat (3) dan ayat (4), Pasal 66 ayat (1), dan Pasal 67 ayat (1) ([UU 2/2017, Pasal 60 ayat 3 Pasal 63 Pasal 65 ayat 3 4 Pasal 66 ayat 1 Pasal 67 ayat 1](../kutipan/KUT-0434.md)).
 [^6]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 78 ayat (3) huruf b ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 78 ayat 1 huruf c e ayat 3 huruf b c g i Pasal 80 ayat 4 5 dan Pasal 81](../kutipan/KUT-2061.md)).
+[^7]: Peraturan Pemerintah Nomor 22 Tahun 2020 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 14 Tahun 2021, Pasal 85D ayat (1), ayat (2), dan ayat (4), Pasal 85L ayat (2), dan Pasal 85N ayat (3) ([PP 14/2021, Pasal I angka 31 Pasal 85D Pasal 85E Pasal 85L dan Pasal 85N](../kutipan/KUT-3464.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

@@ -29,3 +29,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 
 - **2020-08-05** · Mengubah · [Peraturan Kepolisian Negara Republik Indonesia Nomor 4 Tahun 2020 tentang Pengamanan Swakarsa](../regulasi/perpol-4-2020.md)
 - **2023-01-16** · Peraturan ini · Peraturan Kepolisian Negara Republik Indonesia Nomor 1 Tahun 2023 tentang Perubahan atas Peraturan Kepolisian Negara Republik Indonesia Nomor 4 Tahun 2020 tentang Pengamanan Swakarsa
+
+## Kutipan pasal
+
+- [Pasal I angka 1 sampai angka 3](../kutipan/KUT-3373.md)

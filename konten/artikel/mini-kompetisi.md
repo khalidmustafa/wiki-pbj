@@ -3,8 +3,8 @@ title: Mini Kompetisi
 id: ART-0088
 kategori:
 - E-purchasing dan Katalog
-tanggal_acuan: '2026-12-03'
-tanggal_reviu: '2026-12-03'
+tanggal_acuan: '2026-12-27'
+tanggal_reviu: '2026-12-27'
 ---
 
 > [!infobox] Mini Kompetisi
@@ -22,12 +22,14 @@ tanggal_reviu: '2026-12-03'
 > - [Peraturan LKPP 2/2026, Pasal 17 ayat 4](../kutipan/KUT-0189.md)
 > - [Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 67](../kutipan/KUT-2079.md)
 > - [Surat Edaran 18634/D.2.3/08/2025, angka 2](../kutipan/KUT-0717.md)
+> - [Surat Edaran 5676/D.2.3/03/2026, perubahan metode kategori material peralatan](../kutipan/KUT-3419.md)
+> - [Surat Edaran 18522/D.2.3/07/2026, kualifikasi peserta sementara](../kutipan/KUT-3420.md)
 >
 > **Glosarium:** [Katalog Elektronik](../glosarium/katalog-elektronik.md), [Penyedia Katalog](../glosarium/penyedia-katalog.md)
 >
 > **Kategori:** [E-purchasing dan Katalog](../kategori/e-purchasing-dan-katalog.md)
 >
-> **Status ketentuan per:** 2026-12-03
+> **Status ketentuan per:** 2026-12-27
 
 **Mini kompetisi** adalah salah satu metode [E-purchasing](../artikel/e-purchasing.md), yang dilakukan terhadap dua atau lebih Penyedia Katalog yang memiliki produk yang sama atau produk dengan spesifikasi yang sama dengan barang/jasa yang dibutuhkan.[^1] Dua metode lainnya adalah pembelian langsung dan negosiasi harga.[^2]
 
@@ -42,6 +44,7 @@ E-purchasing sendiri didefinisikan sebagai tata cara pembelian/memperoleh barang
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/perpres-16-2018.md)) sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 50 ayat (5) sampai dengan ayat (5c) dan Pasal 67.
 - Peraturan LKPP Nomor 2 Tahun 2026 tentang Katalog Elektronik dalam Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/peraturan-lkpp-2-2026.md)): Pasal 1 angka 20, Pasal 12, Pasal 14, dan Pasal 17.
 - Surat Direktur Pasar Digital Pengadaan LKPP Nomor 18634/D.2.3/08/2025 ([lihat peraturan](../regulasi/surat-edaran-18634-d-2-3-08-2025.md)), untuk produk sektor konstruksi.
+- Pemberitahuan perubahan metode E-purchasing kategori material, peralatan, dan jasa sewa peralatan konstruksi ([lihat peraturan](../regulasi/surat-edaran-5676-d-2-3-03-2026.md)) serta pemberitahuan kualifikasi peserta mini kompetisi pekerjaan konstruksi ([lihat peraturan](../regulasi/surat-edaran-18522-d-2-3-07-2026.md)), Pusat Bantuan INAPROC.
 
 ## Riwayat pengaturan
 
@@ -78,11 +81,15 @@ Preferensi harga diberlakukan untuk pengadaan yang menggunakan metode Tender ata
 
 Surat Direktur Pasar Digital Pengadaan LKPP Nomor 18634/D.2.3/08/2025 menyatakan bahwa seluruh transaksi pengadaan produk sektor konstruksi melalui Katalog Elektronik sejak surat itu diterbitkan wajib menggunakan metode mini kompetisi.[^9]
 
+Sejak 24 Februari 2026, sistem Katalog Elektronik memperkenankan metode mini kompetisi atau negosiasi untuk material olahan utama, material dasar utama, komponen struktur, pesawat angkat, pesawat angkut, pesawat tenaga dan produksi, pesawat/peralatan konstruksi lainnya, serta jasa sewa pesawat dan peralatan tersebut.[^10] Kategori pekerjaan konstruksi tidak termasuk dalam daftar perubahan itu.
+
+Untuk sementara, peserta mini kompetisi pekerjaan konstruksi tidak dibatasi berdasarkan kualifikasi usaha pada Nomor Induk Berusaha. Kesesuaian kualifikasi pada Sertifikat Badan Usaha dapat diklarifikasi pada tahap evaluasi.[^11]
+
 ## Permasalahan dalam praktik
 
 - **Apakah mini kompetisi wajib.** Mini kompetisi adalah salah satu dari tiga metode E-purchasing. Pemilihan metode, termasuk pembatasan metode oleh pengelola katalog untuk kategori tertentu, dibahas dalam [TJ-0729](../tanya-jawab/TJ-0729.md), [TJ-0706](../tanya-jawab/TJ-0706.md), dan [TJ-0340](../tanya-jawab/TJ-0340.md).
 - **Hanya satu Penyedia Katalog yang memenuhi spesifikasi.** Syarat dua Penyedia Katalog dan pilihan negosiasi harga dibahas dalam [TJ-0707](../tanya-jawab/TJ-0707.md) dan [TJ-0334](../tanya-jawab/TJ-0334.md).
-- **Pekerjaan konstruksi.** Kewajiban mini kompetisi pada produk sektor konstruksi dan hubungannya dengan pengadaan langsung dibahas dalam [TJ-0610](../tanya-jawab/TJ-0610.md). Tata cara mini kompetisi konstruksi yang tidak diatur rinci dalam Peraturan LKPP Nomor 3 Tahun 2026 dibahas dalam [TJ-0326](../tanya-jawab/TJ-0326.md), dan syarat domisili Penyedia dalam [TJ-0012](../tanya-jawab/TJ-0012.md).
+- **Pekerjaan konstruksi.** Kewajiban mini kompetisi pada pekerjaan konstruksi dan hubungannya dengan pengadaan langsung dibahas dalam [TJ-0610](../tanya-jawab/TJ-0610.md). Tata cara mini kompetisi konstruksi yang tidak diatur rinci dalam Peraturan LKPP Nomor 3 Tahun 2026 dibahas dalam [TJ-0326](../tanya-jawab/TJ-0326.md), dan syarat domisili Penyedia dalam [TJ-0012](../tanya-jawab/TJ-0012.md).
 - **HPS.** Kerahasiaan HPS pada mini kompetisi dibahas dalam [TJ-0260](../tanya-jawab/TJ-0260.md).
 - **Setelah Surat Pesanan.** Kesalahan evaluasi yang ditemukan setelah Surat Pesanan dan permintaan penundaan Surat Pesanan dibahas dalam [TJ-0065](../tanya-jawab/TJ-0065.md) dan [TJ-0601](../tanya-jawab/TJ-0601.md).
 
@@ -119,5 +126,7 @@ Surat Direktur Pasar Digital Pengadaan LKPP Nomor 18634/D.2.3/08/2025 menyatakan
 [^7]: Peraturan LKPP Nomor 2 Tahun 2026, Pasal 14 ayat (2) dan ayat (3) ([Peraturan LKPP 2/2026, Pasal 14 ayat 2 3](../kutipan/KUT-0186.md)).
 [^8]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 67 ayat (1) dan ayat (2) ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 67](../kutipan/KUT-2079.md)).
 [^9]: Surat Direktur Pasar Digital Pengadaan LKPP Nomor 18634/D.2.3/08/2025, angka 2 ([Surat Edaran 18634/D.2.3/08/2025, angka 2](../kutipan/KUT-0717.md)).
+[^10]: Pusat Bantuan INAPROC, Pemberitahuan Perubahan Metode E-Purchasing Kategori Produk Material, Peralatan dan Jasa Sewa Peralatan Konstruksi pada Katalog Elektronik Versi 6 ([Surat Edaran 5676/D.2.3/03/2026, perubahan metode kategori material peralatan](../kutipan/KUT-3419.md)).
+[^11]: Pusat Bantuan INAPROC, pemberitahuan kualifikasi usaha peserta Mini Kompetisi Pekerjaan Konstruksi ([Surat Edaran 18522/D.2.3/07/2026, kualifikasi peserta sementara](../kutipan/KUT-3420.md)).
 
-> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-03. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.
+> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-27. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

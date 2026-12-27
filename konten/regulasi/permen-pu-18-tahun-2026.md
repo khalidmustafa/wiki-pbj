@@ -18,7 +18,16 @@ tanggal_cek: '2026-12-26'
 
 ## Riwayat perubahan
 
-Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+**Mencabut:**
+
+- [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 29/PRT/M/2016 tentang Pembentukan Kesepakatan Bersama dan Perjanjian Kerja Sama di Kementerian Pekerjaan Umum dan Perumahan Rakyat](../regulasi/permen-pupr-29-prt-m-2016.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2016-09-08** · Mencabut · [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 29/PRT/M/2016 tentang Pembentukan Kesepakatan Bersama dan Perjanjian Kerja Sama di Kementerian Pekerjaan Umum dan Perumahan Rakyat](../regulasi/permen-pupr-29-prt-m-2016.md)
+- **2026-10-12** · Peraturan ini · Peraturan Menteri Pekerjaan Umum Nomor 18 Tahun 2026 tentang Kesepakatan Bersama dan Perjanjian Kerja Sama di Kementerian Pekerjaan Umum
 
 ## Kutipan pasal
 

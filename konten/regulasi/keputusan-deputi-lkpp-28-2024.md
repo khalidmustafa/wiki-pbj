@@ -22,13 +22,13 @@ tanggal_cek: '2026-12-26'
 
 **Mencabut:**
 
-- [Keputusan Deputi Bidang Pengembangan Strategi dan Kebijakan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2024 tentang Model Dokumen Pemilihan Pengadaan Berkelanjutan untuk Pekerjaan Konstruksi](../regulasi/keputusan-deputi-lkpp-3-2024.md)
+- [Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2024 tentang Petunjuk Pelaksanaan Uji Kompetensi Pengangkatan Dalam Jabatan Fungsional Pengelola Pengadaan Barang/Jasa Melalui Perpindahan Dari Jabatan Lain](../regulasi/keputusan-deputi-lkpp-3-2024-petunjuk-pelaksanaan-uji-kompetensi-pengangkatan-dalam.md)
 
 ## Linimasa peraturan terkait
 
 Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
 
-- **2024-02-19** · Mencabut · [Keputusan Deputi Bidang Pengembangan Strategi dan Kebijakan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2024 tentang Model Dokumen Pemilihan Pengadaan Berkelanjutan untuk Pekerjaan Konstruksi](../regulasi/keputusan-deputi-lkpp-3-2024.md)
+- **2024-01-22** · Mencabut · [Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2024 tentang Petunjuk Pelaksanaan Uji Kompetensi Pengangkatan Dalam Jabatan Fungsional Pengelola Pengadaan Barang/Jasa Melalui Perpindahan Dari Jabatan Lain](../regulasi/keputusan-deputi-lkpp-3-2024-petunjuk-pelaksanaan-uji-kompetensi-pengangkatan-dalam.md)
 - **2024-12-30** · Peraturan ini · Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 28 Tahun 2024 tentang Petunjuk Pelaksanaan Pengangkatan Dalam Jabatan Fungsional Pengelola Pengadaan Barang/Jasa Melalui Perpindahan Dari Jabatan Lain
 
 ## Kutipan pasal

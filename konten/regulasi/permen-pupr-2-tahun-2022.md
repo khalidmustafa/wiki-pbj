@@ -18,7 +18,16 @@ tanggal_cek: '2026-12-26'
 
 ## Riwayat perubahan
 
-Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+**Mencabut:**
+
+- [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 14/PRT/M/2016 tentang Pengendalian Gratifikasi di Kementerian Pekerjaan Umum dan Perumahan Rakyat](../regulasi/permen-pupr-14-prt-m-2016.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2016-04-29** · Mencabut · [Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 14/PRT/M/2016 tentang Pengendalian Gratifikasi di Kementerian Pekerjaan Umum dan Perumahan Rakyat](../regulasi/permen-pupr-14-prt-m-2016.md)
+- **2022-01-07** · Peraturan ini · Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 2 Tahun 2022 tentang Pengendalian Gratifikasi
 
 ## Kutipan pasal
 

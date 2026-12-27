@@ -25,3 +25,6 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 
 - [Lampiran angka 2.1 huruf a](../kutipan/KUT-3183.md)
 - [Lampiran angka 2.1 huruf b](../kutipan/KUT-3184.md)
+- [Lampiran angka II 2.1 huruf e](../kutipan/KUT-3480.md)
+- [Lampiran angka II 2.1 huruf f dan 2.2 huruf c](../kutipan/KUT-3481.md)
+- [Lampiran angka II 2.3](../kutipan/KUT-3482.md)

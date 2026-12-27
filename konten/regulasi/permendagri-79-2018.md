@@ -4,10 +4,10 @@ title: Peraturan Menteri Dalam Negeri Nomor 79 Tahun 2018 tentang Badan Layanan 
 aliases:
 - ./reg-0005
 status_hukum: Berlaku
-tanggal_cek: '2026-10-23'
+tanggal_cek: '2026-12-27'
 ---
 
-> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-10-23.
+> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-12-27.
 
 - **Jenis:** Permendagri
 - **Nomor:** 79

@@ -5,7 +5,6 @@ title: Keputusan Deputi Bidang Hukum dan Penyelesaian Sanggah Lembaga Kebijakan 
   Pemerintah
 aliases:
 - ./reg-0346
-- ./reg-0403
 status_hukum: Berlaku
 tanggal_cek: '2026-12-25'
 ---
@@ -25,6 +24,5 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 
 ## Kutipan pasal
 
-- [Lampiran Bab II huruf A B](../kutipan/KUT-3092.md)
 - [Lampiran Putusan angka 10 huruf a](../kutipan/KUT-3062.md)
 - [Lampiran Tahapan Arbitrase angka 2 dan huruf D Jangka Waktu Arbitrase](../kutipan/KUT-3061.md)

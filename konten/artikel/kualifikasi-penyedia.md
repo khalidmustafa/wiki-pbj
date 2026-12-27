@@ -4,7 +4,7 @@ id: ART-0011
 kategori:
 - Pemilihan Penyedia
 tanggal_acuan: '2026-11-25'
-tanggal_reviu: '2026-11-25'
+tanggal_reviu: '2026-12-27'
 ---
 
 > [!infobox] Kualifikasi Penyedia
@@ -40,6 +40,7 @@ Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah, sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 44.
 - Peraturan LKPP Nomor 3 Tahun 2026 ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Lampiran I angka 3.3.1, angka 3.4, angka 3.4.2, angka 4.1.1, dan angka 4.1.2; Lampiran II angka 3.4, angka 3.4.2, dan angka 4.1.1.
 - Surat Edaran Kepala LKPP Nomor 3 Tahun 2026 ([lihat peraturan](../regulasi/surat-edaran-3-2026.md)): angka 9 huruf b dan huruf d.
+- Peraturan Menteri Pekerjaan Umum Nomor 6 Tahun 2025 ([lihat peraturan](../regulasi/permen-pu-6-2025.md)): Lampiran I huruf A angka A.3 huruf s.
 
 ## Riwayat pengaturan
 
@@ -61,7 +62,7 @@ Untuk jasa konsultansi konstruksi, Pokja Pemilihan memasukkan peserta yang lulus
 
 ### Penyusunan persyaratan
 
-Pokja Pemilihan menyusun persyaratan kualifikasi dengan memperhatikan jenis barang/jasa, nilai pagu anggaran, dan ketentuan persyaratan pelaku usaha yang ditetapkan instansi berwenang.[^7][^8] Pokja Pemilihan dilarang menambah persyaratan kualifikasi yang diskriminatif dan tidak objektif.[^1][^9] Persyaratan kualifikasi paling sedikit meliputi kinerja Penyedia.[^1] Surat Edaran Kepala LKPP Nomor 3 Tahun 2026 menunda pemberlakuan persyaratan kinerja itu sampai peraturan pembinaan Pelaku Usaha diubah atau diganti dan fitur penilaian kinerja tersedia pada sistem.[^10] Surat edaran yang sama mengatur bahwa ketentuan segmentasi usaha jasa konstruksi berlaku setelah ketentuan perizinan berusaha sektor pekerjaan umum terkait ditetapkan.[^11]
+Pokja Pemilihan menyusun persyaratan kualifikasi dengan memperhatikan jenis barang/jasa, nilai pagu anggaran, dan ketentuan persyaratan pelaku usaha yang ditetapkan instansi berwenang.[^7][^8] Pokja Pemilihan dilarang menambah persyaratan kualifikasi yang diskriminatif dan tidak objektif.[^1][^9] Persyaratan kualifikasi paling sedikit meliputi kinerja Penyedia.[^1] Surat Edaran Kepala LKPP Nomor 3 Tahun 2026 menunda pemberlakuan persyaratan kinerja itu sampai peraturan pembinaan Pelaku Usaha diubah atau diganti dan fitur penilaian kinerja tersedia pada sistem.[^10] Surat edaran yang sama mengatur bahwa ketentuan segmentasi usaha jasa konstruksi berlaku setelah ketentuan perizinan berusaha sektor pekerjaan umum terkait ditetapkan.[^11] Peraturan Menteri Pekerjaan Umum Nomor 6 Tahun 2025 telah memuat ketentuan segmentasi usaha itu;[^16] penerapannya pada paket dibahas dalam [TJ-0055](../tanya-jawab/TJ-0055.md).
 
 ### Contoh persyaratan pengalaman
 
@@ -98,6 +99,7 @@ Cara Pokja Pemilihan mengevaluasi pemilik manfaat dan akibat surat pernyataan ya
 - [Surat pernyataan pemilik manfaat yang diminta MDP tidak dilampirkan: dapatkah penawaran digugurkan](../tanya-jawab/TJ-0359.md)
 - [Sisa kemampuan paket (SKP) pada jasa konsultansi konstruksi](../tanya-jawab/TJ-0014.md)
 - [Jalan sah bagi perusahaan konstruksi daerah yang terbentur segmentasi, SBU, dan kemampuan dasar](../tanya-jawab/TJ-0015.md)
+- [Subkontrak oleh Penyedia usaha kecil konstruksi](../tanya-jawab/TJ-0055.md)
 
 ## Lihat juga
 
@@ -122,6 +124,7 @@ Cara Pokja Pemilihan mengevaluasi pemilik manfaat dan akibat surat pernyataan ya
 [^13]: Peraturan LKPP Nomor 3 Tahun 2026, Lampiran II angka 3.4.2 huruf a angka 1) ([Peraturan LKPP 3/2026, Lampiran II angka 3.4.2 huruf a angka 1 huruf a c d](../kutipan/KUT-0098.md)).
 [^14]: Peraturan LKPP Nomor 3 Tahun 2026, Lampiran II angka 4.1.1 huruf f ([Peraturan LKPP 3/2026, Lampiran II angka 4.1.1 huruf f paragraf 1 4](../kutipan/KUT-0511.md)).
 [^15]: Peraturan LKPP Nomor 3 Tahun 2026, Lampiran I angka 4.1.1 ([Peraturan LKPP 3/2026, Lampiran I angka 4.1.1 paragraf pemilik manfaat](../kutipan/KUT-0193.md)).
+[^16]: Peraturan Menteri Pekerjaan Umum Nomor 6 Tahun 2025, Lampiran I huruf A angka A.3 huruf s ([Permen PU 6/2025, Lampiran I huruf A angka A.3 huruf s](../kutipan/KUT-3360.md)).
 [^16]: Peraturan Pemerintah Nomor 22 Tahun 2020 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 14 Tahun 2021, Pasal 1 angka 22 ([PP 22/2020 sebagaimana telah diubah terakhir dengan PP 14/2021, Pasal 1 angka 22](../kutipan/KUT-0853.md)).
 
 > Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

@@ -4,8 +4,6 @@ title: Surat Edaran Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem In
   Verifikasi Dokumen Pelaku Usaha pada Layanan Pengadaan Secara Elektronik
 aliases:
 - ./reg-0686
-- ./reg-0690
-- ./reg-0696
 status_hukum: Tidak berlaku (masa berlaku berakhir)
 tanggal_cek: '2026-12-26'
 ---
@@ -22,13 +20,4 @@ tanggal_cek: '2026-12-26'
 
 ## Riwayat perubahan
 
-**Dicabut dengan:**
-
-- [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 29 Tahun 2020 tentang Panduan Penyusunan Peraturan Pengadaan Barang/Jasa pada Badan Layanan Umum](../regulasi/surat-edaran-29-2020.md)
-
-## Linimasa peraturan terkait
-
-Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
-
-- **2020-03-30** · Peraturan ini · Surat Edaran Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem Informasi Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2020 tentang Protokol Verifikasi Dokumen Pelaku Usaha pada Layanan Pengadaan Secara Elektronik
-- **2020-09-11** · Dicabut dengan · [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 29 Tahun 2020 tentang Panduan Penyusunan Peraturan Pengadaan Barang/Jasa pada Badan Layanan Umum](../regulasi/surat-edaran-29-2020.md)
+Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.

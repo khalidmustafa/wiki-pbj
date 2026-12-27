@@ -3,10 +3,10 @@ title: Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Peme
 aliases:
 - ./reg-0001
 status_hukum: Berlaku dengan perubahan
-tanggal_cek: '2026-10-23'
+tanggal_cek: '2026-12-27'
 ---
 
-> **Status hukum: Berlaku dengan perubahan.** Diperiksa terhadap sumber resmi per 2026-10-23.
+> **Status hukum: Berlaku dengan perubahan.** Diperiksa terhadap sumber resmi per 2026-12-27.
 
 - **Jenis:** Perpres
 - **Nomor:** 16

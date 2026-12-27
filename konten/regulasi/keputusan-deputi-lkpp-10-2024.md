@@ -4,10 +4,10 @@ title: Keputusan Deputi Bidang Transformasi Pengadaan Digital LKPP Nomor 10 Tahu
 aliases:
 - ./reg-0016
 status_hukum: Berlaku
-tanggal_cek: '2026-10-23'
+tanggal_cek: '2026-12-27'
 ---
 
-> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-10-23.
+> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-12-27.
 
 - **Jenis:** Keputusan Deputi LKPP
 - **Nomor:** 10

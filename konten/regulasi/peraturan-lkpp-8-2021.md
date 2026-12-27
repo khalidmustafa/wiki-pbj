@@ -20,3 +20,9 @@ tanggal_cek: '2026-12-26'
 ## Riwayat perubahan
 
 Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+
+## Kutipan pasal
+
+- [Pasal 12 ayat (5)](../kutipan/KUT-3404.md)
+- [Pasal 22 ayat (1) (2) (3) (7)](../kutipan/KUT-3405.md)
+- [Pasal 23](../kutipan/KUT-3406.md)

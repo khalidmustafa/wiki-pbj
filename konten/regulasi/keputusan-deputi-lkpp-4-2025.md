@@ -4,7 +4,6 @@ title: Keputusan Deputi Bidang Hukum dan Penyelesaian Sanggah Lembaga Kebijakan 
   Barang/Jasa Pemerintah
 aliases:
 - ./reg-0344
-- ./reg-0397
 status_hukum: Berlaku
 tanggal_cek: '2026-12-25'
 ---

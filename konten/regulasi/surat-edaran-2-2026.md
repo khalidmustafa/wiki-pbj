@@ -4,7 +4,6 @@ title: Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah No
   Pengelola Pengadaan Barang/Jasa
 aliases:
 - ./reg-0246
-- ./reg-0247
 status_hukum: Berlaku
 tanggal_cek: '2026-12-09'
 ---
@@ -25,5 +24,3 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 ## Kutipan pasal
 
 - [Angka 5](../kutipan/KUT-2483.md)
-- [Angka 5 huruf a d](../kutipan/KUT-2484.md)
-- [Angka 5 huruf e f dan angka 6 huruf a](../kutipan/KUT-2485.md)

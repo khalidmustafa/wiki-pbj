@@ -20,11 +20,11 @@ tanggal_cek: '2026-12-26'
 
 **Mencabut:**
 
-- [Keputusan Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem Informasi Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 20 Tahun 2018 tentang Panduan Penggunaan Aplikasi Sistem Pengadaan Secara Elektronik di Bawah Versi 4.3 untuk Pelaksanaan Pengadaan Barang/Jasa Berdasarkan Peraturan Presiden Nomor 16 Tahun 2018](../regulasi/keputusan-deputi-lkpp-20-2018.md)
+- [Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 20 Tahun 2018 tentang Komite Sertifikasi Keahlian Tingkat Dasar Pengadaan Barang/Jasa Pemerintah](../regulasi/keputusan-deputi-lkpp-20-2018-komite-sertifikasi-keahlian-tingkat-dasar-pengadaan-barang.md)
 
 ## Linimasa peraturan terkait
 
 Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
 
-- **2018-07-13** · Mencabut · [Keputusan Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem Informasi Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 20 Tahun 2018 tentang Panduan Penggunaan Aplikasi Sistem Pengadaan Secara Elektronik di Bawah Versi 4.3 untuk Pelaksanaan Pengadaan Barang/Jasa Berdasarkan Peraturan Presiden Nomor 16 Tahun 2018](../regulasi/keputusan-deputi-lkpp-20-2018.md)
+- **2018-08-06** · Mencabut · [Keputusan Deputi Bidang Pengembangan dan Pembinaan Sumber Daya Manusia Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 20 Tahun 2018 tentang Komite Sertifikasi Keahlian Tingkat Dasar Pengadaan Barang/Jasa Pemerintah](../regulasi/keputusan-deputi-lkpp-20-2018-komite-sertifikasi-keahlian-tingkat-dasar-pengadaan-barang.md)
 - **2020-12-11** · Peraturan ini · Keputusan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 230 Tahun 2020 tentang Komite Penjaminan Mutu Pelatihan dan Sertifikasi Pengadaan Barang/Jasa

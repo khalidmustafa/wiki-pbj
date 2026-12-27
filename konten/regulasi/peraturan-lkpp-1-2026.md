@@ -32,4 +32,8 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 
 ## Kutipan pasal
 
+- [Lampiran V Bab IV huruf A angka 2](../kutipan/KUT-3409.md)
+- [Lampiran V Bab IV huruf B angka 6](../kutipan/KUT-3410.md)
+- [Lampiran V angka 6 huruf b angka 2 jumlah anggota panel](../kutipan/KUT-3408.md)
 - [Pasal 20 ayat 1 dan Pasal 24](../kutipan/KUT-3045.md)
+- [Pasal 38 ayat (1) (2)](../kutipan/KUT-3407.md)

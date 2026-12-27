@@ -4,10 +4,10 @@ title: Surat Edaran Kepala Badan Kepegawaian Negara Nomor 1/SE/I/2021 tentang Ke
 aliases:
 - ./reg-0067
 status_hukum: Berlaku
-tanggal_cek: '2026-10-28'
+tanggal_cek: '2026-12-27'
 ---
 
-> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-10-28.
+> **Status hukum: Berlaku.** Diperiksa terhadap sumber resmi per 2026-12-27.
 
 - **Jenis:** Surat Edaran
 - **Nomor:** 1/SE/I/2021

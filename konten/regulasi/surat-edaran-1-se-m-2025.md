@@ -20,3 +20,8 @@ tanggal_cek: '2026-12-26'
 ## Riwayat perubahan
 
 Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+
+## Kutipan pasal
+
+- [Huruf E angka 1 dan angka 2](../kutipan/KUT-3343.md)
+- [Huruf E angka 4 sampai angka 6](../kutipan/KUT-3344.md)

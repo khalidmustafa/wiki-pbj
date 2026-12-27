@@ -65,7 +65,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 9 tautan</summary>
+<summary>Tampilkan 10 tautan</summary>
 
 - [Anomali fitur e-Audit Katalog Elektronik (perubahan harga, transaksi berulang, produk baru tayang, kecepatan persetujuan, kesamaan alamat IP): ketentuan apa yang diuji APIP](../tanya-jawab/TJ-0922.md)
 - [Batas fungsi pendampingan ahli pengadaan, ahli hukum kontrak, dan APH dalam PBJ](../tanya-jawab/TJ-0293.md)
@@ -73,6 +73,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Intervensi pihak tertentu dalam pemilihan Penyedia Swakelola](../tanya-jawab/TJ-0079.md)
 - [Keterlibatan Inspektorat pada tahap MC 0](../tanya-jawab/TJ-0177.md)
 - [Pinjam bendera yang dilakukan PPTK: deteksi dan cara menghentikannya](../tanya-jawab/TJ-0642.md)
+- [Reviu APIP sebelum memakai fitur pencatatan untuk pengadaan langsung jasa lainnya perorangan di atas Rp50 juta: substansi, ruang lingkup, dan waktu reviu](../tanya-jawab/TJ-0926.md)
 - [Sanksi pinjam bendera, termasuk bila pekerjaan sudah selesai tanpa masalah](../tanya-jawab/TJ-0639.md)
 - [Setelah pengumuman, pemenang dan HPS tidak memakai analisa AHSP (item LS dan "dihitung"): apa jalurnya](../tanya-jawab/TJ-0556.md)
 - [Siapa APH dan APIP, dan apa bedanya di tingkat kabupaten/kota, provinsi, dan pusat](../tanya-jawab/TJ-0313.md)

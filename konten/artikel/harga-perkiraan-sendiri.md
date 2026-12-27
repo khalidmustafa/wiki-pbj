@@ -40,7 +40,7 @@ Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah, sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([Perpres 16/2018](../regulasi/perpres-16-2018.md), [Perpres 46/2025](../regulasi/perpres-46-2025.md)): Pasal 1 angka 33, Pasal 11 ayat (1) huruf e, dan Pasal 26.
 - Peraturan LKPP Nomor 3 Tahun 2026 tentang Pedoman Persiapan dan Pelaksanaan Pengadaan Barang/Jasa melalui Penyedia ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Lampiran I angka 2.2.2 sampai dengan angka 2.2.5 dan angka 3.1 huruf c; Lampiran II angka 2.2.2 dan angka 2.2.4.
 - Peraturan LKPP Nomor 2 Tahun 2026 tentang Katalog Elektronik ([lihat peraturan](../regulasi/peraturan-lkpp-2-2026.md)): Pasal 13.
-- Surat Edaran Kepala LKPP Nomor 2 Tahun 2023 tentang Penjelasan atas Implementasi dan Penggunaan Kodifikasi Barang/Jasa pada SPSE ([lihat peraturan](../regulasi/surat-edaran-2-2023.md)): huruf E.
+- Surat Edaran Kepala LKPP Nomor 2 Tahun 2023 tentang Penjelasan atas Implementasi dan Penggunaan Kodifikasi Barang/Jasa pada SPSE ([lihat peraturan](../regulasi/surat-edaran-2-2023-penjelasan-atas-implementasi-dan-penggunaan-kodifikasi.md)): huruf E.
 
 ## Riwayat pengaturan
 
