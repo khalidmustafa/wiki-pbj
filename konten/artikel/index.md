@@ -32,6 +32,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 
 - [Harga Perkiraan Sendiri](./harga-perkiraan-sendiri.md)
 - [Harga Satuan Timpang](./harga-satuan-timpang.md)
+- [Honorarium Pelaku Pengadaan](./honorarium-pelaku-pengadaan.md)
 
 ## J
 

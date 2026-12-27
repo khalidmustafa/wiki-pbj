@@ -6,6 +6,7 @@ title: 'Kategori: Pelaku PBJ'
 
 - [Agen Pengadaan](../artikel/agen-pengadaan.md)
 - [Delegasi, Mandat, Pelaksana Harian, dan Pelaksana Tugas dalam Pengadaan Barang/Jasa](../artikel/delegasi-mandat-pelaksana-harian-dan-pelaksana-tugas.md)
+- [Honorarium Pelaku Pengadaan](../artikel/honorarium-pelaku-pengadaan.md)
 - [Kelompok Kerja Pemilihan](../artikel/kelompok-kerja-pemilihan.md)
 - [Konflik Kepentingan dalam Pengadaan Barang/Jasa](../artikel/konflik-kepentingan-dalam-pengadaan-barang-jasa.md)
 - [Model Kematangan UKPBJ](../artikel/model-kematangan-ukpbj.md)
