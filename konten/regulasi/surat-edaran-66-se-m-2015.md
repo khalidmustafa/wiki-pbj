@@ -22,4 +22,11 @@ tanggal_cek: '2026-12-26'
 
 **Dicabut dengan:**
 
-- Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 11/SE/M/2019 tentang Petunjuk Teknis Biaya Penyelenggaraan Sistem Manajemen Keselamatan Konstruksi
+- [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 11/SE/M/2019 tentang Petunjuk Teknis Biaya Penyelenggaraan Sistem Manajemen Keselamatan Konstruksi](../regulasi/surat-edaran-11-se-m-2019.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2015-12-03** · Peraturan ini · Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 66/SE/M/2015 tentang Biaya Penyelenggaraan Sistem Manajemen Keselamatan dan Kesehatan Kerja (SMK3) Konstruksi Bidang Pekerjaan Umum
+- **2019-08-01** · Dicabut dengan · [Surat Edaran Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 11/SE/M/2019 tentang Petunjuk Teknis Biaya Penyelenggaraan Sistem Manajemen Keselamatan Konstruksi](../regulasi/surat-edaran-11-se-m-2019.md)

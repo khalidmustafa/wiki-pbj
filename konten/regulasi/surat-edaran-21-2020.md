@@ -21,4 +21,11 @@ tanggal_cek: '2026-12-26'
 
 **Dicabut dengan:**
 
-- Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 31 Tahun 2020 tentang Pelaksanaan Program Bela Pengadaan
+- [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 31 Tahun 2020 tentang Pelaksanaan Program Bela Pengadaan](../regulasi/surat-edaran-31-2020.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2020-07-02** · Peraturan ini · Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 21 Tahun 2020 tentang Pengadaan Langsung untuk Pelaku Usaha Mikro dan Kecil Melalui Aplikasi Bela Pengadaan
+- **2020-12-15** · Dicabut dengan · [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 31 Tahun 2020 tentang Pelaksanaan Program Bela Pengadaan](../regulasi/surat-edaran-31-2020.md)

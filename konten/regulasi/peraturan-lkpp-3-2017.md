@@ -21,4 +21,11 @@ tanggal_cek: '2026-12-26'
 
 **Dicabut dengan:**
 
-- Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 4 Tahun 2019 tentang Petunjuk Pelaksanaan Penyesuaian/Inpassing Jabatan Fungsional Pengelola Pengadaan Barang/Jasa
+- [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 4 Tahun 2019 tentang Petunjuk Pelaksanaan Penyesuaian/Inpassing Jabatan Fungsional Pengelola Pengadaan Barang/Jasa](../regulasi/peraturan-lkpp-4-2019.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2017-06-22** · Peraturan ini · Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 3 Tahun 2017 tentang Petunjuk Teknis Pelaksanaan Penyesuaian/Inpassing Pejabat Fungsional Pengelola Pengadaan Barang/Jasa
+- **2019-09-10** · Dicabut dengan · [Peraturan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 4 Tahun 2019 tentang Petunjuk Pelaksanaan Penyesuaian/Inpassing Jabatan Fungsional Pengelola Pengadaan Barang/Jasa](../regulasi/peraturan-lkpp-4-2019.md)

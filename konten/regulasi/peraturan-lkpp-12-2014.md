@@ -26,7 +26,7 @@ tanggal_cek: '2026-12-26'
 
 **Dicabut dengan:**
 
-- Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 20 Tahun 2014 tentang Pelaksanaan Pengadaan Buku Kurikulum 2013 Melalui E-Purchasing
+- [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 20 Tahun 2014 tentang Pelaksanaan Pengadaan Buku Kurikulum 2013 Melalui E-Purchasing](../regulasi/peraturan-lkpp-20-2014.md)
 
 ## Linimasa peraturan terkait
 
@@ -34,3 +34,4 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 
 - **2014-05-12** · Mengubah · [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 10 Tahun 2014 tentang Pelaksanaan Pengadaan Buku Kurikulum 2013 Melalui E-Purchasing](../regulasi/peraturan-lkpp-10-2014.md)
 - **2014-07-15** · Peraturan ini · Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 12 Tahun 2014 tentang Perubahan atas Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 10 Tahun 2014 tentang Pelaksanaan Pengadaan Buku Kurikulum 2013 Melalui E-Purchasing
+- **2014-11-04** · Dicabut dengan · [Peraturan Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 20 Tahun 2014 tentang Pelaksanaan Pengadaan Buku Kurikulum 2013 Melalui E-Purchasing](../regulasi/peraturan-lkpp-20-2014.md)

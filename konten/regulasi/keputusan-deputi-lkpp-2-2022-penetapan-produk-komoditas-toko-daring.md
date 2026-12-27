@@ -21,4 +21,11 @@ tanggal_cek: '2026-12-26'
 
 **Dicabut dengan:**
 
-- Keputusan Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem Informasi Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 129 Tahun 2022 tentang Percepatan Peningkatan Transaksi Belanja Produk Dalam Negeri dalam Toko Daring
+- [Keputusan Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem Informasi Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 129 Tahun 2022 tentang Percepatan Peningkatan Transaksi Belanja Produk Dalam Negeri dalam Toko Daring](../regulasi/keputusan-deputi-lkpp-129-2022.md)
+
+## Linimasa peraturan terkait
+
+Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, periksa ketentuan peralihan dan tanggal berlakunya pasal.
+
+- **2022-01-12** · Peraturan ini · Keputusan Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem Informasi Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2022 tentang Penetapan Produk/Komoditas Toko Daring
+- **2022-06-21** · Dicabut dengan · [Keputusan Deputi Bidang Monitoring-Evaluasi dan Pengembangan Sistem Informasi Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 129 Tahun 2022 tentang Percepatan Peningkatan Transaksi Belanja Produk Dalam Negeri dalam Toko Daring](../regulasi/keputusan-deputi-lkpp-129-2022.md)
