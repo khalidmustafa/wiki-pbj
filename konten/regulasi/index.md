@@ -4,7 +4,7 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 884. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 887. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
 ## Undang-Undang (76)
@@ -142,8 +142,9 @@ Jumlah peraturan: 884. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Pemerintah Nomor 55 Tahun 1957 tentang Perubahan Peraturan Pemerintah No. 7 Tahun 1952 (Lembaran-Negara Tahun 1952 No. 11) tentang Pembelian Barang-Barang untuk Perlengkapan Jawatan-Jawatan dan Organisasi-Organisasi Pemerintah](./pp-55-1957.md) _(Dicabut)_
 - [Peraturan Pemerintah Nomor 7 Tahun 1952 tentang Pembelian Barang-Barang untuk Perlengkapan Jawatan-Jawatan dan Organisasi-Organisasi Pemerintah](./pp-7-1952.md) _(Dicabut)_
 
-## Peraturan Presiden (34)
+## Peraturan Presiden (35)
 
+- [Peraturan Presiden Nomor 117 Tahun 2026 tentang Jaminan Kesehatan](./perpres-117-2026.md) _(Berlaku)_
 - [Peraturan Presiden Nomor 26 Tahun 2026 tentang Pengadaan Minyak Bumi, Bahan Bakar Minyak, dan/atau Liquefied Petroleum Gas untuk Ketahanan Energi Nasional](./perpres-26-2026.md) _(Berlaku)_
 - [Peraturan Presiden Nomor 21 Tahun 2026 tentang Penugasan Khusus dalam Rangka Percepatan Pelaksanaan Pembangunan Infrastruktur](./perpres-21-2026.md) _(Berlaku)_
 - [Peraturan Presiden Nomor 14 Tahun 2026 tentang Percepatan Pelaksanaan Penyediaan Infrastruktur Pascapanen dalam rangka Ketahanan Pangan Nasional](./perpres-14-2026.md) _(Berlaku)_
@@ -198,7 +199,7 @@ Jumlah peraturan: 884. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Keputusan Presiden Nomor 14 Tahun 1971 tentang Pedoman Pelaksanaan Anggaran Pendapatan dan Belandja Negara Tahun 1971/1972](./keppres-14-1971.md) _(Tidak berlaku (masa berlaku berakhir))_
 - [Keputusan Presiden Nomor 33 Tahun 1969 tentang Pedoman Pelaksanaan Anggaran dan Pendapatan dan Belanja Negara Tahun 1969/1970](./keppres-33-1969.md) _(Tidak berlaku (masa berlaku berakhir))_
 
-## Peraturan Menteri (175)
+## Peraturan Menteri (176)
 
 - [Peraturan Menteri Keuangan Nomor 91 Tahun 2026 tentang Pembinaan dan Pengembangan Kompetensi Pejabat Perbendaharaan Pengelola Anggaran Pendapatan dan Belanja Negara](./pmk-91-2026.md) _(Berlaku)_
 - [Peraturan Menteri Keuangan Nomor 87 Tahun 2026 tentang Mekanisme Pelaksanaan Anggaran atas Pekerjaan yang Belum Diselesaikan pada Akhir Tahun Anggaran](./pmk-87-2026.md) _(Berlaku)_
@@ -211,6 +212,7 @@ Jumlah peraturan: 884. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Pekerjaan Umum Nomor 18 Tahun 2026 tentang Kesepakatan Bersama dan Perjanjian Kerja Sama di Kementerian Pekerjaan Umum](./permen-pu-18-tahun-2026.md) _(Berlaku)_
 - [Peraturan Menteri Dalam Negeri Nomor 17 Tahun 2026 tentang Pedoman Penyusunan Anggaran Pendapatan dan Belanja Daerah Tahun Anggaran 2027](./permendagri-17-2026.md) _(Berlaku)_
 - [Peraturan Menteri Pendidikan Dasar dan Menengah Nomor 15 Tahun 2026 tentang Tata Cara Belanja Barang/Jasa oleh Satuan Pendidikan](./permendikdasmen-15-2026.md) _(Berlaku)_
+- [Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 14 Tahun 2026 tentang Penyediaan Listrik Perdesaan dan Bantuan Pasang Baru Listrik](./permen-esdm-14-2026.md) _(Berlaku)_
 - [Peraturan Menteri Pekerjaan Umum Nomor 13 Tahun 2026 tentang Perencanaan dan Pemrograman Pengembangan Infrastruktur Pekerjaan Umum](./permen-pu-13-tahun-2026.md) _(Berlaku)_
 - [Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 10 Tahun 2026 tentang Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 5 Tahun 2022 tentang Organisasi dan Tata Kerja Balai Besar Pengujian Minyak dan Gas Bumi](./permen-esdm-10-2026.md) _(Berlaku)_
 - [Peraturan Menteri Pekerjaan Umum Nomor 10 Tahun 2026 tentang Penggunaan Aspal Buton Olahan untuk Pembangunan dan Preservasi Jalan](./permen-pu-10-2026.md) _(Berlaku)_
@@ -885,8 +887,9 @@ Jumlah peraturan: 884. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2015 tentang Perpanjangan Sertifikat Keahlian Pengadaan Barang/Jasa Pemerintah](./surat-edaran-2-2015.md) _(Belum dapat dipastikan)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2015 tentang Pengumuman Pengadaan Barang/Jasa di Surat Kabar](./surat-edaran-1-2015.md) _(Dicabut)_
 
-## Lainnya (33)
+## Lainnya (34)
 
+- [Instruksi Presiden Nomor 13 Tahun 2026 tentang Percepatan Pembangunan dan Operasionalisasi Budi Daya Ikan Tematik](./instruksi-presiden-nomor-13-tahun-2026-tentang-percepatan-pembangunan-dan-operasionalisasi-budi-daya-ikan-tematik.md) _(Berlaku)_
 - [Peraturan Menteri Ketenagakerjaan Nomor 7 Tahun 2026 tentang Pekerjaan Alih Daya](./peraturan-menteri-ketenagakerjaan-nomor-7-tahun-2026-tentang-pekerjaan-alih-daya.md) _(Berlaku)_
 - [Peraturan Badan Pengawasan Keuangan dan Pembangunan Nomor 6 Tahun 2026 tentang Pedoman Pengawasan Intern Pengadaan Barang/Jasa Pemerintah](./peraturan-badan-pengawasan-keuangan-dan-pembangunan-nomor-6-tahun-2026-tentang-pedoman-pengawasan-intern-pengadaan-barang-jasa-pemerintah.md) _(Berlaku)_
 - [Peraturan Menteri Kesehatan Nomor 5 Tahun 2026 tentang Perbekalan Kesehatan](./peraturan-menteri-kesehatan-nomor-5-tahun-2026-tentang-perbekalan-kesehatan.md) _(Berlaku)_

@@ -3,8 +3,8 @@ title: Penunjukan Langsung
 id: ART-0010
 kategori:
 - Pemilihan Penyedia
-tanggal_acuan: '2026-12-13'
-tanggal_reviu: '2026-12-25'
+tanggal_acuan: '2026-12-28'
+tanggal_reviu: '2026-12-28'
 ---
 
 > [!infobox] Penunjukan Langsung
@@ -27,7 +27,7 @@ tanggal_reviu: '2026-12-25'
 >
 > **Kategori:** [Pemilihan Penyedia](../kategori/pemilihan-penyedia.md)
 >
-> **Status ketentuan per:** 2026-12-13
+> **Status ketentuan per:** 2026-12-28
 
 **Penunjukan Langsung** adalah metode pemilihan untuk mendapatkan Penyedia Barang/Pekerjaan Konstruksi/Jasa Konsultansi/Jasa Lainnya dalam keadaan tertentu.[^1] Penunjukan Langsung dilakukan dengan mengundang satu Pelaku Usaha yang dipilih, disertai negosiasi teknis maupun harga.[^2]
 
@@ -41,6 +41,7 @@ Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan 
 - Peraturan LKPP Nomor 3 Tahun 2026 ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Lampiran I angka 5.2.1 dan angka 5.2.2; Lampiran II angka 5.2, angka 5.2.1, dan angka 5.2.5.
 - Surat Edaran Kepala LKPP Nomor 3 Tahun 2026 ([lihat peraturan](../regulasi/surat-edaran-3-2026.md)): angka 9.
 - Peraturan Presiden Nomor 21 Tahun 2026 tentang Penugasan Khusus dalam Rangka Percepatan Pelaksanaan Pembangunan Infrastruktur ([lihat peraturan](../regulasi/perpres-21-2026.md)): Pasal 1 ayat (3) dan ayat (4), dan Pasal 8.
+- Instruksi Presiden Nomor 13 Tahun 2026 tentang Percepatan Pembangunan dan Operasionalisasi Budi Daya Ikan Tematik ([lihat peraturan](../regulasi/instruksi-presiden-nomor-13-tahun-2026-tentang-percepatan-pembangunan-dan-operasionalisasi-budi-daya-ikan-tematik.md)): Diktum KEDUA angka 2 huruf f dan angka 9 huruf b.
 
 ## Riwayat pengaturan
 
@@ -77,6 +78,10 @@ Kriteria keadaan tertentu untuk Jasa Konsultansi meliputi program prioritas peme
 ### Penugasan khusus Kementerian Pekerjaan Umum
 
 Peraturan Presiden Nomor 21 Tahun 2026 menyatakan bahwa dalam pelaksanaan penugasan khusus percepatan pembangunan infrastruktur, Menteri Pekerjaan Umum dapat melakukan penunjukan langsung dalam proses pengadaan barang/jasa pemerintah sesuai dengan ketentuan peraturan perundang-undangan.[^15] Arahan Presiden yang menjadi dasar penugasan itu tercantum dalam risalah rapat/sidang kabinet tertentu, memorandum, atau dokumen lainnya; bila arahan diberikan secara lisan, Menteri Pekerjaan Umum meminta konfirmasi tertulis kepada Menteri Sekretaris Negara bahwa kegiatan tersebut merupakan arahan Presiden.[^16]
+
+### Budi daya ikan tematik
+
+Instruksi Presiden Nomor 13 Tahun 2026 menginstruksikan Menteri Kelautan dan Perikanan melaksanakan kegiatan percepatan budi daya ikan tematik melalui metode penunjukan langsung sesuai dengan ketentuan peraturan perundang-undangan. Kegiatan itu mencakup pekerjaan jasa konstruksi oleh Badan Usaha Milik Negara dan pekerjaan nonkonstruksi oleh penyedia, yang memiliki kompetensi sesuai dengan kegiatan usahanya.[^18] Untuk infrastruktur pendukungnya, Menteri Pekerjaan Umum memakai mekanisme swakelola, penunjukan langsung, dan/atau bentuk pengadaan lainnya sesuai dengan ketentuan peraturan perundang-undangan.[^19]
 
 ### Pelaksana
 
@@ -146,5 +151,7 @@ Penunjukan langsung setelah Kontrak konstruksi diputus dan nasib kontrak konsult
 [^15]: Peraturan Presiden Nomor 21 Tahun 2026, Pasal 8 ([Perpres 21/2026, Pasal 8](../kutipan/KUT-2631.md)).
 [^16]: Peraturan Presiden Nomor 21 Tahun 2026, Pasal 1 ayat (3) dan ayat (4) ([Perpres 21/2026, Pasal 1 ayat 3 4](../kutipan/KUT-2630.md)).
 [^17]: Peraturan LKPP Nomor 2 Tahun 2025, Pasal 2 sampai Pasal 4 ([Peraturan LKPP 2/2025, Pasal 2 sampai Pasal 4](../kutipan/KUT-3039.md)).
+[^18]: Instruksi Presiden Nomor 13 Tahun 2026, Diktum KEDUA angka 2 huruf f ([Instruksi Presiden Nomor 13 Tahun 2026 tentang Percepatan Pembangunan dan Operasionalisasi Budi Daya Ikan Tematik, Diktum KEDUA angka 2 huruf f](../kutipan/KUT-3562.md)).
+[^19]: Instruksi Presiden Nomor 13 Tahun 2026, Diktum KEDUA angka 9 huruf b ([Instruksi Presiden Nomor 13 Tahun 2026 tentang Percepatan Pembangunan dan Operasionalisasi Budi Daya Ikan Tematik, Diktum KEDUA angka 9 huruf b](../kutipan/KUT-3563.md)).
 
-> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-13. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.
+> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-28. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

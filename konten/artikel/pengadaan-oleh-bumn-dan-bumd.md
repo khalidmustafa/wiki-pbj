@@ -3,8 +3,8 @@ title: Pengadaan Barang/Jasa oleh BUMN dan BUMD
 id: ART-0106
 kategori:
 - Asas dan Kebijakan
-tanggal_acuan: '2026-12-09'
-tanggal_reviu: '2026-12-09'
+tanggal_acuan: '2026-12-28'
+tanggal_reviu: '2026-12-28'
 ---
 
 > [!infobox] Pengadaan Barang/Jasa oleh BUMN dan BUMD
@@ -27,7 +27,7 @@ tanggal_reviu: '2026-12-09'
 >
 > **Kategori:** [Asas dan Kebijakan](../kategori/asas-dan-kebijakan.md)
 >
-> **Status ketentuan per:** 2026-12-09
+> **Status ketentuan per:** 2026-12-28
 
 **Pengadaan barang/jasa oleh BUMN dan BUMD** berada di luar ruang lingkup Peraturan Presiden tentang Pengadaan Barang/Jasa Pemerintah. Pengadaan BUMN mengikuti tata cara yang ditetapkan Direksi berdasarkan pedoman umum dari Kepala BP BUMN,[^2] sedangkan ketentuan pengadaan BUMD ditetapkan dengan Peraturan Kepala Daerah.[^10]
 
@@ -43,6 +43,7 @@ BUMD adalah badan usaha yang seluruh atau sebagian besar modalnya dimiliki oleh 
 - Peraturan Pemerintah Nomor 38 Tahun 2026 tentang Pengelolaan Badan Usaha Milik Negara ([lihat peraturan](../regulasi/pp-38-2026.md)): Pasal 163 dan Pasal 171.
 - Peraturan Menteri BUMN Nomor PER-2/MBU/03/2023 tentang Pedoman Tata Kelola dan Kegiatan Korporasi Signifikan BUMN ([lihat peraturan](../regulasi/permen-bumn-per-2-mbu-03-2023.md)): Pasal 145, Pasal 147, Pasal 152 sampai dengan Pasal 154. Peraturan BP BUMN 1/2026 ([lihat peraturan](../regulasi/peraturan-badan-1-2026.md)) mencabut Pasal 162 sampai dengan Pasal 197 peraturan ini; ketentuan pengadaan yang dikutip di sini berada sebelum Pasal 162.[^13]
 - Peraturan Pemerintah Nomor 54 Tahun 2017 tentang Badan Usaha Milik Daerah ([lihat peraturan](../regulasi/pp-54-2017.md)): Pasal 1 angka 1 dan Pasal 93.
+- Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 14 Tahun 2026 tentang Penyediaan Listrik Perdesaan dan Bantuan Pasang Baru Listrik ([lihat peraturan](../regulasi/permen-esdm-14-2026.md)): Pasal 5 ayat (1) dan Pasal 21.
 
 ## Ketentuan pokok
 
@@ -62,6 +63,10 @@ Ketentuan pengadaan dalam PER-2/MBU/03/2023 berlaku untuk semua pengadaan barang
 - **Cara pengadaan.** Cara pengadaan disesuaikan dengan kebutuhan Pengguna dan dilakukan antara lain melalui tender/seleksi umum, tender terbatas/seleksi terbatas (paling sedikit dua penawaran), penunjukan langsung (termasuk melalui beauty contest), atau pengadaan langsung berdasarkan harga pasar, termasuk e-purchasing.[^6]
 - **Pelaksana.** Pengadaan dilaksanakan oleh panitia pengadaan, pejabat pengadaan, atau lembaga profesional yang memenuhi syarat, yang wajib menandatangani pakta integritas (letter of undertaking) untuk setiap pengadaan.[^7]
 - **Pengadaan jangka panjang.** Pengadaan jangka panjang dilakukan antara lain untuk pekerjaan yang penyelesaiannya lebih dari 12 bulan atau lebih dari satu tahun anggaran, yang memberikan manfaat lebih bila dikontrakkan untuk jangka waktu lebih dari satu tahun anggaran, yang memerlukan investasi jangka panjang, atau yang bersifat rutin dan harus tersedia di awal tahun.[^8]
+
+### BUMN: contoh penugasan khusus listrik perdesaan
+
+Pelaksanaan listrik perdesaan yang bersumber dari APBN dilakukan melalui pengadaan barang dan/atau jasa Pemerintah dan penugasan khusus kepada PT PLN (Persero).[^14] Pengadaan barang/jasa oleh PT PLN (Persero) dalam rangka penugasan khusus listrik perdesaan dan bantuan pasang baru listrik dilaksanakan sesuai dengan ketentuan pengadaan barang/jasa di lingkungan PT PLN (Persero).[^15]
 
 ### BUMD
 
@@ -111,5 +116,7 @@ Pelaku Usaha adalah badan usaha atau perseorangan yang melakukan usaha dan/atau 
 [^11]: Peraturan Lembaga LKPP Nomor 2 Tahun 2026, Pasal 1 angka 17 dan 18 ([Peraturan LKPP 2/2026, Pasal 1 angka 17 18](../kutipan/KUT-0264.md)).
 [^12]: Peraturan Lembaga LKPP Nomor 2 Tahun 2026, Pasal 12 ayat (9) sampai dengan ayat (11) ([Peraturan LKPP 2/2026, Pasal 12 ayat 9 sampai 11](../kutipan/KUT-0155.md)).
 [^13]: Peraturan BP BUMN Nomor 1 Tahun 2026, Pasal 55 ([Peraturan Badan 1/2026, Pasal 55](../kutipan/KUT-2433.md)).
+[^14]: Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 14 Tahun 2026, Pasal 5 ayat (1) ([Permen ESDM 14/2026, Pasal 5 ayat 1](../kutipan/KUT-3565.md)).
+[^15]: Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 14 Tahun 2026, Pasal 21 ([Permen ESDM 14/2026, Pasal 21](../kutipan/KUT-3566.md)).
 
-> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-09. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.
+> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-28. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

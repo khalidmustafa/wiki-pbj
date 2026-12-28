@@ -4,8 +4,8 @@ id: ART-0069
 kategori:
 - Asas dan Kebijakan
 - Pelaku PBJ
-tanggal_acuan: '2026-11-26'
-tanggal_reviu: '2026-11-26'
+tanggal_acuan: '2026-12-28'
+tanggal_reviu: '2026-12-28'
 ---
 
 > [!infobox] Pengadaan Barang/Jasa pada BLU dan BLUD
@@ -27,7 +27,7 @@ tanggal_reviu: '2026-11-26'
 >
 > **Kategori:** [Asas dan Kebijakan](../kategori/asas-dan-kebijakan.md), [Pelaku PBJ](../kategori/pelaku-pbj.md)
 >
-> **Status ketentuan per:** 2026-11-26
+> **Status ketentuan per:** 2026-12-28
 
 **Pengadaan Barang/Jasa pada badan layanan umum/badan layanan umum daerah** (BLU/BLUD) dikecualikan dari ketentuan Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 dan diatur tersendiri sesuai dengan ketentuan peraturan perundang-undangan.[^1] Pengaturannya berbeda antara BLU di lingkungan Pemerintah Pusat dan BLUD di lingkungan pemerintah daerah.
 
@@ -48,6 +48,7 @@ Peraturan Menteri Dalam Negeri Nomor 79 Tahun 2018 juga mendefinisikan Fleksibil
 - Peraturan Menteri Dalam Negeri Nomor 79 Tahun 2018 tentang Badan Layanan Umum Daerah ([lihat peraturan](../regulasi/permendagri-79-2018.md)): Pasal 1, Pasal 76, dan Pasal 77.
 - Peraturan LKPP Nomor 5 Tahun 2021 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa yang Dikecualikan pada Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/peraturan-lkpp-5-2021.md)): Pasal 2 dan Pasal 3.
 - Surat Edaran Bersama Kepala LKPP dan Menteri Dalam Negeri Nomor 2 Tahun 2024 / Nomor 000.3.3.2/2067/SJ tentang Pedoman Penyusunan Peraturan Kepala Daerah tentang PBJ Pemerintah di BLUD dan Pedoman Penyusunan Peraturan Pemimpin BLUD Sektor Kesehatan tentang PBJ melalui Penyedia ([lihat peraturan](../regulasi/surat-edaran-bersama-2-2024.md)).
+- Peraturan Presiden Nomor 117 Tahun 2026 tentang Jaminan Kesehatan ([lihat peraturan](../regulasi/perpres-117-2026.md)): Pasal 64.
 
 ## Ketentuan pokok
 
@@ -74,6 +75,10 @@ Ketentuan lebih lanjut mengenai pengadaan BLUD yang mendapat Fleksibilitas itu d
 ### Pedoman Peraturan LKPP Nomor 5 Tahun 2021
 
 Peraturan LKPP Nomor 5 Tahun 2021, yang ditetapkan pada masa Peraturan Presiden Nomor 12 Tahun 2021, memuat pedoman Pengadaan Barang/Jasa pada BLU/BLUD. Menurut peraturan tersebut, Pengadaan Barang/Jasa pada BLU/BLUD yang pembiayaannya sebagian atau seluruhnya dibebankan pada APBN/APBD dilaksanakan berdasarkan ketentuan peraturan perundang-undangan mengenai pengadaan barang/jasa pemerintah, dan dapat menggunakan peraturan pimpinan BLU/BLUD dalam hal terdapat hasil kajian internal BLU/BLUD yang sesuai ketentuan peraturan perundang-undangan. Ketentuan terkait pelaku dan organisasi pengadaan mengacu kepada peraturan LKPP tentang sumber daya manusia pengadaan dan unit kerja pengadaan. BLU/BLUD yang mengatur pengadaannya dengan peraturan pimpinan mengumumkan rencana pengadaan ke dalam aplikasi SIRUP dan menyampaikan data Kontrak dalam aplikasi SPSE.[^9] Rincian pedoman itu dibahas dalam artikel [Pengadaan Barang/Jasa yang Dikecualikan](../artikel/pengadaan-barang-jasa-yang-dikecualikan.md).
+
+### Obat dan alat kesehatan untuk Jaminan Kesehatan
+
+Peraturan Presiden Nomor 117 Tahun 2026 tentang Jaminan Kesehatan mengatur pengadaan sediaan farmasi, alat kesehatan, bahan medis habis pakai, dan perbekalan kesehatan lain oleh Fasilitas Pelayanan Kesehatan untuk Jaminan Kesehatan. Pengadaan itu wajib dilakukan melalui [E-purchasing](../artikel/e-purchasing.md). Bila E-purchasing belum dapat dilakukan, pengadaan dapat memakai metode pemilihan lain sesuai dengan ketentuan peraturan perundang-undangan, dengan mengacu pada formularium dan daftar yang ditetapkan Menteri. Pasal tersebut menyebut Fasilitas Pelayanan Kesehatan tanpa membedakan statusnya sebagai BLU, BLUD, atau bukan.[^10]
 
 ## Permasalahan dalam praktik
 
@@ -103,5 +108,6 @@ Kerja sama penempatan alat laboratorium di rumah sakit yang tidak berstatus BLUD
 [^7]: Peraturan Menteri Keuangan Nomor 129/PMK.05/2020, Pasal 126 ([PMK 129/2020, Pasal 126](../kutipan/KUT-2214.md)).
 [^8]: Peraturan Menteri Dalam Negeri Nomor 79 Tahun 2018, Pasal 76 dan Pasal 77 ([Permendagri 79/2018, Pasal 76 dan 77](../kutipan/KUT-0578.md)).
 [^9]: Peraturan LKPP Nomor 5 Tahun 2021, Pasal 2 dan Pasal 3 ([Peraturan LKPP 5/2021, Pasal 1 Pasal 2 Pasal 3](../kutipan/KUT-2116.md)).
+[^10]: Peraturan Presiden Nomor 117 Tahun 2026, Pasal 64 ayat (1) dan ayat (2) ([Perpres 117/2026, Pasal 64](../kutipan/KUT-3561.md)).
 
-> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-26. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.
+> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-28. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

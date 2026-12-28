@@ -3,8 +3,8 @@ title: E-purchasing
 id: ART-0014
 kategori:
 - E-purchasing dan Katalog
-tanggal_acuan: '2026-11-25'
-tanggal_reviu: '2026-11-25'
+tanggal_acuan: '2026-12-28'
+tanggal_reviu: '2026-12-28'
 ---
 
 > [!infobox] E-purchasing
@@ -27,7 +27,7 @@ tanggal_reviu: '2026-11-25'
 >
 > **Kategori:** [E-purchasing dan Katalog](../kategori/e-purchasing-dan-katalog.md)
 >
-> **Status ketentuan per:** 2026-11-25
+> **Status ketentuan per:** 2026-12-28
 
 **E-purchasing** atau pembelian secara elektronik dari Pelaku Usaha atau Pelaksana Swakelola adalah tata cara pembelian/memperoleh Barang/jasa melalui sistem katalog elektronik.[^1] E-purchasing merupakan salah satu metode pemilihan Penyedia dan wajib dilakukan bila barang/jasa yang dibutuhkan tersedia dalam katalog elektronik, kecuali dalam keadaan yang dikecualikan berdasarkan penilaian PPK.[^2][^3]
 
@@ -39,6 +39,7 @@ Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan 
 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah, sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([Perpres 16/2018](../regulasi/perpres-16-2018.md), [Perpres 46/2025](../regulasi/perpres-46-2025.md)): Pasal 1 angka 35, Pasal 28 ayat (6), Pasal 38 ayat (2), Pasal 41 ayat (2), dan Pasal 50 ayat (5) sampai dengan ayat (5c).
 - Peraturan LKPP Nomor 2 Tahun 2026 tentang Katalog Elektronik ([lihat peraturan](../regulasi/peraturan-lkpp-2-2026.md)): Pasal 1 angka 20 dan angka 21, Pasal 11, dan Pasal 12 sampai dengan Pasal 20.
+- Peraturan Presiden Nomor 117 Tahun 2026 tentang Jaminan Kesehatan ([lihat peraturan](../regulasi/perpres-117-2026.md)): Pasal 64.
 
 ## Riwayat pengaturan
 
@@ -51,6 +52,10 @@ Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46
 E-purchasing dapat dilakukan untuk pengadaan barang, pekerjaan konstruksi, jasa lainnya, atau jasa konsultansi, dan wajib dilakukan untuk memenuhi barang/jasa yang dibutuhkan Kementerian/Lembaga/Pemerintah Daerah apabila tersedia dalam Katalog Elektronik.[^3] Kewajiban itu dikecualikan bila katalog tidak dapat memenuhi kebutuhan dari aspek volume, spesifikasi teknis, waktu, lokasi, dan/atau layanan, atau bila metode selain E-purchasing lebih efisien dan/atau efektif.[^2][^3]
 
 Pengecualian dilakukan berdasarkan penilaian PPK. Dalam menilai, PPK melakukan analisa pasar dan/atau dibantu pihak yang berkompeten. Analisa pasar paling sedikit mengidentifikasi ketersediaan barang/jasa dan Penyedia Katalog, pemenuhan volume dan spesifikasi teknis, kesanggupan Penyedia Katalog dari aspek waktu, lokasi, dan/atau layanan, kesesuaian dengan kategori barang/jasa, dan perbandingan harga dengan barang/jasa sejenis di luar sistem Katalog Elektronik.[^3]
+
+### Obat dan alat kesehatan untuk Jaminan Kesehatan
+
+Peraturan Presiden Nomor 117 Tahun 2026 tentang Jaminan Kesehatan mewajibkan Fasilitas Pelayanan Kesehatan mengadakan sediaan farmasi, alat kesehatan, bahan medis habis pakai, dan perbekalan kesehatan lain untuk Jaminan Kesehatan melalui E-purchasing. Bila E-purchasing belum dapat dilakukan, pengadaan dapat memakai metode pemilihan lain sesuai dengan ketentuan peraturan perundang-undangan, dengan mengacu pada formularium dan daftar yang ditetapkan Menteri. Barang yang tidak terdapat dalam formularium dan daftar itu dapat diadakan sesuai kebutuhan indikasi medis setelah mendapat persetujuan pimpinan Fasilitas Pelayanan Kesehatan.[^20]
 
 ### HPS dan Referensi Harga
 
@@ -128,5 +133,6 @@ Kedudukan Surat Pesanan dibandingkan SPK serta syarat-syarat kontrak dibahas dal
 [^17]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 28 ayat (6) ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 28 ayat 6](../kutipan/KUT-0394.md)).
 [^18]: Peraturan LKPP Nomor 2 Tahun 2026, Pasal 19 ayat (2) ([Peraturan LKPP 2/2026, Pasal 19](../kutipan/KUT-0202.md)).
 [^19]: Peraturan LKPP Nomor 2 Tahun 2026, Pasal 20 ayat (1) dan ayat (2) ([Peraturan LKPP 2/2026, Pasal 20 ayat 1](../kutipan/KUT-0241.md), [Peraturan LKPP 2/2026, Pasal 20 ayat 2 Pasal 21 ayat 1 3 5 Pasal 23 huruf a b](../kutipan/KUT-0489.md)).
+[^20]: Peraturan Presiden Nomor 117 Tahun 2026, Pasal 64 ayat (1) sampai dengan ayat (3) ([Perpres 117/2026, Pasal 64](../kutipan/KUT-3561.md)).
 
-> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.
+> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-28. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.
