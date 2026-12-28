@@ -5,8 +5,8 @@ kategori:
 - Kontrak
 - Pelaksanaan dan Serah Terima
 - Pembayaran dan Jaminan
-tanggal_acuan: '2026-12-15'
-tanggal_reviu: '2026-12-15'
+tanggal_acuan: '2026-12-28'
+tanggal_reviu: '2026-12-28'
 ---
 
 > [!infobox] Pekerjaan pada Akhir Tahun Anggaran
@@ -28,7 +28,7 @@ tanggal_reviu: '2026-12-15'
 >
 > **Kategori:** [Kontrak](../kategori/kontrak.md), [Pelaksanaan dan Serah Terima](../kategori/pelaksanaan-dan-serah-terima.md), [Pembayaran dan Jaminan](../kategori/pembayaran-dan-jaminan.md)
 >
-> **Status ketentuan per:** 2026-12-15
+> **Status ketentuan per:** 2026-12-28
 
 **Pekerjaan pada akhir tahun anggaran** adalah pekerjaan berdasarkan Kontrak yang belum selesai, atau belum dibayar, ketika tahun anggaran berakhir. Peraturan Presiden tentang pengadaan barang/jasa pemerintah membolehkan [pemberian kesempatan](../artikel/pemberian-kesempatan.md) kepada Penyedia untuk menyelesaikan pekerjaan melampaui Tahun Anggaran,[^1] sedangkan mekanisme anggaran dan pembayarannya diatur dalam peraturan pengelolaan keuangan negara dan daerah.
 
@@ -45,6 +45,7 @@ Mekanisme pelaksanaan anggaran untuk pekerjaan yang diselesaikan sampai dengan a
 - Peraturan Menteri Keuangan Nomor 87 Tahun 2026 ([lihat peraturan](../regulasi/pmk-87-2026.md)): Pasal 1, Pasal 2, Pasal 3, Pasal 7 sampai dengan Pasal 12, Pasal 14, Pasal 19, dan Pasal 25, untuk APBN.
 - Peraturan Menteri Keuangan Nomor 84 Tahun 2025 ([lihat peraturan](../regulasi/pmk-84-2025.md)) sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 116 Tahun 2025 ([lihat peraturan](../regulasi/pmk-116-2025.md)), untuk APBN sebelum 11 Desember 2026.
 - Peraturan Menteri Dalam Negeri Nomor 77 Tahun 2020 tentang Pedoman Teknis Pengelolaan Keuangan Daerah ([lihat peraturan](../regulasi/permendagri-77-2020.md)): Lampiran Bab V huruf T dan Bab VI huruf E, untuk APBD.
+- Surat Menteri Dalam Negeri Nomor 900.1.15.1/10283/SJ tanggal 21 Desember 2026 hal Pedoman Pelaksanaan APBD Tahun Anggaran 2027 ([lihat peraturan](../regulasi/surat-edaran-900-1-15-1-10283-sj-2026.md)): Lampiran I angka IV huruf K, untuk APBD Tahun Anggaran 2027.
 
 ## Ketentuan pokok
 
@@ -77,6 +78,8 @@ Untuk pekerjaan yang pembayarannya bersumber dari penerimaan negara bukan pajak 
 ### Pekerjaan yang dibiayai APBD
 
 Pelaksanaan pekerjaan/pembayaran atas Kontrak yang melampaui tahun anggaran dapat terjadi akibat keterlambatan pembayaran terhadap pekerjaan yang telah diselesaikan 100% pada tahun berkenaan, perpanjangan waktu pelaksanaan pekerjaan sesuai peraturan pengadaan barang/jasa, keadaan di luar kendali pemerintah daerah dan/atau penyedia termasuk keadaan kahar, atau kewajiban lainnya pemerintah daerah. Untuk pembayaran atas perpanjangan waktu pelaksanaan pekerjaan, pemerintah daerah antara lain melakukan perubahan peraturan kepala daerah tentang penjabaran APBD yang diberitahukan kepada pimpinan DPRD untuk ditampung dalam peraturan daerah tentang perubahan APBD.[^15]
+
+Untuk Kontrak tahun 2026 yang waktu pelaksanaannya diperpanjang dan dibayar pada Tahun Anggaran 2027, perangkat daerah mencatat utang belanja berdasarkan berita acara serah terima, Tim Anggaran Pemerintah Daerah menginventarisasi utang itu, dan APIP mereviunya sebelum anggaran disesuaikan. Penyesuaian anggaran memanfaatkan belanja tidak terduga; bila tidak mencukupi, digunakan dana hasil penjadwalan ulang program dan kegiatan, penerimaan pembiayaan, atau kas yang tersedia.[^20]
 
 Pekerjaan yang telah selesai pada tahun anggaran sebelumnya, yaitu pekerjaan yang telah ada berita acara serah terima dan telah terbit SPM namun belum dibayar, dianggarkan kembali pada akun belanja dalam APBD tahun anggaran berikutnya.[^16]
 
@@ -140,5 +143,6 @@ Masa pemeliharaan dapat melampaui tahun anggaran.[^19] Lihat [Masa Pemeliharaan 
 [^17]: Peraturan LKPP Nomor 3 Tahun 2026, Lampiran II angka 6.16, paragraf perubahan waktu yang melampaui tahun anggaran ([Peraturan LKPP 3/2026, Lampiran II angka 6.16 paragraf perubahan waktu melampaui tahun anggaran](../kutipan/KUT-0138.md)).
 [^18]: Peraturan LKPP Nomor 3 Tahun 2026, Lampiran I angka 6.13 huruf f angka 3) ([Peraturan LKPP 3/2026, Lampiran I angka 6.13 huruf b d g dan paragraf penutup](../kutipan/KUT-1291.md)).
 [^19]: Peraturan LKPP Nomor 3 Tahun 2026, Lampiran II angka 7.2 huruf e ([Peraturan LKPP 3/2026, Lampiran II angka 7.2 huruf a g](../kutipan/KUT-0248.md)).
+[^20]: Surat Menteri Dalam Negeri Nomor 900.1.15.1/10283/SJ, Lampiran I angka IV huruf K angka 3 dan angka 5 ([Surat Edaran 900.1.15.1/10283/SJ/2026, Lampiran I angka IV huruf K](../kutipan/KUT-2778.md)).
 
-> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-15. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.
+> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-28. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

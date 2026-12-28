@@ -3,8 +3,8 @@ title: Honorarium Pelaku Pengadaan
 id: ART-0108
 kategori:
 - Pelaku PBJ
-tanggal_acuan: '2026-12-09'
-tanggal_reviu: '2026-12-09'
+tanggal_acuan: '2026-12-28'
+tanggal_reviu: '2026-12-28'
 ---
 
 > [!infobox] Honorarium Pelaku Pengadaan
@@ -25,7 +25,7 @@ tanggal_reviu: '2026-12-09'
 >
 > **Kategori:** [Pelaku PBJ](../kategori/pelaku-pbj.md)
 >
-> **Status ketentuan per:** 2026-12-09
+> **Status ketentuan per:** 2026-12-28
 
 **Honorarium pelaku pengadaan** adalah honorarium yang diberikan kepada orang yang ditugaskan dalam pengadaan barang/jasa, seperti Pejabat Pengadaan, Kelompok Kerja Pemilihan, dan perangkat UKPBJ. Besarannya tidak diatur dalam peraturan pengadaan, tetapi dalam standar biaya: Standar Biaya Masukan untuk APBN dan standar harga satuan regional untuk APBD.
 
@@ -40,6 +40,7 @@ Pada APBD, Honorarium Pengadaan Barang/Jasa diatur dalam Peraturan Presiden 72/2
 - Peraturan Menteri Keuangan Nomor 54 Tahun 2026 tentang Standar Biaya Masukan ([lihat peraturan](../regulasi/pmk-54-2026.md)): Pasal 1 sampai dengan Pasal 5, dan Lampiran I huruf A angka 1 sampai dengan angka 3. Dipakai dalam penyusunan rencana kerja dan anggaran mulai tahun anggaran 2027.
 - Peraturan Presiden Nomor 72 Tahun 2025 tentang Standar Harga Satuan Regional ([lihat peraturan](../regulasi/perpres-72-2025.md)): Lampiran I angka 1.1 dan 1.2.
 - Peraturan Menteri Dalam Negeri Nomor 17 Tahun 2026 tentang Pedoman Penyusunan APBD Tahun Anggaran 2027 ([lihat peraturan](../regulasi/permendagri-17-2026.md)): Lampiran angka 3.1.3.
+- Surat Menteri Dalam Negeri Nomor 900.1.15.1/10283/SJ tanggal 21 Desember 2026 hal Pedoman Pelaksanaan APBD Tahun Anggaran 2027 ([lihat peraturan](../regulasi/surat-edaran-900-1-15-1-10283-sj-2026.md)): Lampiran I angka I huruf D.
 
 ## Ketentuan pokok
 
@@ -67,7 +68,7 @@ Menurut Peraturan Presiden 72/2025:[^4]
 
 Besaran honorarium Pejabat Pengadaan Barang/Jasa dalam Peraturan Presiden 72/2025 tercantum Rp680.000 dengan satuan OB.[^5] Besaran ini berlaku sebagai pedoman bagi standar harga satuan yang ditetapkan kepala daerah, bukan besaran yang otomatis dibayarkan.
 
-Honorarium Penanggung Jawab Pengelola Keuangan Daerah diberikan kepada aparatur sipil negara yang diberi tugas antara lain sebagai PA, KPA, PPTK, dan bendahara, berdasarkan besaran pagu yang dikelola. Honorarium itu tidak diberikan bila tugasnya telah diperhitungkan dalam komponen tambahan penghasilan.[^7]
+Honorarium Penanggung Jawab Pengelola Keuangan Daerah diberikan kepada aparatur sipil negara yang diberi tugas antara lain sebagai PA, KPA, PPTK, dan bendahara, berdasarkan besaran pagu yang dikelola. Honorarium itu tidak diberikan bila tugasnya telah diperhitungkan dalam komponen tambahan penghasilan.[^7] Pedoman pelaksanaan APBD Tahun Anggaran 2027 menyebutkan bahwa pegawai yang ditunjuk PA/KPA sebagai PPK tidak dapat diberikan honorarium tersebut, karena standar satuannya tidak diatur dalam Peraturan Presiden 72/2025.[^8]
 
 ## Permasalahan dalam praktik
 
@@ -102,5 +103,6 @@ Honorarium Penanggung Jawab Pengelola Keuangan Daerah diberikan kepada aparatur 
 [^5]: Peraturan Presiden Nomor 72 Tahun 2025, Lampiran I tabel angka 1.2.1 ([Perpres 72/2025, Lampiran I tabel angka 1.2.1](../kutipan/KUT-0656.md)).
 [^6]: Peraturan Menteri Dalam Negeri Nomor 17 Tahun 2026, Lampiran angka 3.1.3 ([Permendagri 17/2026, Lampiran angka 3.1.3 huruf f g k l q](../kutipan/KUT-0555.md)).
 [^7]: Peraturan Presiden Nomor 72 Tahun 2025, Lampiran I angka 1.1 ([Perpres 72/2025, Lampiran I angka 1.1 huruf a c e f](../kutipan/KUT-0592.md)).
+[^8]: Surat Menteri Dalam Negeri Nomor 900.1.15.1/10283/SJ, Lampiran I angka I huruf D angka 3 ([Surat Edaran 900.1.15.1/10283/SJ/2026, Lampiran I angka I huruf D angka 1 dan angka 3](../kutipan/KUT-2774.md)).
 
-> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-09. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.
+> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-28. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

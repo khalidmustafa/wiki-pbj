@@ -128,6 +128,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Artikel terkait
 
 - [Agen Pengadaan](../artikel/agen-pengadaan.md)
+- [Jabatan Fungsional Pengelola Pengadaan Barang/Jasa](../artikel/jabatan-fungsional-pengelola-pengadaan-barang-jasa.md)
 - [Pejabat Pengadaan](../artikel/pejabat-pengadaan.md)
 - [Sertifikasi Kompetensi Pengadaan Barang/Jasa](../artikel/sertifikasi-kompetensi-pengadaan-barang-jasa.md)
 - [Sumber Daya Manusia Pengadaan Barang/Jasa](../artikel/sumber-daya-manusia-pengadaan-barang-jasa.md)

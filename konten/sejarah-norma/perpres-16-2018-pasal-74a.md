@@ -153,6 +153,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 
 ## Artikel terkait
 
+- [Jabatan Fungsional Pengelola Pengadaan Barang/Jasa](../artikel/jabatan-fungsional-pengelola-pengadaan-barang-jasa.md)
 - [Kelompok Kerja Pemilihan](../artikel/kelompok-kerja-pemilihan.md)
 - [Pejabat Pembuat Komitmen](../artikel/pejabat-pembuat-komitmen.md)
 - [Pejabat Pengadaan](../artikel/pejabat-pengadaan.md)

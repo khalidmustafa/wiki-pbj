@@ -503,7 +503,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Artikel terkait
 
 <details>
-<summary>Tampilkan 38 tautan</summary>
+<summary>Tampilkan 39 tautan</summary>
 
 - [Agen Pengadaan](../artikel/agen-pengadaan.md)
 - [Dokumen Pemilihan dan Pemberian Penjelasan](../artikel/dokumen-pemilihan-dan-pemberian-penjelasan.md)
@@ -511,6 +511,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [E-purchasing](../artikel/e-purchasing.md)
 - [E-reverse Auction](../artikel/e-reverse-auction.md)
 - [Harga Perkiraan Sendiri](../artikel/harga-perkiraan-sendiri.md)
+- [Jabatan Fungsional Pengelola Pengadaan Barang/Jasa](../artikel/jabatan-fungsional-pengelola-pengadaan-barang-jasa.md)
 - [Jaminan Pengadaan Barang/Jasa](../artikel/jaminan-pengadaan-barang-jasa.md)
 - [Jenis Pengadaan Barang/Jasa](../artikel/jenis-pengadaan-barang-jasa.md)
 - [Keadaan Kahar](../artikel/keadaan-kahar.md)

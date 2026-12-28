@@ -36,6 +36,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 
 ## J
 
+- [Jabatan Fungsional Pengelola Pengadaan Barang/Jasa](./jabatan-fungsional-pengelola-pengadaan-barang-jasa.md)
 - [Jaminan Pengadaan Barang/Jasa](./jaminan-pengadaan-barang-jasa.md)
 - [Jenis Kontrak](./jenis-kontrak.md)
 - [Jenis Pengadaan Barang/Jasa](./jenis-pengadaan-barang-jasa.md)

@@ -4,7 +4,7 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 887. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 891. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
 ## Undang-Undang (76)
@@ -708,7 +708,7 @@ Jumlah peraturan: 887. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Keputusan Deputi Bidang Pengembangan Strategi dan Kebijakan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2015 tentang Standar Dokumen Pengadaan Secara Elektronik](./keputusan-deputi-lkpp-2-2015.md) _(Belum dapat dipastikan)_
 - [Keputusan Deputi Bidang Pengembangan Strategi dan Kebijakan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2015 tentang Standar Dokumen Pengadaan Secara Elektronik](./keputusan-deputi-lkpp-1-2015.md) _(Dicabut)_
 
-## Surat Edaran (176)
+## Surat Edaran (177)
 
 - [Surat Direktur Pasar Digital Pengadaan LKPP Nomor 33643/D.2.3/11/2026 tanggal 30 November 2026 hal Pemberitahuan Batas Waktu Penggunaan Metode Pembayaran pada Katalog Elektronik dalam rangka Menghadapi Akhir Tahun Anggaran 2026](./surat-edaran-33643-d-2-3-11-2026.md) _(Berlaku)_
 - [Surat Direktur Sistem Pengadaan Digital LKPP Nomor 31910/D.2.2/11/2026 tanggal 13 November 2026 hal Implementasi SPSE versi 5 Tahap II](./surat-edaran-31910-d-2-2-11-2026.md) _(Berlaku)_
@@ -716,6 +716,7 @@ Jumlah peraturan: 887. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Direktur Pasar Digital Pengadaan LKPP Nomor 18522/D.2.3/07/2026 tanggal 20 Juli 2026 hal Pemberitahuan Penentuan Kualifikasi Usaha Penyedia dalam Pelaksanaan Mini Kompetisi Pekerjaan Konstruksi pada Katalog Elektronik Versi 6](./surat-edaran-18522-d-2-3-07-2026.md) _(Berlaku)_
 - [Surat Direktur Pasar Digital Pengadaan LKPP Nomor 11060/D.2.3/05/2026 tanggal 6 Mei 2026 hal Himbauan terkait Penayangan Produk dan Transaksi E-Purchasing pada Katalog Elektronik](./surat-edaran-11060-d-2-3-05-2026.md) _(Berlaku)_
 - [Surat Direktur Pasar Digital Pengadaan LKPP Nomor 5676/D.2.3/03/2026 tanggal 5 Maret 2026 hal Pemberitahuan Perubahan Metode E-Purchasing Kategori Produk Material, Peralatan dan Jasa Sewa Peralatan Konstruksi pada Katalog Elektronik Versi 6](./surat-edaran-5676-d-2-3-03-2026.md) _(Berlaku)_
+- [Surat Menteri Dalam Negeri Nomor 900.1.15.1/10283/SJ tanggal 21 Desember 2026 hal Pedoman Pelaksanaan Anggaran Pendapatan dan Belanja Daerah Tahun Anggaran 2027](./surat-edaran-900-1-15-1-10283-sj-2026.md) _(Berlaku)_
 - [Surat Edaran Direktur Jenderal Bina Konstruksi Nomor 47/SE/Dk/2026 tentang Tata Cara Penyusunan Perkiraan Biaya Pekerjaan Konstruksi Bidang Pekerjaan Umum](./surat-edaran-47-se-dk-2026.md) _(Berlaku)_
 - [Surat Edaran Menteri Pekerjaan Umum Nomor 11/SE/Mn/2026 tentang Tata Cara Pelaksanaan Penugasan Khusus dalam Rangka Percepatan Pelaksanaan Pembangunan Infrastruktur](./surat-edaran-11-se-mn-2026.md) _(Berlaku)_
 - [Surat Edaran Menteri Pekerjaan Umum Nomor 7/SE/Mn/2026 tentang Petunjuk Pelaksanaan Pengelolaan Konflik Kepentingan di Kementerian Pekerjaan Umum](./surat-edaran-7-se-mn-2026.md) _(Berlaku)_
@@ -887,7 +888,7 @@ Jumlah peraturan: 887. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2015 tentang Perpanjangan Sertifikat Keahlian Pengadaan Barang/Jasa Pemerintah](./surat-edaran-2-2015.md) _(Belum dapat dipastikan)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2015 tentang Pengumuman Pengadaan Barang/Jasa di Surat Kabar](./surat-edaran-1-2015.md) _(Dicabut)_
 
-## Lainnya (34)
+## Lainnya (37)
 
 - [Instruksi Presiden Nomor 13 Tahun 2026 tentang Percepatan Pembangunan dan Operasionalisasi Budi Daya Ikan Tematik](./instruksi-presiden-nomor-13-tahun-2026-tentang-percepatan-pembangunan-dan-operasionalisasi-budi-daya-ikan-tematik.md) _(Berlaku)_
 - [Peraturan Menteri Ketenagakerjaan Nomor 7 Tahun 2026 tentang Pekerjaan Alih Daya](./peraturan-menteri-ketenagakerjaan-nomor-7-tahun-2026-tentang-pekerjaan-alih-daya.md) _(Berlaku)_
@@ -895,6 +896,8 @@ Jumlah peraturan: 887. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Menteri Kesehatan Nomor 5 Tahun 2026 tentang Perbekalan Kesehatan](./peraturan-menteri-kesehatan-nomor-5-tahun-2026-tentang-perbekalan-kesehatan.md) _(Berlaku)_
 - [Peraturan Menteri Koordinator Bidang Perekonomian Nomor 20 Tahun 2025 tentang Tata Cara Penyampaian Usulan, Verifikasi, Evaluasi, Penetapan, Pemantauan, dan Pelaporan Perubahan Daftar Proyek Strategis Nasional](./peraturan-menteri-koordinator-bidang-perekonomian-nomor-20-tahun-2025-tentang-tata-cara-penyampaian-usulan-verifikasi-evaluasi-penetapan-pemantauan-dan-pelaporan-perubahan-daftar-proyek-strategis-nasional.md) _(Berlaku)_
 - [Instruksi Presiden Nomor 17 Tahun 2025 tentang Percepatan Pembangunan Fisik Gerai, Pergudangan, dan Kelengkapan Koperasi Desa/Kelurahan Merah Putih](./instruksi-presiden-nomor-17-tahun-2025-tentang-percepatan-pembangunan-fisik-gerai-pergudangan-dan-kelengkapan-koperasi-desa-kelurahan-merah-putih.md) _(Berlaku)_
+- [Peraturan Otoritas Jasa Keuangan Nomor 11 Tahun 2025 tentang Penyelenggaraan Usaha Lembaga Penjamin](./peraturan-otoritas-jasa-keuangan-nomor-11-tahun-2025-tentang-penyelenggaraan-usaha-lembaga-penjamin.md) _(Dicabut sebagian)_
+- [Peraturan Otoritas Jasa Keuangan Nomor 10 Tahun 2025 tentang Perubahan atas Peraturan Otoritas Jasa Keuangan Nomor 1/POJK.05/2017 tentang Perizinan Usaha dan Kelembagaan Lembaga Penjamin](./peraturan-otoritas-jasa-keuangan-nomor-10-tahun-2025-tentang-perubahan-atas-peraturan-otoritas-jasa-keuangan-nomor-1-pojk-05-2017-tentang-perizinan-usaha-dan-kelembagaan-lembaga-penjamin.md) _(Berlaku)_
 - [Keputusan Deputi Bidang Pemanfaatan Riset dan Inovasi Badan Riset dan Inovasi Nasional Nomor 8/II.8/HK/2025 tentang Panduan Kriteria Label Inovasi pada Katalog Elektronik Pengadaan Barang/Jasa Pemerintah](./keputusan-deputi-bidang-pemanfaatan-riset-dan-inovasi-badan-riset-dan-inovasi-nasional-nomor-8-ii-8-hk-2025-tentang-panduan-kriteria-label-inovasi-pada-katalog-elektronik-pengadaan-barang-jasa-pemerintah.md) _(Belum dapat dipastikan)_
 - [Instruksi Menteri Pekerjaan Umum Nomor 3/IN/M/2025 tentang Pelaksanaan Mitigasi Risiko Korupsi dalam Pelaksanaan Belanja melalui Pengadaan Langsung dan/atau Pengadaan melalui Skema E-Purchasing di Kementerian Pekerjaan Umum](./instruksi-menteri-pekerjaan-umum-nomor-3-in-m-2025-tentang-pelaksanaan-mitigasi-risiko-korupsi-dalam-pelaksanaan-belanja.md) _(Berlaku)_
 - [Keputusan Kepala SKK Migas Nomor KEP-0082/SKKIA0000/2025/S9 tentang Perubahan Kedua Ketentuan Pedoman Tata Kerja Pengelolaan Rantai Suplai Buku Kedua tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Revisi 05 Nomor PTK-007/SKKIA0000/2023/S9](./keputusan-kepala-skk-migas-nomor-kep-0082-skkia0000-2025-s9-tentang-perubahan-kedua-ketentuan-pedoman-tata-kerja.md) _(Berlaku)_
@@ -920,6 +923,7 @@ Jumlah peraturan: 887. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Peraturan Gubernur Nusa Tenggara Barat Nomor 12 Tahun 2020 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Badan Usaha Milik Daerah](./peraturan-gubernur-nusa-tenggara-barat-nomor-12-tahun-2020-tentang-pedoman-pelaksanaan-pengadaan-barang-jasa-badan-usaha-milik-daerah.md) _(Berlaku)_
 - [Peraturan Mahkamah Agung Nomor 6 Tahun 2018 tentang Pedoman Penyelesaian Sengketa Administrasi Pemerintahan Setelah Menempuh Upaya Administratif](./peraturan-mahkamah-agung-nomor-6-tahun-2018-tentang-pedoman-penyelesaian-sengketa-administrasi-pemerintahan-setelah-menempuh-upaya-administratif.md) _(Berlaku)_
 - [Keputusan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 897/KPTS/M/2017 tentang Besaran Remunerasi Minimal Tenaga Kerja Konstruksi pada Jenjang Jabatan Ahli untuk Layanan Jasa Konsultansi Konstruksi](./keputusan-menteri-pekerjaan-umum-dan-perumahan-rakyat-nomor-897-kpts-m-2017-tentang-besaran-remunerasi-minimal-tenaga-kerja-konstruksi-pada-jenjang-jabatan-ahli-untuk-layanan-jasa-konsultansi-konstruksi.md) _(Dicabut)_
+- [Peraturan Otoritas Jasa Keuangan Nomor 1/POJK.05/2017 tentang Perizinan Usaha dan Kelembagaan Lembaga Penjamin](./peraturan-otoritas-jasa-keuangan-nomor-1-pojk-05-2017-tentang-perizinan-usaha-dan-kelembagaan-lembaga-penjamin.md) _(Berlaku dengan perubahan)_
 - [Peraturan Menteri Pendidikan dan Kebudayaan Nomor 75 Tahun 2016 tentang Komite Sekolah](./peraturan-menteri-pendidikan-dan-kebudayaan-nomor-75-tahun-2016-tentang-komite-sekolah.md) _(Belum dapat dipastikan)_
 - [Peraturan Otoritas Jasa Keuangan Nomor 9/POJK.03/2016 tentang Prinsip Kehati-hatian bagi Bank Umum yang Melakukan Penyerahan Sebagian Pelaksanaan Pekerjaan kepada Pihak Lain](./peraturan-otoritas-jasa-keuangan-nomor-9-pojk-03-2016-tentang-prinsip-kehati-hatian-bagi-bank-umum-yang-melakukan-penyerahan-sebagian-pelaksanaan-pekerjaan-kepada-pihak-lain.md) _(Belum dapat dipastikan)_
 - [Peraturan Mahkamah Agung Nomor 1 Tahun 2011 tentang Hak Uji Materiil](./peraturan-mahkamah-agung-nomor-1-tahun-2011-tentang-hak-uji-materiil.md) _(Berlaku)_
