@@ -2,7 +2,7 @@
 title: Tanya jawab
 ---
 
-Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 1004. Satu tanya jawab dapat muncul di lebih dari satu kategori.
+Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 1007. Satu tanya jawab dapat muncul di lebih dari satu kategori.
 
 **Kategori:** [Asas dan Kebijakan](#asas-dan-kebijakan) · [Pelaku PBJ](#pelaku-pbj) · [Perencanaan](#perencanaan) · [Persiapan Pengadaan](#persiapan-pengadaan) · [Pemilihan Penyedia](#pemilihan-penyedia) · [E-purchasing dan Katalog](#e-purchasing-dan-katalog) · [Swakelola](#swakelola) · [Kontrak](#kontrak) · [Pelaksanaan dan Serah Terima](#pelaksanaan-dan-serah-terima) · [Pembayaran dan Jaminan](#pembayaran-dan-jaminan) · [Sanksi dan Pengawasan](#sanksi-dan-pengawasan) · [Usaha Kecil dan Produk Dalam Negeri](#usaha-kecil-dan-produk-dalam-negeri)
 
@@ -271,6 +271,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Mengontrak tenaga kebersihan perorangan tanpa badan usaha sebagai Penyedia jasa lainnya perorangan](./TJ-0455.md)
 - [Mengubah spesifikasi belanja modal (TV 65 inci menjadi 75 inci) dengan justifikasi PPK tanpa perubahan DPA](./TJ-0272.md)
 - [Mini kompetisi barang gagal dua kali: siapa yang memutuskan beralih ke negosiasi atau ke metode pemilihan lain, Pokja langsung atau melalui penilaian PPK](./TJ-0888.md)
+- [Nota dinas Kepala Satuan Kerja kepada PPK untuk e-purchasing menyebut nama perusahaan yang diinginkan: bolehkah](./TJ-1025.md)
 - [PA (kepala dinas) bertindak sebagai PPK lalu menunjuk orang lain sebagai Pelaksana Tugas PPK](./TJ-0733.md)
 - [PA APBD menetapkan kepala bidang sebagai PPK: siapa yang menandatangani Kontrak](./TJ-0320.md)
 - [PA baru meminta PPK menunda surat pesanan hasil mini kompetisi karena menilai pekerjaannya konstruksi: apakah paket dapat dibatalkan](./TJ-0601.md)
@@ -481,6 +482,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Paket LPJU sederhana Dishub (tiang ornamen, box controller, kabel LVTC, pasang KWH meter, tambah daya): pekerjaan konstruksi atau barang termasuk pemasangan](./TJ-0781.md)
 - [Paket pekerjaan konstruksi pagu Rp200 juta: bolehkah diikuti perusahaan subkualifikasi K3](./TJ-0249.md)
 - [Pekerjaan konstruksi (siring, jalan) dianggarkan di dinas non-teknis dengan PPK dan pengawas dari dinas tersebut](./TJ-0287.md)
+- [Pekerjaan konstruksi swakelola tipe IV oleh kelompok masyarakat: bolehkah melewati akhir tahun anggaran karena pembayarannya diberikan sebelum pekerjaan fisik](./TJ-1023.md)
 - [Pekerjaan pagar rumah dinas 2021 atas perintah lisan tanpa SPK dan tanpa anggaran, anggaran baru ada di DPA 2022 tetapi tidak boleh dicairkan: apakah rekanan berhak menuntut](./TJ-0912.md)
 - [Pelatihan bagi pelaku usaha yang dirangkai pemberian sarana prasarana: Swakelola tipe III atau Pengadaan Langsung](./TJ-0779.md)
 - [Pemaketan satu paket yang berisi peralatan khusus dan kendaraan khusus (tidak ada di katalog), peralatan dan kendaraan pendukung (ada di katalog), serta garasi](./TJ-0819.md)
@@ -1179,6 +1181,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Negosiasi e-purchasing oleh PPK atas dasar hasil konsolidasi daerah lain (jasa kebersihan)](./TJ-0788.md)
 - [Negosiasi harga dengan peserta mini kompetisi alat kesehatan yang gagal dua kali](./TJ-0650.md)
 - [Negosiasi harga e-purchasing oleh PPK di wilayah Papua untuk nilai di atas Rp1 miliar: apakah terikat kriteria Pasal 16 ayat (2) Peraturan LKPP 2/2026](./TJ-0821.md)
+- [Nota dinas Kepala Satuan Kerja kepada PPK untuk e-purchasing menyebut nama perusahaan yang diinginkan: bolehkah](./TJ-1025.md)
 - [PA baru meminta PPK menunda surat pesanan hasil mini kompetisi karena menilai pekerjaannya konstruksi: apakah paket dapat dibatalkan](./TJ-0601.md)
 - [Pajak atas pembelian Penyedia kepada distributor dan penjualan melalui e-purchasing](./TJ-0164.md)
 - [Paket e-purchasing Rp8,18 miliar tercatat di INAPROC atas nama satuan kerja dengan status pengiriman dan penerimaan, tetapi satuan kerja menyatakan tidak mengetahui: bagaimana membacanya](./TJ-0586.md)
@@ -1271,6 +1274,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Lingkup pengawasan swakelola dan peran masyarakat pada tipe I–III](./TJ-0954.md)
 - [Material dari Penyedia dan pekerjaan oleh warga dalam PBJ Desa](./TJ-0072.md)
 - [Pekerjaan konstruksi desa yang diserahkan kepada kontraktor](./TJ-0077.md)
+- [Pekerjaan konstruksi swakelola tipe IV oleh kelompok masyarakat: bolehkah melewati akhir tahun anggaran karena pembayarannya diberikan sebelum pekerjaan fisik](./TJ-1023.md)
 - [Pelaksana swakelola dan pengadaan di desa](./TJ-0152.md)
 - [Pelatihan bagi pelaku usaha yang dirangkai pemberian sarana prasarana: Swakelola tipe III atau Pengadaan Langsung](./TJ-0779.md)
 - [Pembiayaan swakelola: dibayar di muka atau setelah selesai](./TJ-0162.md)
@@ -1458,6 +1462,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Pengadaan langsung pekerjaan konstruksi di bawah Rp50 juta: bolehkah lewat fitur pencatatan, dan bentuk kontraknya SPK atau nota pesanan](./TJ-0890.md)
 - [Pengadaan langsung pekerjaan konstruksi selesai dalam satu hari sampai Kontrak, dan Kontrak lumsum untuk konsultan perencana pemeliharaan gedung](./TJ-0716.md)
 - [Pengadaan perawatan kendaraan dinas setahun Rp400 juta saat jenis kerusakan dan suku cadang belum diketahui](./TJ-0350.md)
+- [Pengeboran air bersih 100 meter berhenti di 60 meter karena tanah keras tetapi debit sudah sesuai: bolehkah dibayar 70% dan nilai Kontrak dikurangi lewat adendum](./TJ-1024.md)
 - [Penggantian personel kontraktor: dievaluasi konsultan supervisi atau diputuskan PPK](./TJ-0482.md)
 - [Penghentian sementara Kontrak konsultansi yang hampir berakhir karena birokrasi pihak ketiga](./TJ-0274.md)
 - [Penulisan identitas penanda tangan dalam Kontrak: Pejabat Penandatangan Kontrak atau jabatannya (PA/KPA/PPK)](./TJ-0974.md)
@@ -1587,6 +1592,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Pengadaan barang selesai 100% sebelum batas waktu Kontrak: serah terima dan pembayaran](./TJ-0823.md)
 - [Pengadaan barang TA 2026 tidak selesai karena masalah teknis produksi, uang muka 30% sudah diterima: sanksi, adendum jadwal, dan pembayaran bila selesai 2027](./TJ-0839.md)
 - [Pengadaan pasir pasang baru 40% karena pemerintah daerah menutup semua tambang galian C: dapatkah diperlakukan sebagai keadaan kahar dan dibayar sesuai prestasi](./TJ-0841.md)
+- [Pengeboran air bersih 100 meter berhenti di 60 meter karena tanah keras tetapi debit sudah sesuai: bolehkah dibayar 70% dan nilai Kontrak dikurangi lewat adendum](./TJ-1024.md)
 - [Penggantian personel kontraktor: dievaluasi konsultan supervisi atau diputuskan PPK](./TJ-0482.md)
 - [Penilaian kinerja penyedia: perlukah dimuat dalam klausul Kontrak, dan dapatkah dilakukan pada Kontrak yang sudah berjalan](./TJ-0809.md)
 - [Penyedia dikenai sanksi karena kekurangan volume atau mutu pekerjaan tidak sesuai: apakah otomatis masuk daftar hitam](./TJ-0517.md)
@@ -1693,6 +1699,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Nilai jaminan pelaksanaan setelah perubahan Kontrak: tetap dari nilai awal atau disesuaikan](./TJ-0630.md)
 - [Pajak atas belanja cabang olahraga dari dana hibah KONI untuk keperluan atlet](./TJ-0362.md)
 - [Pekerjaan (candi) sudah diserahterimakan sebagian lalu diperiksa APH dan ditemukan kerugian: dapatkah kerugian itu dipotongkan pada pembayaran akhir](./TJ-0515.md)
+- [Pekerjaan konstruksi swakelola tipe IV oleh kelompok masyarakat: bolehkah melewati akhir tahun anggaran karena pembayarannya diberikan sebelum pekerjaan fisik](./TJ-1023.md)
 - [Pekerjaan pagar rumah dinas 2021 atas perintah lisan tanpa SPK dan tanpa anggaran, anggaran baru ada di DPA 2022 tetapi tidak boleh dicairkan: apakah rekanan berhak menuntut](./TJ-0912.md)
 - [Pekerjaan sudah dibayar 100% tetapi belum selesai atau tidak sesuai RAB: wanprestasi atau tindak pidana korupsi](./TJ-0308.md)
 - [Pekerjaan tambah atas perintah lisan PPK](./TJ-0093.md)
@@ -1715,6 +1722,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Pengadaan barang selesai 100% sebelum batas waktu Kontrak: serah terima dan pembayaran](./TJ-0823.md)
 - [Pengadaan bibit tanaman hutan yang butuh 8–15 bulan: realisasi keuangan T-1 sebagai pesanan dan realisasi fisik T-0](./TJ-0807.md)
 - [Pengadaan langsung dengan pagu Rp400 juta: apakah Penyedia tetap wajib menyerahkan jaminan pelaksanaan](./TJ-0669.md)
+- [Pengeboran air bersih 100 meter berhenti di 60 meter karena tanah keras tetapi debit sudah sesuai: bolehkah dibayar 70% dan nilai Kontrak dikurangi lewat adendum](./TJ-1024.md)
 - [Penyedia jasa pendukung administrasi terlambat karena koordinasi lintas instansi: apakah wanprestasi, dan pembayaran yang ditahan](./TJ-0328.md)
 - [Penyedia tanpa modal yang mengandalkan uang muka: memutuskan uang muka tidak diberikan sebelum tender, dan larangan mengubah ketentuan uang muka setelah pemilihan](./TJ-0932.md)
 - [PHO dan pembayaran oleh PA ketika kontrak ditandatangani PPK](./TJ-0169.md)

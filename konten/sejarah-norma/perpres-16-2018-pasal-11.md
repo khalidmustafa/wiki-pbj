@@ -241,7 +241,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 107 tautan</summary>
+<summary>Tampilkan 108 tautan</summary>
 
 - [Apa yang dimaksud rancangan Kontrak, dan bisakah rancangan surat pesanan atau SPK disebut rancangan Kontrak](../tanya-jawab/TJ-0985.md)
 - [Apakah HPS dibuat oleh jasa konsultan](../tanya-jawab/TJ-0317.md)
@@ -297,6 +297,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Mengubah spesifikasi belanja modal (TV 65 inci menjadi 75 inci) dengan justifikasi PPK tanpa perubahan DPA](../tanya-jawab/TJ-0272.md)
 - [Merevisi spesifikasi teknis pada e-purchasing metode pembelian langsung](../tanya-jawab/TJ-0797.md)
 - [Mini kompetisi layanan internet: spesifikasi tambahan berupa izin RUMIJA, izin jaringan, keanggotaan asosiasi, dan SKLO, dievaluasi siapa](../tanya-jawab/TJ-0988.md)
+- [Nota dinas Kepala Satuan Kerja kepada PPK untuk e-purchasing menyebut nama perusahaan yang diinginkan: bolehkah](../tanya-jawab/TJ-1025.md)
 - [PA (kepala dinas) bertindak sebagai PPK lalu menunjuk orang lain sebagai Pelaksana Tugas PPK](../tanya-jawab/TJ-0733.md)
 - [PA APBD menetapkan kepala bidang sebagai PPK: siapa yang menandatangani Kontrak](../tanya-jawab/TJ-0320.md)
 - [PA pada APBD menunjuk staf bidang bersertifikat PPK Tipe C sebagai PPK untuk paket bernilai besar, sementara SDM Tipe B masih minim](../tanya-jawab/TJ-0581.md)

@@ -47,7 +47,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 21 tautan</summary>
+<summary>Tampilkan 22 tautan</summary>
 
 - [Adendum perpanjangan waktu karena kelangkaan pasokan dan stok di lapangan: bolehkah, dan apa syaratnya](../tanya-jawab/TJ-0941.md)
 - [Apakah Penyedia dapat mengajukan serah terima pertama (PHO) pada progres pekerjaan 98 persen](../tanya-jawab/TJ-0286.md)
@@ -60,6 +60,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Keterlambatan Kontrak konstruksi APBD karena perubahan volume, hujan, dan jalan umum rusak: perpanjangan waktu atau pemberian kesempatan dengan denda](../tanya-jawab/TJ-0845.md)
 - [Kontrak pengadaan barang diputus karena barang terlambat dikirim 2 hari, sedangkan pemberian kesempatan diatur di SSUK tetapi tidak disebut di SSKK: apa langkah Penyedia](../tanya-jawab/TJ-1000.md)
 - [Lanjutan TJ-0935: penalti kontraktual pada setiap kegagalan SCM I–III dan klausul ganti rugi kompensatoris atas pemutusan Kontrak karena wanprestasi Penyedia](../tanya-jawab/TJ-0936.md)
+- [Pekerjaan konstruksi swakelola tipe IV oleh kelompok masyarakat: bolehkah melewati akhir tahun anggaran karena pembayarannya diberikan sebelum pekerjaan fisik](../tanya-jawab/TJ-1023.md)
 - [Pekerjaan pengaspalan jalan dengan progres di bawah 70%: diberi kesempatan atau langsung diputus](../tanya-jawab/TJ-0981.md)
 - [Pekerjaan pengaspalan terlambat karena masalah lahan atau curah hujan tinggi: tetap didenda saat diberi kesempatan 50 hari](../tanya-jawab/TJ-0987.md)
 - [Pekerjaan tetap tidak selesai setelah kesempatan 50 hari, dan adendum belum dibuat sebelum waktunya lewat](../tanya-jawab/TJ-0022.md)

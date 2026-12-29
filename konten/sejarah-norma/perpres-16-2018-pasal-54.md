@@ -92,7 +92,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 21 tautan</summary>
+<summary>Tampilkan 22 tautan</summary>
 
 - [Adendum Kontrak bila item pekerjaan di RAB tidak sesuai dengan kondisi di lapangan](../tanya-jawab/TJ-0267.md)
 - [Adendum Kontrak tenaga alih daya (outsourcing): menambah personel dari 320 menjadi 360 orang](../tanya-jawab/TJ-0546.md)
@@ -111,6 +111,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Mekanisme dan batas kewenangan PPK dalam perubahan Kontrak (CCO/adendum) pekerjaan konstruksi karena perubahan kondisi lapangan](../tanya-jawab/TJ-0816.md)
 - [Penambahan dana dan waktu pelaksanaan saat Kontrak berjalan: cukup adendum KAK/spesifikasi teknis atau wajib adendum Kontrak](../tanya-jawab/TJ-0332.md)
 - [Pengadaan perawatan kendaraan dinas setahun Rp400 juta saat jenis kerusakan dan suku cadang belum diketahui](../tanya-jawab/TJ-0350.md)
+- [Pengeboran air bersih 100 meter berhenti di 60 meter karena tanah keras tetapi debit sudah sesuai: bolehkah dibayar 70% dan nilai Kontrak dikurangi lewat adendum](../tanya-jawab/TJ-1024.md)
 - [Perubahan Kontrak karena kenaikan harga BBM pada Kontrak yang bahan utamanya BBM (subsidi angkutan perintis)](../tanya-jawab/TJ-0425.md)
 - [Perubahan kontrak dan batas tambahan nilai 10 persen](../tanya-jawab/TJ-0127.md)
 - [Sisa dana Kontrak pembangunan rumah sakit: adendum untuk menambah AC dan meja kursi kerja](../tanya-jawab/TJ-0646.md)

@@ -19,3 +19,7 @@ tanggal_cek: '2026-12-25'
 ## Riwayat perubahan
 
 Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
+
+## Kutipan pasal
+
+- [Model Dokumen Swakelola Tipe IV SSUK angka 17.7 17.9 17.11 25.1 25.3](../kutipan/KUT-3554.md)

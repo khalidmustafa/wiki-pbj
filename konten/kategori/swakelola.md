@@ -32,6 +32,7 @@ title: 'Kategori: Swakelola'
 - [Lingkup pengawasan swakelola dan peran masyarakat pada tipe I–III](../tanya-jawab/TJ-0954.md)
 - [Material dari Penyedia dan pekerjaan oleh warga dalam PBJ Desa](../tanya-jawab/TJ-0072.md)
 - [Pekerjaan konstruksi desa yang diserahkan kepada kontraktor](../tanya-jawab/TJ-0077.md)
+- [Pekerjaan konstruksi swakelola tipe IV oleh kelompok masyarakat: bolehkah melewati akhir tahun anggaran karena pembayarannya diberikan sebelum pekerjaan fisik](../tanya-jawab/TJ-1023.md)
 - [Pelaksana swakelola dan pengadaan di desa](../tanya-jawab/TJ-0152.md)
 - [Pelatihan bagi pelaku usaha yang dirangkai pemberian sarana prasarana: Swakelola tipe III atau Pengadaan Langsung](../tanya-jawab/TJ-0779.md)
 - [Pembiayaan swakelola: dibayar di muka atau setelah selesai](../tanya-jawab/TJ-0162.md)

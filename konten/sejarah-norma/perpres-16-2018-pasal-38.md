@@ -253,7 +253,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 45 tautan</summary>
+<summary>Tampilkan 46 tautan</summary>
 
 - [Afirmasi pelaku usaha lokal pada mini kompetisi barang (paket sembako HPS Rp208 juta)](../tanya-jawab/TJ-0783.md)
 - [Apakah Perpres PBJ dan proses tender berlaku di lingkungan TNI](../tanya-jawab/TJ-0755.md)
@@ -277,6 +277,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Metode pengadaan langsung barang/jasa lainnya di bawah Rp50 juta](../tanya-jawab/TJ-0609.md)
 - [Metode pengadaan penambahan daya listrik kepada PLN sebagai satu-satunya penyedia](../tanya-jawab/TJ-0266.md)
 - [Metode pengadaan tenaga alih daya (security dan pramubakti) senilai sekitar Rp400 juta dan kemungkinan melalui Katalog Elektronik](../tanya-jawab/TJ-0497.md)
+- [Nota dinas Kepala Satuan Kerja kepada PPK untuk e-purchasing menyebut nama perusahaan yang diinginkan: bolehkah](../tanya-jawab/TJ-1025.md)
 - [PJLP 38 orang dengan gaji Rp1 juta per bulan per orang: pengadaan jasa atau penyediaan tenaga, dan metodenya](../tanya-jawab/TJ-0967.md)
 - [Paket LPJU sederhana Dishub (tiang ornamen, box controller, kabel LVTC, pasang KWH meter, tambah daya): pekerjaan konstruksi atau barang termasuk pemasangan](../tanya-jawab/TJ-0781.md)
 - [Pelatihan bagi pelaku usaha yang dirangkai pemberian sarana prasarana: Swakelola tipe III atau Pengadaan Langsung](../tanya-jawab/TJ-0779.md)

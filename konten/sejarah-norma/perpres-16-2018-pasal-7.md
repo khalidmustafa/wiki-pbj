@@ -140,7 +140,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 34 tautan</summary>
+<summary>Tampilkan 35 tautan</summary>
 
 - [Anomali fitur e-Audit Katalog Elektronik (perubahan harga, transaksi berulang, produk baru tayang, kecepatan persetujuan, kesamaan alamat IP): ketentuan apa yang diuji APIP](../tanya-jawab/TJ-0922.md)
 - [Apakah ASN boleh menjadi penyedia perorangan, termasuk melalui e-purchasing?](../tanya-jawab/TJ-0420.md)
@@ -162,6 +162,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Larangan kesamaan pemilik manfaat tidak hanya berlaku untuk tender](../tanya-jawab/TJ-0207.md)
 - [Mengapa data pemilik manfaat menjadi bagian dari proses pengadaan](../tanya-jawab/TJ-0634.md)
 - [Menilai dugaan tender dikondisikan untuk vendor yang sering menang](../tanya-jawab/TJ-0080.md)
+- [Nota dinas Kepala Satuan Kerja kepada PPK untuk e-purchasing menyebut nama perusahaan yang diinginkan: bolehkah](../tanya-jawab/TJ-1025.md)
 - [PA bertindak sebagai PPK: benturan kepentingan, kriteria pelimpahan ke KPA, dan batas pagu](../tanya-jawab/TJ-0885.md)
 - [PPK bersaudara kandung dengan direktur Penyedia jasa konsultansi perencanaan (pengadaan langsung TA 2022) tidak melapor: keabsahan SPK, pelanggaran dan tindak lanjut administratif, serta batas tanggung jawab Pejabat Pengadaan dan PPK](../tanya-jawab/TJ-0972.md)
 - [PPK memiliki hubungan kekerabatan dengan Penyedia yang sudah berdiri sebelumnya dan lulus evaluasi administrasi serta teknis: apakah aturan melindunginya](../tanya-jawab/TJ-0500.md)

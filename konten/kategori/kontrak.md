@@ -5,6 +5,7 @@ title: 'Kategori: Kontrak'
 ## Artikel
 
 - [Bentuk Kontrak](../artikel/bentuk-kontrak.md)
+- [BPJS Ketenagakerjaan dalam Kontrak Pengadaan](../artikel/bpjs-ketenagakerjaan-dalam-kontrak-pengadaan.md)
 - [Denda Keterlambatan](../artikel/denda-keterlambatan.md)
 - [E-kontrak](../artikel/e-kontrak.md)
 - [Harga Satuan Timpang](../artikel/harga-satuan-timpang.md)
@@ -181,6 +182,7 @@ title: 'Kategori: Kontrak'
 - [Pengadaan langsung pekerjaan konstruksi di bawah Rp50 juta: bolehkah lewat fitur pencatatan, dan bentuk kontraknya SPK atau nota pesanan](../tanya-jawab/TJ-0890.md)
 - [Pengadaan langsung pekerjaan konstruksi selesai dalam satu hari sampai Kontrak, dan Kontrak lumsum untuk konsultan perencana pemeliharaan gedung](../tanya-jawab/TJ-0716.md)
 - [Pengadaan perawatan kendaraan dinas setahun Rp400 juta saat jenis kerusakan dan suku cadang belum diketahui](../tanya-jawab/TJ-0350.md)
+- [Pengeboran air bersih 100 meter berhenti di 60 meter karena tanah keras tetapi debit sudah sesuai: bolehkah dibayar 70% dan nilai Kontrak dikurangi lewat adendum](../tanya-jawab/TJ-1024.md)
 - [Penggantian personel kontraktor: dievaluasi konsultan supervisi atau diputuskan PPK](../tanya-jawab/TJ-0482.md)
 - [Penghentian sementara Kontrak konsultansi yang hampir berakhir karena birokrasi pihak ketiga](../tanya-jawab/TJ-0274.md)
 - [Penulisan identitas penanda tangan dalam Kontrak: Pejabat Penandatangan Kontrak atau jabatannya (PA/KPA/PPK)](../tanya-jawab/TJ-0974.md)

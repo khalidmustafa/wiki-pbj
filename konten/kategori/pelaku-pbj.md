@@ -154,6 +154,7 @@ title: 'Kategori: Pelaku PBJ'
 - [Mengontrak tenaga kebersihan perorangan tanpa badan usaha sebagai Penyedia jasa lainnya perorangan](../tanya-jawab/TJ-0455.md)
 - [Mengubah spesifikasi belanja modal (TV 65 inci menjadi 75 inci) dengan justifikasi PPK tanpa perubahan DPA](../tanya-jawab/TJ-0272.md)
 - [Mini kompetisi barang gagal dua kali: siapa yang memutuskan beralih ke negosiasi atau ke metode pemilihan lain, Pokja langsung atau melalui penilaian PPK](../tanya-jawab/TJ-0888.md)
+- [Nota dinas Kepala Satuan Kerja kepada PPK untuk e-purchasing menyebut nama perusahaan yang diinginkan: bolehkah](../tanya-jawab/TJ-1025.md)
 - [PA (kepala dinas) bertindak sebagai PPK lalu menunjuk orang lain sebagai Pelaksana Tugas PPK](../tanya-jawab/TJ-0733.md)
 - [PA APBD menetapkan kepala bidang sebagai PPK: siapa yang menandatangani Kontrak](../tanya-jawab/TJ-0320.md)
 - [PA baru meminta PPK menunda surat pesanan hasil mini kompetisi karena menilai pekerjaannya konstruksi: apakah paket dapat dibatalkan](../tanya-jawab/TJ-0601.md)

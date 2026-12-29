@@ -133,6 +133,7 @@ title: 'Kategori: E-purchasing dan Katalog'
 - [Negosiasi e-purchasing oleh PPK atas dasar hasil konsolidasi daerah lain (jasa kebersihan)](../tanya-jawab/TJ-0788.md)
 - [Negosiasi harga dengan peserta mini kompetisi alat kesehatan yang gagal dua kali](../tanya-jawab/TJ-0650.md)
 - [Negosiasi harga e-purchasing oleh PPK di wilayah Papua untuk nilai di atas Rp1 miliar: apakah terikat kriteria Pasal 16 ayat (2) Peraturan LKPP 2/2026](../tanya-jawab/TJ-0821.md)
+- [Nota dinas Kepala Satuan Kerja kepada PPK untuk e-purchasing menyebut nama perusahaan yang diinginkan: bolehkah](../tanya-jawab/TJ-1025.md)
 - [PA baru meminta PPK menunda surat pesanan hasil mini kompetisi karena menilai pekerjaannya konstruksi: apakah paket dapat dibatalkan](../tanya-jawab/TJ-0601.md)
 - [Pajak atas pembelian Penyedia kepada distributor dan penjualan melalui e-purchasing](../tanya-jawab/TJ-0164.md)
 - [Paket e-purchasing Rp8,18 miliar tercatat di INAPROC atas nama satuan kerja dengan status pengiriman dan penerimaan, tetapi satuan kerja menyatakan tidak mengetahui: bagaimana membacanya](../tanya-jawab/TJ-0586.md)

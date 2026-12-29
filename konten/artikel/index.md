@@ -13,6 +13,7 @@ Artikel ensiklopedia pengadaan barang/jasa pemerintah, satu konsep per artikel. 
 
 - [Belanja Barang/Jasa oleh Satuan Pendidikan](./belanja-barang-jasa-oleh-satuan-pendidikan.md)
 - [Bentuk Kontrak](./bentuk-kontrak.md)
+- [BPJS Ketenagakerjaan dalam Kontrak Pengadaan](./bpjs-ketenagakerjaan-dalam-kontrak-pengadaan.md)
 
 ## D
 

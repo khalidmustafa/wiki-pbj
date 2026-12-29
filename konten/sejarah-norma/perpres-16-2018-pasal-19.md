@@ -166,13 +166,14 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 9 tautan</summary>
+<summary>Tampilkan 10 tautan</summary>
 
 - [Bolehkah dokumen penyusunan dan penetapan HPS e-purchasing komputer PC All In One menyebutkan merek dan tipe barang](../tanya-jawab/TJ-0487.md)
 - [Bolehkah paket sembako bansos melalui e-purchasing mini kompetisi menspesifikasikan beras Bulog (SPHP) karena anggaran tidak cukup untuk harga beras pasar](../tanya-jawab/TJ-0473.md)
 - [Bolehkah spesifikasi teknis pekerjaan konstruksi menyebut merek material, misalnya pipa PVC](../tanya-jawab/TJ-0996.md)
 - [Hanya satu pelaku usaha yang mampu karena hak paten, hak cipta/lisensi, atau kekhususan teknis: bagaimana meyakinkan bahwa pengadaan tidak diarahkan ke satu penyedia](../tanya-jawab/TJ-0654.md)
 - [Konsumsi rapat (snack) dengan menyebut merek tertentu](../tanya-jawab/TJ-0872.md)
+- [Nota dinas Kepala Satuan Kerja kepada PPK untuk e-purchasing menyebut nama perusahaan yang diinginkan: bolehkah](../tanya-jawab/TJ-1025.md)
 - [Pengadaan perawatan kendaraan dinas setahun Rp400 juta saat jenis kerusakan dan suku cadang belum diketahui](../tanya-jawab/TJ-0350.md)
 - [Produk ber-TKDN di katalog tidak sesuai kebutuhan dan lebih mahal dari produk tanpa TKDN](../tanya-jawab/TJ-0230.md)
 - [RSUD tidak dapat memenuhi target 95% belanja produk dalam negeri karena reagen, obat, dan bahan habis pakai masih impor: cara memetakan dan dasar penggunaan produk impor](../tanya-jawab/TJ-0928.md)

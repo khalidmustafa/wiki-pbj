@@ -5,6 +5,7 @@ title: 'Kategori: Pelaksanaan dan Serah Terima'
 ## Artikel
 
 - [Belanja Barang/Jasa oleh Satuan Pendidikan](../artikel/belanja-barang-jasa-oleh-satuan-pendidikan.md)
+- [BPJS Ketenagakerjaan dalam Kontrak Pengadaan](../artikel/bpjs-ketenagakerjaan-dalam-kontrak-pengadaan.md)
 - [Kegagalan Bangunan](../artikel/kegagalan-bangunan.md)
 - [Kontrak Kritis](../artikel/kontrak-kritis.md)
 - [Masa Pemeliharaan dan Retensi](../artikel/masa-pemeliharaan-dan-retensi.md)
@@ -92,6 +93,7 @@ title: 'Kategori: Pelaksanaan dan Serah Terima'
 - [Pengadaan barang selesai 100% sebelum batas waktu Kontrak: serah terima dan pembayaran](../tanya-jawab/TJ-0823.md)
 - [Pengadaan barang TA 2026 tidak selesai karena masalah teknis produksi, uang muka 30% sudah diterima: sanksi, adendum jadwal, dan pembayaran bila selesai 2027](../tanya-jawab/TJ-0839.md)
 - [Pengadaan pasir pasang baru 40% karena pemerintah daerah menutup semua tambang galian C: dapatkah diperlakukan sebagai keadaan kahar dan dibayar sesuai prestasi](../tanya-jawab/TJ-0841.md)
+- [Pengeboran air bersih 100 meter berhenti di 60 meter karena tanah keras tetapi debit sudah sesuai: bolehkah dibayar 70% dan nilai Kontrak dikurangi lewat adendum](../tanya-jawab/TJ-1024.md)
 - [Penggantian personel kontraktor: dievaluasi konsultan supervisi atau diputuskan PPK](../tanya-jawab/TJ-0482.md)
 - [Penilaian kinerja penyedia: perlukah dimuat dalam klausul Kontrak, dan dapatkah dilakukan pada Kontrak yang sudah berjalan](../tanya-jawab/TJ-0809.md)
 - [Penyedia dikenai sanksi karena kekurangan volume atau mutu pekerjaan tidak sesuai: apakah otomatis masuk daftar hitam](../tanya-jawab/TJ-0517.md)

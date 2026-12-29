@@ -350,7 +350,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 27 tautan</summary>
+<summary>Tampilkan 28 tautan</summary>
 
 - [Biaya non personel konsultan dapat diminta dikembalikan meski sesuai KAK/BoQ](../tanya-jawab/TJ-0216.md)
 - [Biaya penggandaan laporan konsultan melebihi nilai di Kontrak: adendum hanya bila pekerjaannya berubah](../tanya-jawab/TJ-0644.md)
@@ -376,6 +376,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Pemeliharaan rutin gedung kantor yang kerusakannya belum diketahui (Rp5–10 juta per kerusakan), OPD tidak mampu swakelola: bolehkah melalui Penyedia tanpa paket pengadaan](../tanya-jawab/TJ-0934.md)
 - [Pengadaan bibit tanaman hutan yang butuh 8–15 bulan: realisasi keuangan T-1 sebagai pesanan dan realisasi fisik T-0](../tanya-jawab/TJ-0807.md)
 - [Pengadaan perawatan kendaraan dinas setahun Rp400 juta saat jenis kerusakan dan suku cadang belum diketahui](../tanya-jawab/TJ-0350.md)
+- [Pengeboran air bersih 100 meter berhenti di 60 meter karena tanah keras tetapi debit sudah sesuai: bolehkah dibayar 70% dan nilai Kontrak dikurangi lewat adendum](../tanya-jawab/TJ-1024.md)
 - [Pesanan e-purchasing yang penyelesaiannya melewati tahun anggaran](../tanya-jawab/TJ-0126.md)
 - [Swakelola tipe IV dengan Kontrak November 2026 selama 120 hari sehingga selesai Maret 2027: adakah aturan tahun jamak dan amankah pelaksanaan fisik melewati tahun anggaran](../tanya-jawab/TJ-0512.md)
 - [Tender barang konsolidasi 17 PPK, Kontrak lumsum: penawaran untuk satu kelurahan melebihi pagu kelurahan saat reviu PPK](../tanya-jawab/TJ-0592.md)

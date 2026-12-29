@@ -97,6 +97,7 @@ title: 'Kategori: Perencanaan'
 - [Paket LPJU sederhana Dishub (tiang ornamen, box controller, kabel LVTC, pasang KWH meter, tambah daya): pekerjaan konstruksi atau barang termasuk pemasangan](../tanya-jawab/TJ-0781.md)
 - [Paket pekerjaan konstruksi pagu Rp200 juta: bolehkah diikuti perusahaan subkualifikasi K3](../tanya-jawab/TJ-0249.md)
 - [Pekerjaan konstruksi (siring, jalan) dianggarkan di dinas non-teknis dengan PPK dan pengawas dari dinas tersebut](../tanya-jawab/TJ-0287.md)
+- [Pekerjaan konstruksi swakelola tipe IV oleh kelompok masyarakat: bolehkah melewati akhir tahun anggaran karena pembayarannya diberikan sebelum pekerjaan fisik](../tanya-jawab/TJ-1023.md)
 - [Pekerjaan pagar rumah dinas 2021 atas perintah lisan tanpa SPK dan tanpa anggaran, anggaran baru ada di DPA 2022 tetapi tidak boleh dicairkan: apakah rekanan berhak menuntut](../tanya-jawab/TJ-0912.md)
 - [Pelatihan bagi pelaku usaha yang dirangkai pemberian sarana prasarana: Swakelola tipe III atau Pengadaan Langsung](../tanya-jawab/TJ-0779.md)
 - [Pemaketan satu paket yang berisi peralatan khusus dan kendaraan khusus (tidak ada di katalog), peralatan dan kendaraan pendukung (ada di katalog), serta garasi](../tanya-jawab/TJ-0819.md)
