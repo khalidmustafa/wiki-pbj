@@ -25,5 +25,7 @@ Sebagian ketentuan peraturan ini telah dicabut; periksa naskah resmi untuk bagia
 - [Pasal 2 ayat 2 huruf d dan Pasal 3 ayat 1](../kutipan/KUT-3555.md)
 - [Pasal 15 ayat 1 dan ayat 2](../kutipan/KUT-3556.md)
 - [Pasal 16 ayat 1 ayat 2 dan ayat 4](../kutipan/KUT-3557.md)
+- [Pasal 22](../kutipan/KUT-3567.md)
 - [Pasal 33 ayat 1 sampai ayat 4](../kutipan/KUT-3558.md)
 - [Pasal 43 ayat 1 sampai ayat 3 dan ayat 5](../kutipan/KUT-3559.md)
+- [Penjelasan Pasal 32 ayat 1](../kutipan/KUT-3569.md)
