@@ -83,20 +83,17 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 12 tautan</summary>
+<summary>Tampilkan 9 tautan</summary>
 
 - [Apa itu HPS: pengertian, kerahasiaan, dan fungsinya](../tanya-jawab/TJ-0753.md)
-- [Apakah jaminan penawaran wajib diterbitkan oleh bank](../tanya-jawab/TJ-0256.md)
 - [Apakah pemeriksa eksternal seperti BPK berwenang menyatakan HPS terlalu tinggi atau terdapat mark up harga pada HPS](../tanya-jawab/TJ-0493.md)
 - [Apakah pengadaan jasa konsultansi harus memakai HPS](../tanya-jawab/TJ-0946.md)
 - [Barang impor dibeli melalui E-purchasing dengan harga beli riil sekitar 1/7 nilai Kontrak: apakah harga tayang katalog masih dapat kemahalan, adakah tolok ukur keuntungan wajar, dan apa yang perlu digali untuk membuktikan penyimpangan](../tanya-jawab/TJ-0915.md)
 - [HPS dan penawaran pekerjaan konstruksi yang tidak mempedomani SE Dirjen Bina Konstruksi 47/SE/Dk/2026 (AHSP)](../tanya-jawab/TJ-0544.md)
 - [HPS tidak menjadi dasar perhitungan kerugian negara, tetapi mengapa jaminan penawaran dan jaminan sanggah banding dihitung dari HPS; berlaku untuk APBN atau APBD](../tanya-jawab/TJ-0477.md)
 - [Harga satuan rangka atap berbeda antara proyek A dan B dalam HPS: apakah proyek B disebut markup](../tanya-jawab/TJ-0623.md)
-- [Jaminan penawaran konstruksi di atas Rp10 miliar dari perusahaan asuransi/penjaminan (Askrindo, Jamkrindo) padahal pemilik pekerjaan meminta garansi bank: dapatkah digugurkan](../tanya-jawab/TJ-0785.md)
 - [Jaminan penawaran untuk HPS di atas Rp10 miliar: berlaku per jenis pengadaan, bukan semua metode](../tanya-jawab/TJ-0633.md)
 - [Keuntungan dihitung dua kali dalam harga satuan dan analisa RAB: pelanggaran atau mark up?](../tanya-jawab/TJ-0956.md)
-- [Penerbit jaminan penawaran yang dapat diterima menurut Peraturan dan SE LKPP 3/2026 (FAQ Kring 27 November 2026)](../tanya-jawab/TJ-0711.md)
 
 </details>
 

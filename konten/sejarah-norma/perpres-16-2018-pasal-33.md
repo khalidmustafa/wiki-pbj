@@ -152,18 +152,17 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 14 tautan</summary>
+<summary>Tampilkan 13 tautan</summary>
 
 - [Apakah jaminan pelaksanaan wajib diterbitkan bank atau boleh dari perusahaan asuransi](../tanya-jawab/TJ-0025.md)
-- [Apakah jaminan penawaran wajib diterbitkan oleh bank](../tanya-jawab/TJ-0256.md)
 - [Beras cadangan pangan dari Bulog lewat e-purchasing: arti harga tetap dan kewajiban jaminan pelaksanaan](../tanya-jawab/TJ-0960.md)
 - [Bolehkah jaminan uang muka diterbitkan lembaga penjaminan daerah atau asuransi yang berdomisili di daerah](../tanya-jawab/TJ-0294.md)
 - [Jaminan pelaksanaan pada kontrak jasa perawatan dan verifikasinya](../tanya-jawab/TJ-0165.md)
 - [Jaminan pelaksanaan terbit terlambat sehingga jadwal melewati waktu pelaksanaan dan tahun anggaran: apakah tanggal Kontrak mengikuti tanggal terbit jaminan atau tanggal mulai penjaminan sesuai SPPBJ](../tanya-jawab/TJ-0491.md)
-- [Jaminan penawaran konstruksi di atas Rp10 miliar dari perusahaan asuransi/penjaminan (Askrindo, Jamkrindo) padahal pemilik pekerjaan meminta garansi bank: dapatkah digugurkan](../tanya-jawab/TJ-0785.md)
 - [Langkah Penyedia setelah Kontrak diputus karena kontrak kritis: gugatan PTUN, kelemahan prosedur PPK, permintaan penundaan pencairan jaminan, dan mitigasi risiko pidana](../tanya-jawab/TJ-0305.md)
 - [Mengapa jaminan uang muka wajib dari bank umum: cakupan pembatasan penerbit jaminan dalam Perlem 3/2026](../tanya-jawab/TJ-0629.md)
 - [Nilai jaminan pelaksanaan setelah perubahan Kontrak: tetap dari nilai awal atau disesuaikan](../tanya-jawab/TJ-0630.md)
+- [Pekerjaan konstruksi baru 90% menjelang akhir masa pelaksanaan 30 Desember: permohonan kesempatan 23 Desember, adendum 28 Desember berlaku mulai 31 Desember, jaminan pelaksanaan mulai 29 Desember: sudah tepatkah](../tanya-jawab/TJ-1026.md)
 - [Pemutusan Kontrak konstruksi pada prestasi 10% dengan uang muka 20%: nilai yang dibayar penjamin uang muka dan apakah Penyedia masih dikenai TGR](../tanya-jawab/TJ-0683.md)
 - [Pemutusan Kontrak konstruksi tahun jamak setelah SCM III gagal, dengan dalih penggelapan dana oleh oknum internal Penyedia, pada Kontrak yang ditandatangani sebelum Perlem 3/2026](../tanya-jawab/TJ-0304.md)
 - [Pengadaan barang Rp240 juta: wajibkah jaminan pelaksanaan](../tanya-jawab/TJ-0560.md)

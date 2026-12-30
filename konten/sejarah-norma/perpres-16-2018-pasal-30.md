@@ -186,11 +186,10 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 22 tautan</summary>
+<summary>Tampilkan 19 tautan</summary>
 
 - [Apa itu HPS: pengertian, kerahasiaan, dan fungsinya](../tanya-jawab/TJ-0753.md)
 - [Apakah jaminan pelaksanaan wajib diterbitkan bank atau boleh dari perusahaan asuransi](../tanya-jawab/TJ-0025.md)
-- [Apakah jaminan penawaran wajib diterbitkan oleh bank](../tanya-jawab/TJ-0256.md)
 - [Apakah pemeriksa eksternal seperti BPK berwenang menyatakan HPS terlalu tinggi atau terdapat mark up harga pada HPS](../tanya-jawab/TJ-0493.md)
 - [Apakah pengadaan jasa konsultansi harus memakai HPS](../tanya-jawab/TJ-0946.md)
 - [Barang impor dibeli melalui E-purchasing dengan harga beli riil sekitar 1/7 nilai Kontrak: apakah harga tayang katalog masih dapat kemahalan, adakah tolok ukur keuntungan wajar, dan apa yang perlu digali untuk membuktikan penyimpangan](../tanya-jawab/TJ-0915.md)
@@ -200,14 +199,12 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [HPS tidak menjadi dasar perhitungan kerugian negara, tetapi mengapa jaminan penawaran dan jaminan sanggah banding dihitung dari HPS; berlaku untuk APBN atau APBD](../tanya-jawab/TJ-0477.md)
 - [Harga satuan rangka atap berbeda antara proyek A dan B dalam HPS: apakah proyek B disebut markup](../tanya-jawab/TJ-0623.md)
 - [Jaminan pelaksanaan pada kontrak jasa perawatan dan verifikasinya](../tanya-jawab/TJ-0165.md)
-- [Jaminan penawaran konstruksi di atas Rp10 miliar dari perusahaan asuransi/penjaminan (Askrindo, Jamkrindo) padahal pemilik pekerjaan meminta garansi bank: dapatkah digugurkan](../tanya-jawab/TJ-0785.md)
 - [Jaminan penawaran untuk HPS di atas Rp10 miliar: berlaku per jenis pengadaan, bukan semua metode](../tanya-jawab/TJ-0633.md)
 - [Keuntungan dihitung dua kali dalam harga satuan dan analisa RAB: pelanggaran atau mark up?](../tanya-jawab/TJ-0956.md)
 - [Langkah Penyedia setelah Kontrak diputus karena kontrak kritis: gugatan PTUN, kelemahan prosedur PPK, permintaan penundaan pencairan jaminan, dan mitigasi risiko pidana](../tanya-jawab/TJ-0305.md)
 - [Mengapa jaminan uang muka wajib dari bank umum: cakupan pembatasan penerbit jaminan dalam Perlem 3/2026](../tanya-jawab/TJ-0629.md)
 - [Pemutusan Kontrak konstruksi pada prestasi 10% dengan uang muka 20%: nilai yang dibayar penjamin uang muka dan apakah Penyedia masih dikenai TGR](../tanya-jawab/TJ-0683.md)
 - [Pemutusan Kontrak konstruksi tahun jamak setelah SCM III gagal, dengan dalih penggelapan dana oleh oknum internal Penyedia, pada Kontrak yang ditandatangani sebelum Perlem 3/2026](../tanya-jawab/TJ-0304.md)
-- [Penerbit jaminan penawaran yang dapat diterima menurut Peraturan dan SE LKPP 3/2026 (FAQ Kring 27 November 2026)](../tanya-jawab/TJ-0711.md)
 - [Pengadaan barang Rp240 juta: wajibkah jaminan pelaksanaan](../tanya-jawab/TJ-0560.md)
 - [Pengadaan langsung dengan pagu Rp400 juta: apakah Penyedia tetap wajib menyerahkan jaminan pelaksanaan](../tanya-jawab/TJ-0669.md)
 

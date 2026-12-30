@@ -9,6 +9,7 @@ title: 'Kategori: Pelaksanaan dan Serah Terima'
 - [Kegagalan Bangunan](../artikel/kegagalan-bangunan.md)
 - [Kontrak Kritis](../artikel/kontrak-kritis.md)
 - [Masa Pemeliharaan dan Retensi](../artikel/masa-pemeliharaan-dan-retensi.md)
+- [Mobilisasi dan Pemeriksaan Bersama](../artikel/mobilisasi-dan-pemeriksaan-bersama.md)
 - [Pekerjaan pada Akhir Tahun Anggaran](../artikel/pekerjaan-akhir-tahun-anggaran.md)
 - [Pemberian Kesempatan](../artikel/pemberian-kesempatan.md)
 - [Pengawasan Pekerjaan Konstruksi](../artikel/pengawasan-pekerjaan-konstruksi.md)

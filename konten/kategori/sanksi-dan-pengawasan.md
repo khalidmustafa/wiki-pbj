@@ -83,6 +83,7 @@ title: 'Kategori: Sanksi dan Pengawasan'
 - [Pasal 7 menyebut konsultan pengawas bertanggung jawab atas hasil pekerjaan. Apakah PPK yang menandatangani SPTJM lepas tanggung jawab?](../tanya-jawab/TJ-0414.md)
 - [Pejabat penatausahaan keuangan SKPD sebagai ketua tim pendukung PPK](../tanya-jawab/TJ-0037.md)
 - [Pekerjaan (candi) sudah diserahterimakan sebagian lalu diperiksa APH dan ditemukan kerugian: dapatkah kerugian itu dipotongkan pada pembayaran akhir](../tanya-jawab/TJ-0515.md)
+- [Pekerjaan konstruksi baru 90% menjelang akhir masa pelaksanaan 30 Desember: permohonan kesempatan 23 Desember, adendum 28 Desember berlaku mulai 31 Desember, jaminan pelaksanaan mulai 29 Desember: sudah tepatkah](../tanya-jawab/TJ-1026.md)
 - [Pekerjaan pengaspalan terlambat karena masalah lahan atau curah hujan tinggi: tetap didenda saat diberi kesempatan 50 hari](../tanya-jawab/TJ-0987.md)
 - [Pekerjaan sudah dibayar 100% tetapi belum selesai atau tidak sesuai RAB: wanprestasi atau tindak pidana korupsi](../tanya-jawab/TJ-0308.md)
 - [Pekerjaan tetap tidak selesai setelah kesempatan 50 hari, dan adendum belum dibuat sebelum waktunya lewat](../tanya-jawab/TJ-0022.md)

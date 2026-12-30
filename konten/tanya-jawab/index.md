@@ -2,7 +2,7 @@
 title: Tanya jawab
 ---
 
-Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 1007. Satu tanya jawab dapat muncul di lebih dari satu kategori.
+Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 1005. Satu tanya jawab dapat muncul di lebih dari satu kategori.
 
 **Kategori:** [Asas dan Kebijakan](#asas-dan-kebijakan) · [Pelaku PBJ](#pelaku-pbj) · [Perencanaan](#perencanaan) · [Persiapan Pengadaan](#persiapan-pengadaan) · [Pemilihan Penyedia](#pemilihan-penyedia) · [E-purchasing dan Katalog](#e-purchasing-dan-katalog) · [Swakelola](#swakelola) · [Kontrak](#kontrak) · [Pelaksanaan dan Serah Terima](#pelaksanaan-dan-serah-terima) · [Pembayaran dan Jaminan](#pembayaran-dan-jaminan) · [Sanksi dan Pengawasan](#sanksi-dan-pengawasan) · [Usaha Kecil dan Produk Dalam Negeri](#usaha-kecil-dan-produk-dalam-negeri)
 
@@ -681,7 +681,6 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Pemenang menawarkan peralatan dengan surat dukungan pihak A, tetapi di lapangan memakai alat berat milik Pemkab: apa konsekuensinya](./TJ-0329.md)
 - [Penambahan dana dan waktu pelaksanaan saat Kontrak berjalan: cukup adendum KAK/spesifikasi teknis atau wajib adendum Kontrak](./TJ-0332.md)
 - [Penawaran jauh di bawah HPS pada tender barang harga terendah: bolehkah Pokja menggugurkan karena mutu produk lain lebih baik](./TJ-0271.md)
-- [Penerbit jaminan penawaran yang dapat diterima menurut Peraturan dan SE LKPP 3/2026 (FAQ Kring 27 November 2026)](./TJ-0711.md)
 - [Pengadaan AC central disatukan dalam satu paket dengan pekerjaan konstruksi](./TJ-0892.md)
 - [Pengadaan asuransi dengan premi di atas Rp1 miliar per tahun: apakah perlu HPS](./TJ-0955.md)
 - [Pengadaan ATK rutin di atas Rp10 juta wajib HPS, termasuk acuan harga pada e-purchasing](./TJ-0695.md)
@@ -851,7 +850,6 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Internet dedicated pagu Rp2,26 miliar: bukan PBJ dikecualikan berbasis tarif; e-purchasing bila tayang di Katalog](./TJ-0645.md)
 - [IPAL rumah sakit satu set dengan pemasangan dan pondasi kecil untuk dudukan chamber: pengadaan barang termasuk instalasi atau pekerjaan konstruksi](./TJ-0459.md)
 - [Jalan sah bagi perusahaan konstruksi daerah yang terbentur segmentasi, SBU, dan kemampuan dasar](./TJ-0015.md)
-- [Jaminan penawaran konstruksi di atas Rp10 miliar dari perusahaan asuransi/penjaminan (Askrindo, Jamkrindo) padahal pemilik pekerjaan meminta garansi bank: dapatkah digugurkan](./TJ-0785.md)
 - [Jasa konsultansi perencanaan gedung kantor dan rumah dinas di satu satuan kerja: dikonsolidasikan satu paket atau dipecah, dan apakah metodenya tetap E-purchasing](./TJ-0852.md)
 - [Jasa pengelolaan gedung (building management): wajibkah sisa kemampuan paket, dan bolehkah manajer gedung merangkap paket](./TJ-0874.md)
 - [Jasa pengembangan aplikasi oleh badan usaha senilai Rp49 juta: apakah Pengadaan Langsung dengan fitur pencatatan](./TJ-0744.md)
@@ -1433,6 +1431,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Nilai jaminan pelaksanaan setelah perubahan Kontrak: tetap dari nilai awal atau disesuaikan](./TJ-0630.md)
 - [PA APBD menetapkan kepala bidang sebagai PPK: siapa yang menandatangani Kontrak](./TJ-0320.md)
 - [PBJ di Papua dengan penyedia non-OAP: tetap kekhususan Papua, dan kewajiban kerja sama operasi/subkontrak dengan OAP bila OAP di bidang yang sama tidak ada](./TJ-0822.md)
+- [Pekerjaan konstruksi baru 90% menjelang akhir masa pelaksanaan 30 Desember: permohonan kesempatan 23 Desember, adendum 28 Desember berlaku mulai 31 Desember, jaminan pelaksanaan mulai 29 Desember: sudah tepatkah](./TJ-1026.md)
 - [Pekerjaan konstruksi selesai 100% sebelum masa Kontrak berakhir: serah terima dan perlukah adendum Kontrak konsultan pengawas](./TJ-0811.md)
 - [Pekerjaan pengaspalan terlambat karena masalah lahan atau curah hujan tinggi: tetap didenda saat diberi kesempatan 50 hari](./TJ-0987.md)
 - [Pekerjaan tambah atas perintah lisan PPK](./TJ-0093.md)
@@ -1640,7 +1639,6 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Apa yang dibahas dalam rapat persiapan (PCM) dan apa inti RMPK](./TJ-0021.md)
 - [Apakah billing rate tenaga ahli konsultan wajib dibayar penuh kepada tenaga ahli, atau ada batas potongan](./TJ-0603.md)
 - [Apakah jaminan pelaksanaan wajib diterbitkan bank atau boleh dari perusahaan asuransi](./TJ-0025.md)
-- [Apakah jaminan penawaran wajib diterbitkan oleh bank](./TJ-0256.md)
 - [Apakah PPK dapat disalahkan bila laporan konsultan pengawas tidak tepat](./TJ-0261.md)
 - [Apakah surat pernyataan wanprestasi dikenal dalam Kontrak PBJ Pemerintah, dan apa kedudukannya terhadap pemutusan Kontrak, pengembalian uang muka, dan klaim jaminan](./TJ-0472.md)
 - [Arahan membayar pekerjaan sesuai bobot memakai Kontrak 2025, SIPD wajib mengisi tanggal mulai dan berakhir pekerjaan, OPD menolak](./TJ-0813.md)
@@ -1671,7 +1669,6 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Jalan rigid beton 2025: pekerjaan tidak dikerjakan di ruas yang tayang (276 m), penyedia mengklaim ruas lain usulan kades (451 m) sebagai pekerjaan Kontrak tanpa adendum](./TJ-0536.md)
 - [Jaminan pelaksanaan pada kontrak jasa perawatan dan verifikasinya](./TJ-0165.md)
 - [Jaminan pelaksanaan terbit terlambat sehingga jadwal melewati waktu pelaksanaan dan tahun anggaran: apakah tanggal Kontrak mengikuti tanggal terbit jaminan atau tanggal mulai penjaminan sesuai SPPBJ](./TJ-0491.md)
-- [Jaminan penawaran konstruksi di atas Rp10 miliar dari perusahaan asuransi/penjaminan (Askrindo, Jamkrindo) padahal pemilik pekerjaan meminta garansi bank: dapatkah digugurkan](./TJ-0785.md)
 - [Jaminan penawaran untuk HPS di atas Rp10 miliar: berlaku per jenis pengadaan, bukan semua metode](./TJ-0633.md)
 - [Jaminan uang muka berupa asuransi yang disediakan PPK/PA, penyedia hanya menandatangani sertifikat](./TJ-0250.md)
 - [Kartu Kredit Pemerintah untuk berlangganan aplikasi produk luar negeri, lewat penjual dalam negeri, dan membeli laptop serta HP kerja](./TJ-0937.md)
@@ -1699,6 +1696,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Nilai jaminan pelaksanaan setelah perubahan Kontrak: tetap dari nilai awal atau disesuaikan](./TJ-0630.md)
 - [Pajak atas belanja cabang olahraga dari dana hibah KONI untuk keperluan atlet](./TJ-0362.md)
 - [Pekerjaan (candi) sudah diserahterimakan sebagian lalu diperiksa APH dan ditemukan kerugian: dapatkah kerugian itu dipotongkan pada pembayaran akhir](./TJ-0515.md)
+- [Pekerjaan konstruksi baru 90% menjelang akhir masa pelaksanaan 30 Desember: permohonan kesempatan 23 Desember, adendum 28 Desember berlaku mulai 31 Desember, jaminan pelaksanaan mulai 29 Desember: sudah tepatkah](./TJ-1026.md)
 - [Pekerjaan konstruksi swakelola tipe IV oleh kelompok masyarakat: bolehkah melewati akhir tahun anggaran karena pembayarannya diberikan sebelum pekerjaan fisik](./TJ-1023.md)
 - [Pekerjaan pagar rumah dinas 2021 atas perintah lisan tanpa SPK dan tanpa anggaran, anggaran baru ada di DPA 2022 tetapi tidak boleh dicairkan: apakah rekanan berhak menuntut](./TJ-0912.md)
 - [Pekerjaan sudah dibayar 100% tetapi belum selesai atau tidak sesuai RAB: wanprestasi atau tindak pidana korupsi](./TJ-0308.md)
@@ -1717,7 +1715,6 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Pemutusan Kontrak konstruksi pada prestasi 10% dengan uang muka 20%: nilai yang dibayar penjamin uang muka dan apakah Penyedia masih dikenai TGR](./TJ-0683.md)
 - [Pemutusan Kontrak konstruksi tahun jamak setelah SCM III gagal, dengan dalih penggelapan dana oleh oknum internal Penyedia, pada Kontrak yang ditandatangani sebelum Perlem 3/2026](./TJ-0304.md)
 - [Penawaran jauh di bawah HPS pada tender barang harga terendah: bolehkah Pokja menggugurkan karena mutu produk lain lebih baik](./TJ-0271.md)
-- [Penerbit jaminan penawaran yang dapat diterima menurut Peraturan dan SE LKPP 3/2026 (FAQ Kring 27 November 2026)](./TJ-0711.md)
 - [Pengadaan barang Rp240 juta: wajibkah jaminan pelaksanaan](./TJ-0560.md)
 - [Pengadaan barang selesai 100% sebelum batas waktu Kontrak: serah terima dan pembayaran](./TJ-0823.md)
 - [Pengadaan bibit tanaman hutan yang butuh 8–15 bulan: realisasi keuangan T-1 sebagai pesanan dan realisasi fisik T-0](./TJ-0807.md)
@@ -1828,6 +1825,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Pasal 7 menyebut konsultan pengawas bertanggung jawab atas hasil pekerjaan. Apakah PPK yang menandatangani SPTJM lepas tanggung jawab?](./TJ-0414.md)
 - [Pejabat penatausahaan keuangan SKPD sebagai ketua tim pendukung PPK](./TJ-0037.md)
 - [Pekerjaan (candi) sudah diserahterimakan sebagian lalu diperiksa APH dan ditemukan kerugian: dapatkah kerugian itu dipotongkan pada pembayaran akhir](./TJ-0515.md)
+- [Pekerjaan konstruksi baru 90% menjelang akhir masa pelaksanaan 30 Desember: permohonan kesempatan 23 Desember, adendum 28 Desember berlaku mulai 31 Desember, jaminan pelaksanaan mulai 29 Desember: sudah tepatkah](./TJ-1026.md)
 - [Pekerjaan pengaspalan terlambat karena masalah lahan atau curah hujan tinggi: tetap didenda saat diberi kesempatan 50 hari](./TJ-0987.md)
 - [Pekerjaan sudah dibayar 100% tetapi belum selesai atau tidak sesuai RAB: wanprestasi atau tindak pidana korupsi](./TJ-0308.md)
 - [Pekerjaan tetap tidak selesai setelah kesempatan 50 hari, dan adendum belum dibuat sebelum waktunya lewat](./TJ-0022.md)

@@ -27,3 +27,4 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 - [Pasal 16 ayat 2 huruf b angka 2](../kutipan/KUT-3568.md)
 - [Pasal 25 ayat 1 dan ayat 3](../kutipan/KUT-3553.md)
 - [Pasal 25 ayat 2](../kutipan/KUT-3570.md)
+- [Penjelasan Pasal 4 ayat 1 huruf a angka 1 Contoh 2](../kutipan/KUT-3575.md)

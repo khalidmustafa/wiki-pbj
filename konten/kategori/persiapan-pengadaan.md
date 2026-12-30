@@ -144,7 +144,6 @@ title: 'Kategori: Persiapan Pengadaan'
 - [Pemenang menawarkan peralatan dengan surat dukungan pihak A, tetapi di lapangan memakai alat berat milik Pemkab: apa konsekuensinya](../tanya-jawab/TJ-0329.md)
 - [Penambahan dana dan waktu pelaksanaan saat Kontrak berjalan: cukup adendum KAK/spesifikasi teknis atau wajib adendum Kontrak](../tanya-jawab/TJ-0332.md)
 - [Penawaran jauh di bawah HPS pada tender barang harga terendah: bolehkah Pokja menggugurkan karena mutu produk lain lebih baik](../tanya-jawab/TJ-0271.md)
-- [Penerbit jaminan penawaran yang dapat diterima menurut Peraturan dan SE LKPP 3/2026 (FAQ Kring 27 November 2026)](../tanya-jawab/TJ-0711.md)
 - [Pengadaan AC central disatukan dalam satu paket dengan pekerjaan konstruksi](../tanya-jawab/TJ-0892.md)
 - [Pengadaan asuransi dengan premi di atas Rp1 miliar per tahun: apakah perlu HPS](../tanya-jawab/TJ-0955.md)
 - [Pengadaan ATK rutin di atas Rp10 juta wajib HPS, termasuk acuan harga pada e-purchasing](../tanya-jawab/TJ-0695.md)

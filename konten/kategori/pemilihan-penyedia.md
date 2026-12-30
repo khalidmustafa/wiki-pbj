@@ -167,7 +167,6 @@ title: 'Kategori: Pemilihan Penyedia'
 - [Internet dedicated pagu Rp2,26 miliar: bukan PBJ dikecualikan berbasis tarif; e-purchasing bila tayang di Katalog](../tanya-jawab/TJ-0645.md)
 - [IPAL rumah sakit satu set dengan pemasangan dan pondasi kecil untuk dudukan chamber: pengadaan barang termasuk instalasi atau pekerjaan konstruksi](../tanya-jawab/TJ-0459.md)
 - [Jalan sah bagi perusahaan konstruksi daerah yang terbentur segmentasi, SBU, dan kemampuan dasar](../tanya-jawab/TJ-0015.md)
-- [Jaminan penawaran konstruksi di atas Rp10 miliar dari perusahaan asuransi/penjaminan (Askrindo, Jamkrindo) padahal pemilik pekerjaan meminta garansi bank: dapatkah digugurkan](../tanya-jawab/TJ-0785.md)
 - [Jasa konsultansi perencanaan gedung kantor dan rumah dinas di satu satuan kerja: dikonsolidasikan satu paket atau dipecah, dan apakah metodenya tetap E-purchasing](../tanya-jawab/TJ-0852.md)
 - [Jasa pengelolaan gedung (building management): wajibkah sisa kemampuan paket, dan bolehkah manajer gedung merangkap paket](../tanya-jawab/TJ-0874.md)
 - [Jasa pengembangan aplikasi oleh badan usaha senilai Rp49 juta: apakah Pengadaan Langsung dengan fitur pencatatan](../tanya-jawab/TJ-0744.md)

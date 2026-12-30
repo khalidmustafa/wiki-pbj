@@ -86,7 +86,7 @@ HPS digunakan antara lain untuk menentukan besaran jaminan penawaran, jaminan pe
 
 ### Bank atau perusahaan asuransi
 
-Apakah jaminan pelaksanaan dan jaminan penawaran harus diterbitkan bank dibahas dalam [TJ-0025](../tanya-jawab/TJ-0025.md) dan [TJ-0256](../tanya-jawab/TJ-0256.md). Penerbit di luar domisili Penyedia dibahas dalam [TJ-0295](../tanya-jawab/TJ-0295.md).
+Apakah jaminan pelaksanaan dan jaminan penawaran harus diterbitkan bank dibahas dalam [TJ-0025](../tanya-jawab/TJ-0025.md) dan TJ-0256. Penerbit di luar domisili Penyedia dibahas dalam [TJ-0295](../tanya-jawab/TJ-0295.md).
 
 ### Jaminan uang muka dan jaminan pemeliharaan
 
@@ -99,7 +99,6 @@ Alasan besaran jaminan dihitung dari HPS dibahas dalam [TJ-0477](../tanya-jawab/
 ## Pertanyaan terkait
 
 - [Apakah jaminan pelaksanaan wajib diterbitkan bank atau boleh dari perusahaan asuransi](../tanya-jawab/TJ-0025.md)
-- [Apakah jaminan penawaran wajib diterbitkan oleh bank](../tanya-jawab/TJ-0256.md)
 - [Bolehkah jaminan pelaksanaan diterbitkan perusahaan asuransi di luar daerah domisili Penyedia](../tanya-jawab/TJ-0295.md)
 - [Jaminan uang muka berupa asuransi yang disediakan PPK/PA, penyedia hanya menandatangani sertifikat](../tanya-jawab/TJ-0250.md)
 - [Siapa yang memverifikasi keaslian jaminan uang muka: bendahara atau PPK](../tanya-jawab/TJ-0259.md)

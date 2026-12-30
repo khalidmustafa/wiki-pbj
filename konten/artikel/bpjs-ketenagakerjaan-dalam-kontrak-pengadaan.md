@@ -70,7 +70,7 @@ Pada tahap penyerahan lokasi kerja, Penyedia menyampaikan bukti registrasi keiku
 
 Paling lambat 1 hari kalender sebelum mobilisasi, Penyedia menyerahkan bukti pembayaran iuran/kuitansi program jaminan sosial ketenagakerjaan. Pada pekerjaan konstruksi, dasar perhitungannya adalah nilai Kontrak kerja konstruksi.[^9] Pada barang/jasa lainnya, dasarnya nilai upah, dan kewajiban itu berlaku apabila dipersyaratkan.[^8]
 
-Untuk Kontrak tahun jamak, bukti pembayaran iuran tahun ke-2 dan selanjutnya dibayarkan sesuai dengan ketentuan peraturan perundang-undangan.[^8][^9] Selama Penyedia belum menyerahkan bukti pembayaran iuran, mobilisasi belum dapat dilakukan.[^8][^9] Uraian lengkap tahap ini ada dalam Mobilisasi dan Pemeriksaan Bersama.
+Untuk Kontrak tahun jamak, bukti pembayaran iuran tahun ke-2 dan selanjutnya dibayarkan sesuai dengan ketentuan peraturan perundang-undangan.[^8][^9] Selama Penyedia belum menyerahkan bukti pembayaran iuran, mobilisasi belum dapat dilakukan.[^8][^9] Uraian lengkap tahap ini ada dalam [Mobilisasi dan Pemeriksaan Bersama](../artikel/mobilisasi-dan-pemeriksaan-bersama.md).
 
 ### Uang muka untuk iuran
 
@@ -96,7 +96,7 @@ Pada pengadaan jasa alih daya, jaminan sosial pekerja menjadi tanggung jawab per
 
 ## Lihat juga
 
-- Mobilisasi dan Pemeriksaan Bersama
+- [Mobilisasi dan Pemeriksaan Bersama](../artikel/mobilisasi-dan-pemeriksaan-bersama.md)
 - [Surat Penunjukan Penyedia dan Penandatanganan Kontrak](../artikel/surat-penunjukan-penyedia-dan-penandatanganan-kontrak.md)
 - [Surat Perintah Mulai Kerja dan Rapat Persiapan Pelaksanaan Kontrak](../artikel/surat-perintah-mulai-kerja-dan-rapat-persiapan-pelaksanaan-kontrak.md)
 - [Uang Muka](../artikel/uang-muka.md)

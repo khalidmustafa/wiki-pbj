@@ -4,7 +4,7 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 891. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 893. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
 ## Undang-Undang (76)
@@ -888,7 +888,7 @@ Jumlah peraturan: 891. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2015 tentang Perpanjangan Sertifikat Keahlian Pengadaan Barang/Jasa Pemerintah](./surat-edaran-2-2015.md) _(Belum dapat dipastikan)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2015 tentang Pengumuman Pengadaan Barang/Jasa di Surat Kabar](./surat-edaran-1-2015.md) _(Dicabut)_
 
-## Lainnya (37)
+## Lainnya (39)
 
 - [Instruksi Presiden Nomor 13 Tahun 2026 tentang Percepatan Pembangunan dan Operasionalisasi Budi Daya Ikan Tematik](./instruksi-presiden-nomor-13-tahun-2026-tentang-percepatan-pembangunan-dan-operasionalisasi-budi-daya-ikan-tematik.md) _(Berlaku)_
 - [Peraturan Menteri Ketenagakerjaan Nomor 7 Tahun 2026 tentang Pekerjaan Alih Daya](./peraturan-menteri-ketenagakerjaan-nomor-7-tahun-2026-tentang-pekerjaan-alih-daya.md) _(Berlaku)_
@@ -903,6 +903,7 @@ Jumlah peraturan: 891. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Keputusan Kepala SKK Migas Nomor KEP-0082/SKKIA0000/2025/S9 tentang Perubahan Kedua Ketentuan Pedoman Tata Kerja Pengelolaan Rantai Suplai Buku Kedua tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Revisi 05 Nomor PTK-007/SKKIA0000/2023/S9](./keputusan-kepala-skk-migas-nomor-kep-0082-skkia0000-2025-s9-tentang-perubahan-kedua-ketentuan-pedoman-tata-kerja.md) _(Berlaku)_
 - [Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/971/2025 tentang Pedoman Teknis Tata Kelola Pengadaan Barang/Jasa Pemerintah di Lingkungan Kementerian Kesehatan](./keputusan-menteri-kesehatan-nomor-hk-01-07-menkes-971-2025-tentang-pedoman-teknis-tata-kelola-pengadaan-barang-jasa-pemerintah-di-lingkungan-kementerian-kesehatan.md) _(Berlaku)_
 - [Keputusan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 943/KPTS/M/2024 tentang Pedoman Perhitungan Standar Harga Satuan Tertinggi dan Tabel Daftar Komponen Biaya Pembangunan Bangunan Gedung Negara](./keputusan-menteri-pekerjaan-umum-dan-perumahan-rakyat-nomor-943-kpts-m-2024-tentang-pedoman-perhitungan-standar-harga-satuan-tertinggi-dan-tabel-daftar-komponen-biaya-pembangunan-bangunan-gedung-negara.md) _(Berlaku)_
+- [Peraturan Otoritas Jasa Keuangan Nomor 8 Tahun 2024 tentang Produk Asuransi dan Saluran Pemasaran Produk Asuransi](./peraturan-otoritas-jasa-keuangan-nomor-8-tahun-2024-tentang-produk-asuransi-dan-saluran-pemasaran-produk-asuransi.md) _(Berlaku)_
 - [Peraturan Otoritas Jasa Keuangan Nomor 2 Tahun 2024 tentang Penerapan Tata Kelola Syariah bagi Bank Umum Syariah dan Unit Usaha Syariah](./peraturan-otoritas-jasa-keuangan-nomor-2-tahun-2024-tentang-penerapan-tata-kelola-syariah-bagi-bank-umum-syariah-dan-unit-usaha-syariah.md) _(Berlaku)_
 - [Instruksi Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 01/IN/M/2024 tentang Mekanisme Kaji Cepat dan Reviu atas Rencana Penggunaan Metode Pemilihan Penunjukan Langsung Jasa Konstruksi di Kementerian Pekerjaan Umum dan Perumahan Rakyat](./instruksi-menteri-pekerjaan-umum-dan-perumahan-rakyat-nomor-01-in-m-2024-tentang-mekanisme-kaji-cepat-dan-reviu-atas.md) _(Belum dapat dipastikan)_
 - [Keputusan Kepala SKK Migas Nomor KEP-0120/SKKIA0000/2024/S9 tentang Perubahan Ketentuan Pedoman Tata Kerja Pengelolaan Rantai Suplai Buku Kedua tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Revisi 05 Nomor PTK-007/SKKIA0000/2023/S9](./keputusan-kepala-skk-migas-nomor-kep-0120-skkia0000-2024-s9-tentang-perubahan-ketentuan-pedoman-tata-kerja-pengelolaan.md) _(Berlaku)_
@@ -919,6 +920,7 @@ Jumlah peraturan: 891. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Instruksi Presiden Nomor 2 Tahun 2022 tentang Percepatan Peningkatan Penggunaan Produk Dalam Negeri dan Produk Usaha Mikro, Usaha Kecil, dan Koperasi dalam rangka Menyukseskan Gerakan Nasional Bangga Buatan Indonesia pada Pelaksanaan Pengadaan Barang/Jasa Pemerintah](./instruksi-presiden-nomor-2-tahun-2022-tentang-percepatan-peningkatan-penggunaan-produk-dalam-negeri-dan-produk-usaha.md) _(Berlaku)_
 - [Instruksi Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 01/IN/M/2022 tentang Proses Penetapan Pemenang pada Pengadaan Barang/Jasa Pemerintah dan Kerja Sama Pemerintah dengan Badan Usaha di Kementerian Pekerjaan Umum dan Perumahan Rakyat](./instruksi-menteri-pekerjaan-umum-dan-perumahan-rakyat-nomor-01-in-m-2022-tentang-proses-penetapan-pemenang-pada.md) _(Berlaku)_
 - [Instruksi Presiden Nomor 2 Tahun 2021 tentang Optimalisasi Pelaksanaan Program Jaminan Sosial Ketenagakerjaan](./instruksi-presiden-nomor-2-tahun-2021-tentang-optimalisasi-pelaksanaan-program-jaminan-sosial-ketenagakerjaan.md) _(Berlaku)_
+- [Surat Otoritas Jasa Keuangan Nomor S-306/NB.2/2021 tanggal 8 Oktober 2021 hal Daftar Perusahaan Asuransi Umum, Perusahaan Penjaminan, dan Konsorsium yang Memiliki Izin Memasarkan Produk Suretyship per 30 September 2021](./surat-otoritas-jasa-keuangan-nomor-s-306-nb-2-2021-tanggal-8-oktober-2021-hal-daftar-perusahaan-asuransi-umum-perusahaan-penjaminan-dan-konsorsium-yang-memiliki-izin-memasarkan-produk-suretyship-per-30-september-2021.md) _(Belum dapat dipastikan)_
 - [Peraturan Otoritas Jasa Keuangan Nomor 61/POJK.07/2020 tentang Lembaga Alternatif Penyelesaian Sengketa Sektor Jasa Keuangan](./peraturan-otoritas-jasa-keuangan-nomor-61-pojk-07-2020-tentang-lembaga-alternatif-penyelesaian-sengketa-sektor-jasa-keuangan.md) _(Berlaku)_
 - [Peraturan Gubernur Nusa Tenggara Barat Nomor 12 Tahun 2020 tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Badan Usaha Milik Daerah](./peraturan-gubernur-nusa-tenggara-barat-nomor-12-tahun-2020-tentang-pedoman-pelaksanaan-pengadaan-barang-jasa-badan-usaha-milik-daerah.md) _(Berlaku)_
 - [Peraturan Mahkamah Agung Nomor 6 Tahun 2018 tentang Pedoman Penyelesaian Sengketa Administrasi Pemerintahan Setelah Menempuh Upaya Administratif](./peraturan-mahkamah-agung-nomor-6-tahun-2018-tentang-pedoman-penyelesaian-sengketa-administrasi-pemerintahan-setelah-menempuh-upaya-administratif.md) _(Berlaku)_
