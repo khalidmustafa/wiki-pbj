@@ -4,7 +4,7 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 895. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 896. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
 ## Undang-Undang (76)
@@ -708,7 +708,7 @@ Jumlah peraturan: 895. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Keputusan Deputi Bidang Pengembangan Strategi dan Kebijakan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2015 tentang Standar Dokumen Pengadaan Secara Elektronik](./keputusan-deputi-lkpp-2-2015.md) _(Belum dapat dipastikan)_
 - [Keputusan Deputi Bidang Pengembangan Strategi dan Kebijakan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2015 tentang Standar Dokumen Pengadaan Secara Elektronik](./keputusan-deputi-lkpp-1-2015.md) _(Dicabut)_
 
-## Surat Edaran (178)
+## Surat Edaran (179)
 
 - [Surat Direktur Pasar Digital Pengadaan LKPP Nomor 33643/D.2.3/11/2026 tanggal 30 November 2026 hal Pemberitahuan Batas Waktu Penggunaan Metode Pembayaran pada Katalog Elektronik dalam rangka Menghadapi Akhir Tahun Anggaran 2026](./surat-edaran-33643-d-2-3-11-2026.md) _(Berlaku)_
 - [Surat Direktur Sistem Pengadaan Digital LKPP Nomor 31910/D.2.2/11/2026 tanggal 13 November 2026 hal Implementasi SPSE versi 5 Tahap II](./surat-edaran-31910-d-2-2-11-2026.md) _(Berlaku)_
@@ -719,6 +719,7 @@ Jumlah peraturan: 895. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Menteri Dalam Negeri Nomor 900.1.15.1/10283/SJ tanggal 21 Desember 2026 hal Pedoman Pelaksanaan Anggaran Pendapatan dan Belanja Daerah Tahun Anggaran 2027](./surat-edaran-900-1-15-1-10283-sj-2026.md) _(Berlaku)_
 - [Surat Edaran Direktur Jenderal Bina Konstruksi Nomor 47/SE/Dk/2026 tentang Tata Cara Penyusunan Perkiraan Biaya Pekerjaan Konstruksi Bidang Pekerjaan Umum](./surat-edaran-47-se-dk-2026.md) _(Berlaku)_
 - [Surat Edaran Menteri Pekerjaan Umum Nomor 11/SE/Mn/2026 tentang Tata Cara Pelaksanaan Penugasan Khusus dalam Rangka Percepatan Pelaksanaan Pembangunan Infrastruktur](./surat-edaran-11-se-mn-2026.md) _(Berlaku)_
+- [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 7 Tahun 2026 tentang Optimalisasi Pengadaan Barang/Jasa Pemerintah Tahun Anggaran 2027 melalui Konsolidasi Pengadaan Barang/Jasa atau Mekanisme Pengadaan Lainnya](./surat-edaran-7-2026.md) _(Berlaku)_
 - [Surat Edaran Menteri Pekerjaan Umum Nomor 7/SE/Mn/2026 tentang Petunjuk Pelaksanaan Pengelolaan Konflik Kepentingan di Kementerian Pekerjaan Umum](./surat-edaran-7-se-mn-2026.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 6 Tahun 2026 tentang Percepatan Pelaksanaan Pengadaan Barang/Jasa Pemerintah Tahun Anggaran 2027](./surat-edaran-6-2026.md) _(Berlaku)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 5 Tahun 2026 tentang Penjelasan atas Pelaksanaan Kontrak Pengadaan Barang/Jasa yang Terdampak Perubahan Harga Bahan Bakar Minyak, Barang dan/atau Material Tahun Anggaran 2026](./surat-edaran-5-2026.md) _(Berlaku)_
@@ -733,7 +734,7 @@ Jumlah peraturan: 895. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Panduan Pengguna Transisi pada SPSE v4.5 dan SPSE v5 (LKPP, 30 Oktober 2026, Pembaruan ke-1 25 November 2026)](./panduan-pengguna-transisi-pada-spse-v4-5-dan-spse-v5-lkpp-30-oktober-2026-pembaruan-ke-1-25-november-2026.md) _(Berlaku)_
 - [Pembatasan Penggunaan Fitur bagi Penyedia yang Telat Membayar PNBP (Pusat Bantuan INAPROC, Desember 2026)](./pembatasan-penggunaan-fitur-bagi-penyedia-yang-telat-membayar-pnbp-pusat-bantuan-inaproc-desember-2026.md) _(Berlaku)_
 - [Pembayaran di Luar Sistem SIPD RI (Pusat Bantuan INAPROC, 27 November 2026)](./pembayaran-di-luar-sistem-sipd-ri-pusat-bantuan-inaproc-27-november-2026.md) _(Berlaku)_
-- [Penarikan PNBP di SPSE v5 menggunakan TA RUP ≥ 2027 (Pusat Bantuan INAPROC, 29 Desember 2026)](./penarikan-pnbp-di-spse-v5-menggunakan-ta-rup-2027-pusat-bantuan-inaproc-29-desember-2026.md) _(Belum dapat dipastikan)_
+- [Penarikan PNBP di SPSE v5 menggunakan TA RUP ≥ 2027 (Pusat Bantuan INAPROC, 29 Desember 2026)](./penarikan-pnbp-di-spse-v5-menggunakan-ta-rup-2027-pusat-bantuan-inaproc-29-desember-2026.md) _(Berlaku)_
 - [Pengumuman Penutupan Akses Pembuatan Paket TA 2027 dan Pendaftaran Akun di SPSE v4.5 (Pusat Bantuan INAPROC, 23 Desember 2026)](./pengumuman-penutupan-akses-pembuatan-paket-ta-2027-dan-pendaftaran-akun-di-spse-v4-5-pusat-bantuan-inaproc-23-desember-2026.md) _(Berlaku)_
 - [Penolakan/Pembatalan Pesanan dari Mini Kompetisi (Pusat Bantuan INAPROC, Desember 2026)](./penolakan-pembatalan-pesanan-dari-mini-kompetisi-pusat-bantuan-inaproc-desember-2026.md) _(Berlaku)_
 - [Syarat dan Ketentuan Katalog Elektronik Versi 6, Versi 1.6 (Pusat Bantuan INAPROC, 2 Desember 2026)](./syarat-dan-ketentuan-katalog-elektronik-versi-6-versi-1-6-pusat-bantuan-inaproc-2-desember-2026.md) _(Berlaku)_

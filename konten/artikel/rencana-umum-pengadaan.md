@@ -3,8 +3,8 @@ title: Rencana Umum Pengadaan
 id: ART-0005
 kategori:
 - Perencanaan
-tanggal_acuan: '2026-11-25'
-tanggal_reviu: '2026-11-25'
+tanggal_acuan: '2026-12-31'
+tanggal_reviu: '2026-12-31'
 ---
 
 > [!infobox] Rencana Umum Pengadaan
@@ -27,7 +27,7 @@ tanggal_reviu: '2026-11-25'
 >
 > **Kategori:** [Perencanaan](../kategori/perencanaan.md)
 >
-> **Status ketentuan per:** 2026-11-25
+> **Status ketentuan per:** 2026-12-31
 
 **Rencana Umum Pengadaan Barang/Jasa** (RUP) adalah daftar rencana Pengadaan Barang/Jasa yang akan dilaksanakan oleh Kementerian/Lembaga/Perangkat Daerah.[^1] RUP memuat hasil perencanaan pengadaan, ditetapkan dan diumumkan oleh PA, dan menjadi titik awal pemilihan Penyedia.[^2][^3][^4]
 
@@ -39,6 +39,7 @@ Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan 
 
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah, sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([Perpres 16/2018](../regulasi/perpres-16-2018.md), [Perpres 46/2025](../regulasi/perpres-46-2025.md)): Pasal 1 angka 19 dan angka 51, Pasal 9 ayat (1) huruf c dan huruf d, Pasal 11 ayat (1), Pasal 18, Pasal 20, Pasal 20A, Pasal 20B, Pasal 21, Pasal 22, Pasal 50 ayat (8) sampai dengan ayat (10), dan Pasal 82.
 - Peraturan LKPP Nomor 11 Tahun 2021 tentang Pedoman Perencanaan Pengadaan Barang/Jasa Pemerintah ([lihat peraturan](../regulasi/peraturan-lkpp-11-2021.md)): Pasal 8 dan Lampiran angka 3.1 dan angka 3.2.
+- Surat Edaran Kepala LKPP Nomor 7 Tahun 2026 ([lihat peraturan](../regulasi/surat-edaran-7-2026.md)): angka 5 huruf b dan huruf c.
 
 ## Riwayat pengaturan
 
@@ -86,6 +87,8 @@ Perubahan RUP dapat dilakukan bila terjadi perubahan Perencanaan Pengadaan, anta
 ### Kaitan dengan pemilihan
 
 Pemilihan dapat segera dilaksanakan setelah RUP diumumkan. Untuk barang/jasa yang Kontraknya harus ditandatangani pada awal tahun, pemilihan dapat dilaksanakan setelah penetapan pagu anggaran Kementerian/Lembaga atau persetujuan rencana kerja dan anggaran Perangkat Daerah, dengan RUP diumumkan lebih dahulu melalui aplikasi sistem informasi RUP.[^13]
+
+Untuk Tahun Anggaran 2027, Surat Edaran Kepala LKPP Nomor 7 Tahun 2026 meminta Kementerian/Lembaga/Pemerintah Daerah memeriksa apakah kebutuhannya termasuk komoditas yang sedang dikonsolidasikan LKPP. Bila termasuk, Kontraknya belum ditandatangani, dan kebutuhannya tidak mendesak, proses pengadaannya ditunda sampai konsolidasi selesai.[^18] Rinciannya ada dalam artikel [Pemaketan dan Konsolidasi Pengadaan Barang/Jasa](../artikel/pemaketan-dan-konsolidasi-pengadaan-barang-jasa.md).
 
 ### Sanksi
 
@@ -145,5 +148,6 @@ Persyaratan Sertifikat Kompetensi PPK dan rencana aksi pemenuhannya dibahas dala
 [^15]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 20 ayat (3) ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 20 ayat 3](../kutipan/KUT-1264.md)).
 [^16]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 20A dan Pasal 20B ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 20A 20B](../kutipan/KUT-1265.md)).
 [^17]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 21 ayat (3) ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 21 ayat 3](../kutipan/KUT-1266.md)).
+[^18]: Surat Edaran Kepala LKPP Nomor 7 Tahun 2026, angka 5 huruf b dan huruf c ([Surat Edaran 7/2026, Angka 5 huruf a c](../kutipan/KUT-3591.md)).
 
-> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-25. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.
+> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-31. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

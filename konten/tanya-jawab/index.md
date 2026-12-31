@@ -2,7 +2,7 @@
 title: Tanya jawab
 ---
 
-Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 1005. Satu tanya jawab dapat muncul di lebih dari satu kategori.
+Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawaban, dikelompokkan menurut kategori wiki. Jumlah tanya jawab: 1007. Satu tanya jawab dapat muncul di lebih dari satu kategori.
 
 **Kategori:** [Asas dan Kebijakan](#asas-dan-kebijakan) · [Pelaku PBJ](#pelaku-pbj) · [Perencanaan](#perencanaan) · [Persiapan Pengadaan](#persiapan-pengadaan) · [Pemilihan Penyedia](#pemilihan-penyedia) · [E-purchasing dan Katalog](#e-purchasing-dan-katalog) · [Swakelola](#swakelola) · [Kontrak](#kontrak) · [Pelaksanaan dan Serah Terima](#pelaksanaan-dan-serah-terima) · [Pembayaran dan Jaminan](#pembayaran-dan-jaminan) · [Sanksi dan Pengawasan](#sanksi-dan-pengawasan) · [Usaha Kecil dan Produk Dalam Negeri](#usaha-kecil-dan-produk-dalam-negeri)
 
@@ -573,6 +573,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Apakah pengadaan tenaga kebersihan setahun yang direncanakan, dilaksanakan, dan diawasi pemerintah termasuk Swakelola Tipe I](./TJ-0614.md)
 - [Apakah rincian HPS rahasia juga bagi pihak internal, atau hanya bagi Penyedia](./TJ-0745.md)
 - [Apakah satu BUJK boleh memiliki SBU K1, K2, dan K3 sekaligus](./TJ-0679.md)
+- [Apakah SBU jasa konstruksi bersifat spesialis memiliki kualifikasi kecil, menengah, dan besar](./TJ-1028.md)
 - [Apakah spesifikasi teknis sama dengan kerangka acuan kerja (KAK)](./TJ-0986.md)
 - [Apakah subkualifikasi K1, K2, K3 berlaku untuk SBU dari Kementerian ESDM (instalasi listrik, KBLI 43211)](./TJ-0730.md)
 - [Apakah sudah ada Model Dokumen Pemilihan sesuai Peraturan LKPP 3/2026](./TJ-0950.md)
@@ -712,6 +713,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Setelah pengumuman, pemenang dan HPS tidak memakai analisa AHSP (item LS dan "dihitung"): apa jalurnya](./TJ-0556.md)
 - [SKP penyedia ternyata terlampaui padahal Kontrak sudah ditandatangani: apakah Kontrak batal dan masuk daftar hitam](./TJ-0553.md)
 - [Spesifikasi ambulans diesel 4x4 tidak sejalan dengan pagu: langkah reviu spesifikasi PPK](./TJ-0680.md)
+- [Spesifikasi teknis pekerjaan konstruksi menyebut hanya satu merek semen, satu merek besi, atau satu pabrikan beton](./TJ-1027.md)
 - [Sudah ada konsultan pengawas: perlukah tim teknis dari dinas dalam pengawasan pekerjaan konstruksi](./TJ-0905.md)
 - [Sumber referensi harga dan HPS di luar Katalog](./TJ-0048.md)
 - [Survei harga barang secara online sebagai dasar HPS ketika harga online berbeda dengan harga offline](./TJ-0461.md)
@@ -760,6 +762,7 @@ Jawaban atas pertanyaan pelaksanaan pengadaan, dengan dasar hukum dan batas jawa
 - [Apakah PPK boleh melaksanakan pengadaan langsung barang](./TJ-0322.md)
 - [Apakah PPK wajib mereviu kinerja calon pemenang](./TJ-0129.md)
 - [Apakah satu BUJK boleh memiliki SBU K1, K2, dan K3 sekaligus](./TJ-0679.md)
+- [Apakah SBU jasa konstruksi bersifat spesialis memiliki kualifikasi kecil, menengah, dan besar](./TJ-1028.md)
 - [Apakah subkualifikasi K1, K2, K3 berlaku untuk SBU dari Kementerian ESDM (instalasi listrik, KBLI 43211)](./TJ-0730.md)
 - [Apakah Surat Perintah Tugas cukup sebagai dasar Pokja Pemilihan tanpa SK penetapan Pokja](./TJ-0008.md)
 - [Apakah syarat kinerja (mis. minimal 'cukup' pada PL, minimal 'baik' pada tender) sudah berlaku?](./TJ-0413.md)

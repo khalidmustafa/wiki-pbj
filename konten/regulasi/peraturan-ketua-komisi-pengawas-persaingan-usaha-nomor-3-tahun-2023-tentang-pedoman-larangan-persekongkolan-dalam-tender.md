@@ -23,6 +23,7 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 ## Kutipan pasal
 
 - [Lampiran Bab II dan Bab III huruf A](../kutipan/KUT-3033.md)
+- [Lampiran Bab III huruf B angka 3 indikasi angka 1 huruf b dan indikasi angka 4](../kutipan/KUT-3582.md)
 - [Lampiran Bab III huruf B angka 7 dan angka 10](../kutipan/KUT-3030.md)
 - [Lampiran Bab III huruf E angka 1 dan angka 3](../kutipan/KUT-3031.md)
 - [Pasal 3 Pasal 5 dan Pasal 7](../kutipan/KUT-3029.md)

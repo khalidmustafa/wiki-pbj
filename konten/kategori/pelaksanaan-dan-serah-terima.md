@@ -13,6 +13,7 @@ title: 'Kategori: Pelaksanaan dan Serah Terima'
 - [Pekerjaan pada Akhir Tahun Anggaran](../artikel/pekerjaan-akhir-tahun-anggaran.md)
 - [Pemberian Kesempatan](../artikel/pemberian-kesempatan.md)
 - [Pengawasan Pekerjaan Konstruksi](../artikel/pengawasan-pekerjaan-konstruksi.md)
+- [Peralatan Utama](../artikel/peralatan-utama.md)
 - [Serah Terima Hasil Pekerjaan](../artikel/serah-terima-hasil-pekerjaan.md)
 - [Sistem Manajemen Keselamatan Konstruksi](../artikel/sistem-manajemen-keselamatan-konstruksi.md)
 - [Surat Perintah Mulai Kerja dan Rapat Persiapan Pelaksanaan Kontrak](../artikel/surat-perintah-mulai-kerja-dan-rapat-persiapan-pelaksanaan-kontrak.md)

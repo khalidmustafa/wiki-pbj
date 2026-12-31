@@ -180,6 +180,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Harga Perkiraan Sendiri](../artikel/harga-perkiraan-sendiri.md)
 - [Jaminan Pengadaan Barang/Jasa](../artikel/jaminan-pengadaan-barang-jasa.md)
 - [Kerugian Negara/Daerah dalam Pengadaan Barang/Jasa](../artikel/kerugian-negara-daerah-dalam-pengadaan.md)
+- [Peralatan Utama](../artikel/peralatan-utama.md)
 - [Personel Manajerial dan Tenaga Ahli](../artikel/personel-manajerial-dan-tenaga-ahli.md)
 - [Sanggah dan Sanggah Banding](../artikel/sanggah-dan-sanggah-banding.md)
 

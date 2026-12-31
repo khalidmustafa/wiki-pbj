@@ -60,6 +60,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Dasar aturan bahwa ketentuan denda keterlambatan tidak dapat diubah melalui adendum setelah Kontrak ditandatangani](../tanya-jawab/TJ-0280.md)
 - [Mengapa adendum uang muka, termin, dan denda dilarang Peraturan LKPP, dan mana lebih tinggi dibanding asas kontrak sebagai kesepakatan para pihak](../tanya-jawab/TJ-0577.md)
 - [Menilai dugaan tender dikondisikan untuk vendor yang sering menang](../tanya-jawab/TJ-0080.md)
+- [Spesifikasi teknis pekerjaan konstruksi menyebut hanya satu merek semen, satu merek besi, atau satu pabrikan beton](../tanya-jawab/TJ-1027.md)
 - [Wajarkah evaluasi mini kompetisi 37 hari, dan bolehkah pekerjaan dikerjakan sebelum Kontrak (surat pesanan) ditandatangani](../tanya-jawab/TJ-0524.md)
 
 > Ringkasan perubahan di halaman ini adalah alat bantu baca, bukan bunyi norma. Sumber hukum adalah naskah resmi di JDIH.

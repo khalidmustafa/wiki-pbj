@@ -6,6 +6,7 @@ title: 'Kategori: Persiapan Pengadaan'
 
 - [Harga Perkiraan Sendiri](../artikel/harga-perkiraan-sendiri.md)
 - [Pengadaan Berkelanjutan](../artikel/pengadaan-berkelanjutan.md)
+- [Peralatan Utama](../artikel/peralatan-utama.md)
 - [Reviu Dokumen Persiapan Pengadaan](../artikel/reviu-dokumen-persiapan-pengadaan.md)
 - [Sistem Manajemen Keselamatan Konstruksi](../artikel/sistem-manajemen-keselamatan-konstruksi.md)
 - [Spesifikasi Teknis dan Kerangka Acuan Kerja](../artikel/spesifikasi-teknis-dan-kerangka-acuan-kerja.md)
@@ -36,6 +37,7 @@ title: 'Kategori: Persiapan Pengadaan'
 - [Apakah pengadaan tenaga kebersihan setahun yang direncanakan, dilaksanakan, dan diawasi pemerintah termasuk Swakelola Tipe I](../tanya-jawab/TJ-0614.md)
 - [Apakah rincian HPS rahasia juga bagi pihak internal, atau hanya bagi Penyedia](../tanya-jawab/TJ-0745.md)
 - [Apakah satu BUJK boleh memiliki SBU K1, K2, dan K3 sekaligus](../tanya-jawab/TJ-0679.md)
+- [Apakah SBU jasa konstruksi bersifat spesialis memiliki kualifikasi kecil, menengah, dan besar](../tanya-jawab/TJ-1028.md)
 - [Apakah spesifikasi teknis sama dengan kerangka acuan kerja (KAK)](../tanya-jawab/TJ-0986.md)
 - [Apakah subkualifikasi K1, K2, K3 berlaku untuk SBU dari Kementerian ESDM (instalasi listrik, KBLI 43211)](../tanya-jawab/TJ-0730.md)
 - [Apakah sudah ada Model Dokumen Pemilihan sesuai Peraturan LKPP 3/2026](../tanya-jawab/TJ-0950.md)
@@ -175,6 +177,7 @@ title: 'Kategori: Persiapan Pengadaan'
 - [Setelah pengumuman, pemenang dan HPS tidak memakai analisa AHSP (item LS dan "dihitung"): apa jalurnya](../tanya-jawab/TJ-0556.md)
 - [SKP penyedia ternyata terlampaui padahal Kontrak sudah ditandatangani: apakah Kontrak batal dan masuk daftar hitam](../tanya-jawab/TJ-0553.md)
 - [Spesifikasi ambulans diesel 4x4 tidak sejalan dengan pagu: langkah reviu spesifikasi PPK](../tanya-jawab/TJ-0680.md)
+- [Spesifikasi teknis pekerjaan konstruksi menyebut hanya satu merek semen, satu merek besi, atau satu pabrikan beton](../tanya-jawab/TJ-1027.md)
 - [Sudah ada konsultan pengawas: perlukah tim teknis dari dinas dalam pengawasan pekerjaan konstruksi](../tanya-jawab/TJ-0905.md)
 - [Sumber referensi harga dan HPS di luar Katalog](../tanya-jawab/TJ-0048.md)
 - [Survei harga barang secara online sebagai dasar HPS ketika harga online berbeda dengan harga offline](../tanya-jawab/TJ-0461.md)

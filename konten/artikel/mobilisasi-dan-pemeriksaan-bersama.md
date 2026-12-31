@@ -93,7 +93,7 @@ Pemeriksaan bersama juga disebut di dua keadaan lain:
 
 - [Surat Perintah Mulai Kerja dan Rapat Persiapan Pelaksanaan Kontrak](../artikel/surat-perintah-mulai-kerja-dan-rapat-persiapan-pelaksanaan-kontrak.md)
 - [BPJS Ketenagakerjaan dalam Kontrak Pengadaan](../artikel/bpjs-ketenagakerjaan-dalam-kontrak-pengadaan.md)
-- Peralatan Utama
+- [Peralatan Utama](../artikel/peralatan-utama.md)
 - [Perubahan Kontrak](../artikel/perubahan-kontrak.md)
 - [Personel Manajerial dan Tenaga Ahli](../artikel/personel-manajerial-dan-tenaga-ahli.md)
 

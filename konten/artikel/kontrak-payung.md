@@ -3,8 +3,8 @@ title: Kontrak Payung
 id: ART-0098
 kategori:
 - Kontrak
-tanggal_acuan: '2026-12-09'
-tanggal_reviu: '2026-12-09'
+tanggal_acuan: '2026-12-31'
+tanggal_reviu: '2026-12-31'
 ---
 
 > [!infobox] Kontrak Payung
@@ -25,7 +25,7 @@ tanggal_reviu: '2026-12-09'
 >
 > **Kategori:** [Kontrak](../kategori/kontrak.md)
 >
-> **Status ketentuan per:** 2026-12-09
+> **Status ketentuan per:** 2026-12-31
 
 **Kontrak payung** adalah salah satu jenis Kontrak Pengadaan Barang/Jasa yang dapat berupa Kontrak harga satuan dalam periode waktu tertentu, untuk barang/jasa yang dibutuhkan oleh beberapa PPK, dibutuhkan secara berulang, dan/atau belum dapat ditentukan volume atau waktu pengirimannya pada saat Kontrak ditandatangani.[^2] Kontrak payung dapat digunakan pada Pengadaan Barang/Jasa Lainnya, Pekerjaan Konstruksi, dan Jasa Konsultansi.[^1]
 
@@ -44,6 +44,7 @@ Karena dapat berupa Kontrak harga satuan, ciri Kontrak harga satuan relevan: vol
 - Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 ([lihat peraturan](../regulasi/perpres-46-2025.md)): Pasal 20B ayat (2) dan Pasal 27 ayat (1), (2), (3), (6), dan (8).
 - Peraturan Lembaga LKPP Nomor 3 Tahun 2026 ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Lampiran I angka 2.3.3.1 huruf d.
 - Surat Edaran Kepala LKPP Nomor 6 Tahun 2026 ([lihat peraturan](../regulasi/surat-edaran-6-2026.md)): angka 5 huruf a butir 3).
+- Surat Edaran Kepala LKPP Nomor 7 Tahun 2026 ([lihat peraturan](../regulasi/surat-edaran-7-2026.md)): angka 5 huruf c.
 
 ## Ketentuan pokok
 
@@ -82,6 +83,8 @@ Pada Pekerjaan Konstruksi, penyediaan sumber daya oleh pemilik pekerjaan (*suppl
 
 SE Kepala LKPP 6/2026 meminta optimalisasi penggunaan Kontrak payung untuk pengadaan yang dibutuhkan beberapa PPK, dibutuhkan secara berulang, dan/atau belum dapat ditentukan volume atau waktu pengiriman/pelaksanaannya pada saat Kontrak ditandatangani, bersama langkah lain seperti konsolidasi dan permintaan berulang (*repeat order*).[^7]
 
+Untuk komoditas yang sedang dikonsolidasikan LKPP, SE Kepala LKPP 7/2026 membedakan dua keadaan. Kontrak payung yang sudah ditandatangani sebelum Surat Edaran itu terbit dilanjutkan sampai jangka waktunya selesai, dan nilainya dapat disesuaikan melalui adendum bila lebih mahal daripada nilai kontrak hasil konsolidasi. Kontrak payung yang belum ditandatangani hanya diproses bila kebutuhannya mendesak; bila tidak, prosesnya ditunda sampai konsolidasi selesai.[^8] Daftar komoditas dan targetnya diuraikan dalam artikel [Pemaketan dan Konsolidasi Pengadaan Barang/Jasa](../artikel/pemaketan-dan-konsolidasi-pengadaan-barang-jasa.md).
+
 ## Permasalahan dalam praktik
 
 - **Volume dan suku cadang belum diketahui.** Pemilihan Kontrak harga satuan atau Kontrak payung untuk perawatan kendaraan dinas dibahas dalam [TJ-0350](../tanya-jawab/TJ-0350.md).
@@ -111,5 +114,6 @@ SE Kepala LKPP 6/2026 meminta optimalisasi penggunaan Kontrak payung untuk penga
 [^5]: Peraturan Lembaga LKPP Nomor 3 Tahun 2026, Lampiran I angka 2.3.3.1 huruf d, paragraf konsolidasi dan jangka waktu ([Peraturan LKPP 3/2026, Lampiran I angka 2.3.3.1 huruf d paragraf konsolidasi](../kutipan/KUT-2227.md)).
 [^6]: Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025, Pasal 20A dan Pasal 20B ([Perpres 16/2018 sebagaimana telah diubah terakhir dengan Perpres 46/2025, Pasal 20A 20B](../kutipan/KUT-1265.md)).
 [^7]: Surat Edaran Kepala LKPP Nomor 6 Tahun 2026, angka 5 huruf a butir 3) dan 5) sampai dengan 6) ([Surat Edaran 6/2026, Angka 5 huruf a](../kutipan/KUT-2472.md)).
+[^8]: Surat Edaran Kepala LKPP Nomor 7 Tahun 2026, angka 5 huruf c ([Surat Edaran 7/2026, Angka 5 huruf a c](../kutipan/KUT-3591.md)).
 
-> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-09. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.
+> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-31. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.

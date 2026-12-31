@@ -3,8 +3,8 @@ title: Pemaketan dan Konsolidasi Pengadaan Barang/Jasa
 id: ART-0070
 kategori:
 - Perencanaan
-tanggal_acuan: '2026-11-26'
-tanggal_reviu: '2026-12-26'
+tanggal_acuan: '2026-12-31'
+tanggal_reviu: '2026-12-31'
 ---
 
 > [!infobox] Pemaketan dan Konsolidasi Pengadaan Barang/Jasa
@@ -27,7 +27,7 @@ tanggal_reviu: '2026-12-26'
 >
 > **Kategori:** [Perencanaan](../kategori/perencanaan.md)
 >
-> **Status ketentuan per:** 2026-11-26
+> **Status ketentuan per:** 2026-12-31
 
 **Pemaketan Pengadaan Barang/Jasa** adalah bagian dari perencanaan pengadaan melalui Penyedia, bersama penyusunan spesifikasi teknis/KAK, perkiraan biaya/RAB, Konsolidasi Pengadaan Barang/Jasa, dan biaya pendukung.[^1] Peraturan Presiden Nomor 16 Tahun 2018 sebagaimana telah diubah terakhir dengan Peraturan Presiden Nomor 46 Tahun 2025 menetapkan orientasi pemaketan dan empat larangan dalam pemaketan, antara lain larangan memecah pengadaan untuk menghindari Tender/Seleksi.[^2]
 
@@ -44,6 +44,7 @@ Peraturan LKPP Nomor 11 Tahun 2021 tentang Pedoman Perencanaan Pengadaan Barang/
 - Peraturan LKPP Nomor 3 Tahun 2026 tentang Pedoman Persiapan dan Pelaksanaan Pengadaan Barang/Jasa Pemerintah melalui Penyedia ([lihat peraturan](../regulasi/peraturan-lkpp-3-2026.md)): Lampiran I angka 2.3.3.1 huruf d.
 - Peraturan LKPP Nomor 2 Tahun 2026 tentang Katalog Elektronik ([lihat peraturan](../regulasi/peraturan-lkpp-2-2026.md)): Pasal 10 ayat (2).
 - Keputusan Kepala LKPP Nomor 121 Tahun 2023 tentang Pelaksanaan Konsolidasi Pengadaan Barang/Jasa Pemerintah untuk Katalog Elektronik ([lihat peraturan](../regulasi/keputusan-kepala-lkpp-121-2023.md)): diktum KESEPULUH.
+- Surat Edaran Kepala LKPP Nomor 7 Tahun 2026 tentang Optimalisasi Pengadaan Barang/Jasa Pemerintah Tahun Anggaran 2027 melalui Konsolidasi Pengadaan Barang/Jasa atau Mekanisme Pengadaan Lainnya ([lihat peraturan](../regulasi/surat-edaran-7-2026.md)): angka 5 dan Lampiran I sampai dengan Lampiran III.
 
 ## Ketentuan pokok
 
@@ -83,6 +84,18 @@ Konsolidasi Pengadaan Barang/Jasa dilakukan pada tahap perencanaan pengadaan, pe
 Peraturan LKPP Nomor 11 Tahun 2021 menyatakan bahwa untuk mengoptimalisasi pelaksanaan pengadaan dan mengurangi biaya pengadaan, dalam penyusunan Perencanaan Pengadaan PA dan/atau PPK dapat menggabungkan pelaksanaan pengadaan untuk beberapa paket pengadaan yang sejenis dalam 1 (satu) kali pelaksanaan pengadaan. Dalam pemaketan perlu dipertimbangkan efisiensi penggunaan sumber daya (waktu, tenaga kerja), keberpihakan kepada produk dalam negeri dan penyedia dalam negeri, dan sisi komersial.[^7]
 
 Kepala LKPP melaksanakan Konsolidasi Pengadaan Barang/Jasa secara nasional dan dapat menyerahkan tugas dan kewenangan kepada menteri/kepala lembaga.[^8]
+
+### Konsolidasi oleh LKPP untuk tahun anggaran 2027
+
+Surat Edaran Kepala LKPP Nomor 7 Tahun 2026 memuat daftar 44 komoditas yang sedang diproses LKPP melalui konsolidasi atau mekanisme pengadaan lainnya, antara lain komputer, laptop, kendaraan, meubelair, alat tulis kantor, obat, peralatan medis, dan jasa pemeliharaan.[^12] Kementerian/Lembaga/Pemerintah Daerah diminta memeriksa apakah kebutuhannya termasuk dalam daftar itu. Langkah berikutnya bergantung pada status Kontrak dan urgensi kebutuhan:[^13]
+
+| Keadaan | Langkah |
+| --- | --- |
+| Kontrak, termasuk Kontrak payung, sudah ditandatangani sebelum Surat Edaran terbit | Kontrak dilanjutkan sampai jangka waktunya selesai. Bila nilainya lebih mahal daripada nilai kontrak hasil konsolidasi, nilainya dapat disesuaikan melalui adendum |
+| Kontrak belum ditandatangani dan kebutuhannya mendesak | Pengadaan dilaksanakan hanya untuk memenuhi kebutuhan sampai konsolidasi selesai, melalui penunjukan langsung dengan *repeat order*, penunjukan langsung, pengadaan langsung, atau metode pemilihan lainnya |
+| Kontrak belum ditandatangani dan kebutuhannya tidak mendesak | Proses pengadaan ditunda sampai konsolidasi selesai |
+
+Kebutuhan mendesak dibuktikan dengan justifikasi tertulis yang disusun PPK dan disetujui PA/KPA. Hasil konsolidasi diumumkan secara tertulis oleh LKPP kepada Kementerian/Lembaga/Pemerintah Daerah.[^14] Target penyelesaiannya adalah periode Januari sampai Maret 2027 untuk 14 komoditas dan periode Januari sampai Juni 2027 untuk 30 komoditas lainnya.[^15]
 
 ### Konsolidasi dan Kontrak payung
 
@@ -128,5 +141,9 @@ Paket di DPA yang mencakup dua jenis barang dan kemungkinan memecahnya menjadi d
 [^9]: Peraturan LKPP Nomor 3 Tahun 2026, Lampiran I angka 2.3.3.1 huruf d ([Peraturan LKPP 3/2026, Lampiran I angka 2.3.3.1 huruf d paragraf konsolidasi](../kutipan/KUT-2227.md)).
 [^10]: Peraturan LKPP Nomor 2 Tahun 2026, Pasal 10 ayat (2) ([Peraturan LKPP 2/2026, Pasal 10 Pasal 11 ayat 1 3 4 5](../kutipan/KUT-1281.md)).
 [^11]: Keputusan Kepala LKPP Nomor 121 Tahun 2023, diktum KESEPULUH ([Keputusan Kepala LKPP 121/2023, diktum KESEPULUH huruf a b](../kutipan/KUT-3174.md)).
+[^12]: Surat Edaran Kepala LKPP Nomor 7 Tahun 2026, Lampiran I ([Surat Edaran 7/2026, Lampiran I](../kutipan/KUT-3593.md)).
+[^13]: Surat Edaran Kepala LKPP Nomor 7 Tahun 2026, angka 5 huruf b dan huruf c ([Surat Edaran 7/2026, Angka 5 huruf a c](../kutipan/KUT-3591.md)).
+[^14]: Surat Edaran Kepala LKPP Nomor 7 Tahun 2026, angka 5 huruf d dan huruf f ([Surat Edaran 7/2026, Angka 5 huruf d f](../kutipan/KUT-3592.md)).
+[^15]: Surat Edaran Kepala LKPP Nomor 7 Tahun 2026, Lampiran II dan Lampiran III ([Surat Edaran 7/2026, Lampiran II](../kutipan/KUT-3594.md), [Surat Edaran 7/2026, Lampiran III](../kutipan/KUT-3595.md)).
 
-> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-11-26. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.
+> Artikel ini disusun berdasarkan regulasi yang berlaku per 2026-12-31. Bukan sumber hukum; sumber hukum adalah naskah resmi di JDIH.
