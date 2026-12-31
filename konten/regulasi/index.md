@@ -4,7 +4,7 @@ title: Regulasi
 
 Daftar peraturan dalam wiki ini, dikelompokkan menurut jenis dan hierarki peraturan perundang-undangan (Undang-Undang Nomor 12 Tahun 2011 Pasal 7 dan Pasal 8), lalu keputusan dan surat edaran. Dalam tiap kelompok, peraturan terbaru di atas. Setiap halaman peraturan memuat status hukum dan riwayat perubahannya.
 
-Jumlah peraturan: 893. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
+Jumlah peraturan: 895. Belum menemukan peraturan yang Anda cari? [Usulkan penambahan](../usulkan-perbaikan.md).
 
 
 ## Undang-Undang (76)
@@ -708,7 +708,7 @@ Jumlah peraturan: 893. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Keputusan Deputi Bidang Pengembangan Strategi dan Kebijakan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2015 tentang Standar Dokumen Pengadaan Secara Elektronik](./keputusan-deputi-lkpp-2-2015.md) _(Belum dapat dipastikan)_
 - [Keputusan Deputi Bidang Pengembangan Strategi dan Kebijakan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2015 tentang Standar Dokumen Pengadaan Secara Elektronik](./keputusan-deputi-lkpp-1-2015.md) _(Dicabut)_
 
-## Surat Edaran (177)
+## Surat Edaran (178)
 
 - [Surat Direktur Pasar Digital Pengadaan LKPP Nomor 33643/D.2.3/11/2026 tanggal 30 November 2026 hal Pemberitahuan Batas Waktu Penggunaan Metode Pembayaran pada Katalog Elektronik dalam rangka Menghadapi Akhir Tahun Anggaran 2026](./surat-edaran-33643-d-2-3-11-2026.md) _(Berlaku)_
 - [Surat Direktur Sistem Pengadaan Digital LKPP Nomor 31910/D.2.2/11/2026 tanggal 13 November 2026 hal Implementasi SPSE versi 5 Tahap II](./surat-edaran-31910-d-2-2-11-2026.md) _(Berlaku)_
@@ -733,6 +733,7 @@ Jumlah peraturan: 893. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Panduan Pengguna Transisi pada SPSE v4.5 dan SPSE v5 (LKPP, 30 Oktober 2026, Pembaruan ke-1 25 November 2026)](./panduan-pengguna-transisi-pada-spse-v4-5-dan-spse-v5-lkpp-30-oktober-2026-pembaruan-ke-1-25-november-2026.md) _(Berlaku)_
 - [Pembatasan Penggunaan Fitur bagi Penyedia yang Telat Membayar PNBP (Pusat Bantuan INAPROC, Desember 2026)](./pembatasan-penggunaan-fitur-bagi-penyedia-yang-telat-membayar-pnbp-pusat-bantuan-inaproc-desember-2026.md) _(Berlaku)_
 - [Pembayaran di Luar Sistem SIPD RI (Pusat Bantuan INAPROC, 27 November 2026)](./pembayaran-di-luar-sistem-sipd-ri-pusat-bantuan-inaproc-27-november-2026.md) _(Berlaku)_
+- [Penarikan PNBP di SPSE v5 menggunakan TA RUP ≥ 2027 (Pusat Bantuan INAPROC, 29 Desember 2026)](./penarikan-pnbp-di-spse-v5-menggunakan-ta-rup-2027-pusat-bantuan-inaproc-29-desember-2026.md) _(Belum dapat dipastikan)_
 - [Pengumuman Penutupan Akses Pembuatan Paket TA 2027 dan Pendaftaran Akun di SPSE v4.5 (Pusat Bantuan INAPROC, 23 Desember 2026)](./pengumuman-penutupan-akses-pembuatan-paket-ta-2027-dan-pendaftaran-akun-di-spse-v4-5-pusat-bantuan-inaproc-23-desember-2026.md) _(Berlaku)_
 - [Penolakan/Pembatalan Pesanan dari Mini Kompetisi (Pusat Bantuan INAPROC, Desember 2026)](./penolakan-pembatalan-pesanan-dari-mini-kompetisi-pusat-bantuan-inaproc-desember-2026.md) _(Berlaku)_
 - [Syarat dan Ketentuan Katalog Elektronik Versi 6, Versi 1.6 (Pusat Bantuan INAPROC, 2 Desember 2026)](./syarat-dan-ketentuan-katalog-elektronik-versi-6-versi-1-6-pusat-bantuan-inaproc-2-desember-2026.md) _(Berlaku)_
@@ -888,7 +889,7 @@ Jumlah peraturan: 893. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 2 Tahun 2015 tentang Perpanjangan Sertifikat Keahlian Pengadaan Barang/Jasa Pemerintah](./surat-edaran-2-2015.md) _(Belum dapat dipastikan)_
 - [Surat Edaran Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah Nomor 1 Tahun 2015 tentang Pengumuman Pengadaan Barang/Jasa di Surat Kabar](./surat-edaran-1-2015.md) _(Dicabut)_
 
-## Lainnya (39)
+## Lainnya (40)
 
 - [Instruksi Presiden Nomor 13 Tahun 2026 tentang Percepatan Pembangunan dan Operasionalisasi Budi Daya Ikan Tematik](./instruksi-presiden-nomor-13-tahun-2026-tentang-percepatan-pembangunan-dan-operasionalisasi-budi-daya-ikan-tematik.md) _(Berlaku)_
 - [Peraturan Menteri Ketenagakerjaan Nomor 7 Tahun 2026 tentang Pekerjaan Alih Daya](./peraturan-menteri-ketenagakerjaan-nomor-7-tahun-2026-tentang-pekerjaan-alih-daya.md) _(Berlaku)_
@@ -908,6 +909,7 @@ Jumlah peraturan: 893. Belum menemukan peraturan yang Anda cari? [Usulkan penamb
 - [Instruksi Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 01/IN/M/2024 tentang Mekanisme Kaji Cepat dan Reviu atas Rencana Penggunaan Metode Pemilihan Penunjukan Langsung Jasa Konstruksi di Kementerian Pekerjaan Umum dan Perumahan Rakyat](./instruksi-menteri-pekerjaan-umum-dan-perumahan-rakyat-nomor-01-in-m-2024-tentang-mekanisme-kaji-cepat-dan-reviu-atas.md) _(Belum dapat dipastikan)_
 - [Keputusan Kepala SKK Migas Nomor KEP-0120/SKKIA0000/2024/S9 tentang Perubahan Ketentuan Pedoman Tata Kerja Pengelolaan Rantai Suplai Buku Kedua tentang Pedoman Pelaksanaan Pengadaan Barang/Jasa Revisi 05 Nomor PTK-007/SKKIA0000/2023/S9](./keputusan-kepala-skk-migas-nomor-kep-0120-skkia0000-2024-s9-tentang-perubahan-ketentuan-pedoman-tata-kerja-pengelolaan.md) _(Berlaku)_
 - [Surat Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor BK 10-Mn/75 hal Pengenaan Sanksi Administratif Terhadap Lembaga Sertifikasi Badan Usaha (LSBU) dan Sertifikat Badan Usaha (SBU) Jasa Konstruksi KBLI 2020 yang Tidak Memenuhi Persyaratan Perizinan Berusaha](./surat-menteri-pekerjaan-umum-dan-perumahan-rakyat-nomor-bk-10-mn-75-hal-pengenaan-sanksi-administratif-terhadap-lembaga.md) _(Berlaku)_
+- [Peraturan Otoritas Jasa Keuangan Nomor 23 Tahun 2023 tentang Perizinan Usaha dan Kelembagaan Perusahaan Asuransi, Perusahaan Asuransi Syariah, Perusahaan Reasuransi, dan Perusahaan Reasuransi Syariah](./peraturan-otoritas-jasa-keuangan-nomor-23-tahun-2023-tentang-perizinan-usaha-dan-kelembagaan-perusahaan-asuransi-perusahaan-asuransi-syariah-perusahaan-reasuransi-dan-perusahaan-reasuransi-syariah.md) _(Berlaku)_
 - [Peraturan Otoritas Jasa Keuangan Nomor 20 Tahun 2023 tentang Produk Asuransi yang Dikaitkan dengan Kredit atau Pembiayaan Syariah dan Produk Suretyship atau Suretyship Syariah](./peraturan-otoritas-jasa-keuangan-nomor-20-tahun-2023-tentang-produk-asuransi-yang-dikaitkan-dengan-kredit-atau-pembiayaan-syariah-dan-produk-suretyship-atau-suretyship-syariah.md) _(Berlaku)_
 - [Peraturan Otoritas Jasa Keuangan Nomor 17 Tahun 2023 tentang Penerapan Tata Kelola bagi Bank Umum](./peraturan-otoritas-jasa-keuangan-nomor-17-tahun-2023-tentang-penerapan-tata-kelola-bagi-bank-umum.md) _(Berlaku)_
 - [Peraturan Ketua Komisi Pengawas Persaingan Usaha Nomor 3 Tahun 2023 tentang Pedoman Larangan Persekongkolan dalam Tender](./peraturan-ketua-komisi-pengawas-persaingan-usaha-nomor-3-tahun-2023-tentang-pedoman-larangan-persekongkolan-dalam-tender.md) _(Berlaku)_
