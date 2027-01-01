@@ -6,7 +6,7 @@ title: Kategori
 - [Pelaku PBJ](./pelaku-pbj.md) (19 artikel, 253 tanya jawab)
 - [Perencanaan](./perencanaan.md) (4 artikel, 153 tanya jawab)
 - [Persiapan Pengadaan](./persiapan-pengadaan.md) (6 artikel, 177 tanya jawab)
-- [Pemilihan Penyedia](./pemilihan-penyedia.md) (36 artikel, 334 tanya jawab)
+- [Pemilihan Penyedia](./pemilihan-penyedia.md) (37 artikel, 334 tanya jawab)
 - [E-purchasing dan Katalog](./e-purchasing-dan-katalog.md) (6 artikel, 188 tanya jawab)
 - [Swakelola](./swakelola.md) (2 artikel, 56 tanya jawab)
 - [Kontrak](./kontrak.md) (22 artikel, 209 tanya jawab)

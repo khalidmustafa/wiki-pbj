@@ -38,6 +38,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 
 ## Artikel terkait
 
+- [Evaluasi Teknis Jasa Konsultansi](../artikel/evaluasi-teknis-jasa-konsultansi.md)
 - [Seleksi](../artikel/seleksi.md)
 
 > Ringkasan perubahan di halaman ini adalah alat bantu baca, bukan bunyi norma. Sumber hukum adalah naskah resmi di JDIH.
