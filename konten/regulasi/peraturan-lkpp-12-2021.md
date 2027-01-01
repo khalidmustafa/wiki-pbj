@@ -45,6 +45,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 - [Lampiran II angka 2.3.2.5 sifat jaminan huruf a angka 1 2 5 huruf b angka 1](../kutipan/KUT-0584.md)
 - [Lampiran II angka 3.4.1 huruf e angka 4](../kutipan/KUT-2738.md)
 - [Lampiran II angka 7.3.3 paragraf pihak berwenang menandatangani](../kutipan/KUT-0250.md)
+- [Lampiran II angka 7.4 paragraf peristiwa kompensasi](../kutipan/KUT-3581.md)
 - [Lampiran II angka 7.5](../kutipan/KUT-2505.md)
 - [Lampiran II angka 7.10](../kutipan/KUT-0675.md)
 - [Lampiran II angka 7.11 paragraf SCM SP](../kutipan/KUT-0361.md)

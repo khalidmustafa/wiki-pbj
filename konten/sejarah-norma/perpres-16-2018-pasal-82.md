@@ -110,11 +110,12 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 12 tautan</summary>
+<summary>Tampilkan 13 tautan</summary>
 
 - [Adakah ketentuan ganti rugi bila PPK terlambat membayar Penyedia](../tanya-jawab/TJ-0030.md)
 - [Adakah sanksi bila pemerintah daerah menunda pembayaran kepada Penyedia, padahal Penyedia yang terlambat pasti didenda](../tanya-jawab/TJ-0253.md)
 - [Anomali fitur e-Audit Katalog Elektronik (perubahan harga, transaksi berulang, produk baru tayang, kecepatan persetujuan, kesamaan alamat IP): ketentuan apa yang diuji APIP](../tanya-jawab/TJ-0922.md)
+- [Basis data penyedia lokal oleh UKPBJ, akibat bila afirmasi pelaku usaha lokal tidak ditetapkan, bentuk penetapannya, dan penerapannya pada PJLP](../tanya-jawab/TJ-1030.md)
 - [Lanjutan TJ-0908 dan TJ-0911: dampak hukum bagi PPK yang menandatangani Kontrak tanpa memastikan SBU Penyedia masih berlaku](../tanya-jawab/TJ-0914.md)
 - [PPK bersaudara kandung dengan direktur Penyedia jasa konsultansi perencanaan (pengadaan langsung TA 2022) tidak melapor: keabsahan SPK, pelanggaran dan tindak lanjut administratif, serta batas tanggung jawab Pejabat Pengadaan dan PPK](../tanya-jawab/TJ-0972.md)
 - [PPK lupa menginput e-kontrak: apa konsekuensinya, dan apakah Kontrak menjadi tidak sah](../tanya-jawab/TJ-0970.md)

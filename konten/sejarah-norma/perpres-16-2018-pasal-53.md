@@ -59,13 +59,20 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 
 ## Tanya jawab terkait
 
+<details>
+<summary>Tampilkan 10 tautan</summary>
+
+- [BAST 30–31 Desember, sedangkan jaminan pemeliharaan (bank garansi) baru dapat terbit tahun berikutnya karena layanan bank tutup](../tanya-jawab/TJ-1037.md)
 - [Belanja bandwidth dengan Kontrak berakhir 31 Desember sementara SPJ harus selesai 23 Desember: BAST 100% dengan surat pernyataan kesanggupan, atau bayar di awal bulan](../tanya-jawab/TJ-0907.md)
 - [Besaran dan syarat uang muka, termasuk pengadaan barang melalui e-purchasing](../tanya-jawab/TJ-0312.md)
 - [Jalan rigid beton 2025: pekerjaan tidak dikerjakan di ruas yang tayang (276 m), penyedia mengklaim ruas lain usulan kades (451 m) sebagai pekerjaan Kontrak tanpa adendum](../tanya-jawab/TJ-0536.md)
+- [Kontrak konstruksi diputus: laporan mingguan terakhir yang ditandatangani pengawas dan PPK mencatat 72%, tetapi yang dibayar hanya 51%](../tanya-jawab/TJ-1029.md)
 - [Pekerjaan sudah dibayar 100% tetapi belum selesai atau tidak sesuai RAB: wanprestasi atau tindak pidana korupsi](../tanya-jawab/TJ-0308.md)
 - [Pekerjaan tertinggal 18%: dibayar 100% dengan garansi bank?](../tanya-jawab/TJ-0199.md)
 - [Pengadaan barang selesai 100% sebelum batas waktu Kontrak: serah terima dan pembayaran](../tanya-jawab/TJ-0823.md)
 - [Retensi 5% dicairkan tanpa jaminan pemeliharaan, pemeliharaan tidak dilaksanakan, dan FHO belum dilakukan](../tanya-jawab/TJ-0227.md)
 - [Tekanan penyerapan anggaran tanpa progres riil](../tanya-jawab/TJ-0155.md)
+
+</details>
 
 > Ringkasan perubahan di halaman ini adalah alat bantu baca, bukan bunyi norma. Sumber hukum adalah naskah resmi di JDIH.

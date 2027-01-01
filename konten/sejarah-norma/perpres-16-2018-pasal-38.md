@@ -253,7 +253,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 46 tautan</summary>
+<summary>Tampilkan 47 tautan</summary>
 
 - [Afirmasi pelaku usaha lokal pada mini kompetisi barang (paket sembako HPS Rp208 juta)](../tanya-jawab/TJ-0783.md)
 - [Apakah Perpres PBJ dan proses tender berlaku di lingkungan TNI](../tanya-jawab/TJ-0755.md)
@@ -271,6 +271,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [E-purchasing jasa konsultansi dan jasa lainnya melalui negosiasi dan mini kompetisi dari sisi penyedia, serta kurasi produk katalog](../tanya-jawab/TJ-0353.md)
 - [E-purchasing pekerjaan konstruksi: pemilihan Penyedia Desember 2026, surat pesanan Januari 2027 (semacam tender dini)](../tanya-jawab/TJ-0764.md)
 - [Hanya satu pelaku usaha yang mampu karena hak paten, hak cipta/lisensi, atau kekhususan teknis: bagaimana meyakinkan bahwa pengadaan tidak diarahkan ke satu penyedia](../tanya-jawab/TJ-0654.md)
+- [Internet satelit dengan Kontrak payung yang belum ditandatangani setelah SE Kepala LKPP 7/2026: mini kompetisi, repeat order, atau pengadaan langsung](../tanya-jawab/TJ-1038.md)
 - [Konsumsi rapat (snack) dengan menyebut merek tertentu](../tanya-jawab/TJ-0872.md)
 - [Maksud dan kriteria praktik bisnis yang sudah mapan dalam pengadaan dikecualikan: apakah benih padi dan pupuk NPK termasuk](../tanya-jawab/TJ-0364.md)
 - [Mengontrak tenaga kebersihan perorangan tanpa badan usaha sebagai Penyedia jasa lainnya perorangan](../tanya-jawab/TJ-0455.md)

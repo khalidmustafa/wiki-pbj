@@ -113,7 +113,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 28 tautan</summary>
+<summary>Tampilkan 29 tautan</summary>
 
 - [Adendum volume Surat Pesanan setelah BAST](../tanya-jawab/TJ-0632.md)
 - [Anomali fitur e-Audit Katalog Elektronik (perubahan harga, transaksi berulang, produk baru tayang, kecepatan persetujuan, kesamaan alamat IP): ketentuan apa yang diuji APIP](../tanya-jawab/TJ-0922.md)
@@ -124,6 +124,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Bentuk kontrak pembelian barang dalam pelaksanaan swakelola](../tanya-jawab/TJ-0010.md)
 - [Bolehkah pembangunan gedung dan pengadaan mesin RMU siap pasang untuk masyarakat dilakukan oleh satu penyedia?](../tanya-jawab/TJ-0422.md)
 - [Bolehkah pengadaan laptop, PC, dan printer yang berbeda kode rekening belanja dijadikan satu Kontrak](../tanya-jawab/TJ-0327.md)
+- [Internet satelit dengan Kontrak payung yang belum ditandatangani setelah SE Kepala LKPP 7/2026: mini kompetisi, repeat order, atau pengadaan langsung](../tanya-jawab/TJ-1038.md)
 - [Jasa konsultansi perencanaan gedung kantor dan rumah dinas di satu satuan kerja: dikonsolidasikan satu paket atau dipecah, dan apakah metodenya tetap E-purchasing](../tanya-jawab/TJ-0852.md)
 - [Kapan beberapa aktivitas dalam satu sub kegiatan disatukan atau dipisah paketnya](../tanya-jawab/TJ-0237.md)
 - [Lanjutan TJ-0892: genset dan CCTV disatukan dalam satu paket dengan pekerjaan konstruksi gedung](../tanya-jawab/TJ-0910.md)

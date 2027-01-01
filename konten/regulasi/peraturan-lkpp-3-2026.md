@@ -432,6 +432,7 @@ Urutan mengikuti awal berlakunya setiap peraturan. Untuk perkara tertentu, perik
 - [Lampiran II angka 6.14 huruf b angka 10](../kutipan/KUT-0355.md)
 - [Lampiran II angka 6.15 pembuka dan huruf b angka 1 2](../kutipan/KUT-0306.md)
 - [Lampiran II angka 6.16 bukti dan contoh keadaan kahar](../kutipan/KUT-0420.md)
+- [Lampiran II angka 6.16 paragraf pelaksanaan Kontrak dilanjutkan](../kutipan/KUT-3580.md)
 - [Lampiran II angka 6.16 paragraf pemberitahuan dan penghentian](../kutipan/KUT-0464.md)
 - [Lampiran II angka 6.16 paragraf perubahan waktu melampaui tahun anggaran](../kutipan/KUT-0138.md)
 - [Lampiran II angka 6.16 pembuka dan 6.17.1](../kutipan/KUT-0307.md)

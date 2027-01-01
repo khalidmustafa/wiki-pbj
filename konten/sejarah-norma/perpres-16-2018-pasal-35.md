@@ -44,4 +44,8 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Serah Terima Hasil Pekerjaan](../artikel/serah-terima-hasil-pekerjaan.md)
 - [Uang Muka](../artikel/uang-muka.md)
 
+## Tanya jawab terkait
+
+- [BAST 30–31 Desember, sedangkan jaminan pemeliharaan (bank garansi) baru dapat terbit tahun berikutnya karena layanan bank tutup](../tanya-jawab/TJ-1037.md)
+
 > Ringkasan perubahan di halaman ini adalah alat bantu baca, bukan bunyi norma. Sumber hukum adalah naskah resmi di JDIH.

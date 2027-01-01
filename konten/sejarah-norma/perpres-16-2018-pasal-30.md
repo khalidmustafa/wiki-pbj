@@ -187,12 +187,13 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 19 tautan</summary>
+<summary>Tampilkan 20 tautan</summary>
 
 - [Apa itu HPS: pengertian, kerahasiaan, dan fungsinya](../tanya-jawab/TJ-0753.md)
 - [Apakah jaminan pelaksanaan wajib diterbitkan bank atau boleh dari perusahaan asuransi](../tanya-jawab/TJ-0025.md)
 - [Apakah pemeriksa eksternal seperti BPK berwenang menyatakan HPS terlalu tinggi atau terdapat mark up harga pada HPS](../tanya-jawab/TJ-0493.md)
 - [Apakah pengadaan jasa konsultansi harus memakai HPS](../tanya-jawab/TJ-0946.md)
+- [BAST 30–31 Desember, sedangkan jaminan pemeliharaan (bank garansi) baru dapat terbit tahun berikutnya karena layanan bank tutup](../tanya-jawab/TJ-1037.md)
 - [Barang impor dibeli melalui E-purchasing dengan harga beli riil sekitar 1/7 nilai Kontrak: apakah harga tayang katalog masih dapat kemahalan, adakah tolok ukur keuntungan wajar, dan apa yang perlu digali untuk membuktikan penyimpangan](../tanya-jawab/TJ-0915.md)
 - [Beras cadangan pangan dari Bulog lewat e-purchasing: arti harga tetap dan kewajiban jaminan pelaksanaan](../tanya-jawab/TJ-0960.md)
 - [Bolehkah jaminan uang muka diterbitkan lembaga penjaminan daerah atau asuransi yang berdomisili di daerah](../tanya-jawab/TJ-0294.md)

@@ -550,7 +550,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 65 tautan</summary>
+<summary>Tampilkan 66 tautan</summary>
 
 - [Adendum Kontrak berbasis diskon atas harga yang ditetapkan pemerintah setelah harga itu tidak ditetapkan lagi, dan penerapannya di BUMN/BUMD](../tanya-jawab/TJ-0318.md)
 - [Apakah PPK memerlukan surat tertulis dari PA/KPA untuk menandatangani kontrak](../tanya-jawab/TJ-0003.md)
@@ -563,6 +563,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [BUMD dan penggunaan SPSE/LPSE serta Katalog Elektronik](../tanya-jawab/TJ-0790.md)
 - [BUMN memakai dana penyertaan modal negara atau dana penugasan/PSO yang diganti APBN: apakah pengadaannya tunduk pada Perpres PBJ](../tanya-jawab/TJ-0861.md)
 - [Bangunan pasar selesai dan PHO sudah diajukan, lalu habis terbakar sebelum diperiksa PPK: bisakah dibayar 100%](../tanya-jawab/TJ-0337.md)
+- [Basis data penyedia lokal oleh UKPBJ, akibat bila afirmasi pelaku usaha lokal tidak ditetapkan, bentuk penetapannya, dan penerapannya pada PJLP](../tanya-jawab/TJ-1030.md)
 - [Bolehkah PPK di BP2JK menjadi Pokja Pemilihan untuk paket pengadaan unit organisasi lain (Bina Marga, SDA, Cipta Karya, Prasarana Strategis)](../tanya-jawab/TJ-0448.md)
 - [Bolehkah PPTK merangkap PPK](../tanya-jawab/TJ-0588.md)
 - [Bolehkah menjadi PPK bila memiliki Sertifikat Kompetensi PPK tetapi belum mengikuti diklat PBJ (sertifikat tingkat dasar)](../tanya-jawab/TJ-0597.md)

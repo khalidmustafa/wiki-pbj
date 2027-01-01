@@ -20,6 +20,7 @@ title: 'Kategori: Usaha Kecil dan Produk Dalam Negeri'
 - [Afirmasi pelaku usaha lokal: dasar, cara kerja berjenjang, dan penetapannya](../tanya-jawab/TJ-0662.md)
 - [Apakah BLU/BLUD tetap wajib menggunakan produk dalam negeri dan produk usaha mikro, usaha kecil, dan koperasi walaupun pengadaannya dikecualikan](../tanya-jawab/TJ-0855.md)
 - [Apakah kantor cabang (akta cabang) dapat mengikuti tender/seleksi pekerjaan konstruksi sampai Rp2 miliar](../tanya-jawab/TJ-0602.md)
+- [Basis data penyedia lokal oleh UKPBJ, akibat bila afirmasi pelaku usaha lokal tidak ditetapkan, bentuk penetapannya, dan penerapannya pada PJLP](../tanya-jawab/TJ-1030.md)
 - [Batas Pengadaan Langsung pekerjaan konstruksi di Papua](../tanya-jawab/TJ-0112.md)
 - [Bentuk dan format penetapan afirmasi pelaku usaha lokal oleh PA/KPA (FAQ Kring 27 November 2026)](../tanya-jawab/TJ-0700.md)
 - [Besaran dan syarat uang muka, termasuk pengadaan barang melalui e-purchasing](../tanya-jawab/TJ-0312.md)

@@ -212,7 +212,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 53 tautan</summary>
+<summary>Tampilkan 54 tautan</summary>
 
 - [Apakah KPA hanya ada pada pekerjaan yang dibiayai APBN](../tanya-jawab/TJ-0532.md)
 - [Apakah Kabid, Kabag, dan Lurah otomatis KPA, dan apakah di Pemerintah Daerah tidak ada PPK](../tanya-jawab/TJ-0299.md)
@@ -240,6 +240,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Kepala bidang tanpa pelimpahan KPA yang menyusun perencanaan, HPS, spesifikasi/KAK, dan rancangan Kontrak: disebut apa](../tanya-jawab/TJ-0319.md)
 - [Kewenangan Plt kepala perangkat daerah menetapkan PPK](../tanya-jawab/TJ-0116.md)
 - [Kontrak tidak ditandatangani PPK: jawaban kepada pemeriksa](../tanya-jawab/TJ-0202.md)
+- [Lanjutan TJ-0596: Kepala UKPBJ yang juga PA/KPA melaksanakan tugas PPK](../tanya-jawab/TJ-1031.md)
 - [PA (kepala dinas) bertindak sebagai PPK lalu menunjuk orang lain sebagai Pelaksana Tugas PPK](../tanya-jawab/TJ-0733.md)
 - [PA APBD menetapkan kepala bidang sebagai PPK: siapa yang menandatangani Kontrak](../tanya-jawab/TJ-0320.md)
 - [PPK dari perangkat daerah lain untuk anggaran RSUD (APBD)](../tanya-jawab/TJ-0884.md)

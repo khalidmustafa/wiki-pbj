@@ -24,3 +24,4 @@ Belum tercatat perubahan atau pencabutan dalam basis data wiki ini.
 ## Kutipan pasal
 
 - [Lampiran IV huruf h VI angka 5 VIII angka 1](../kutipan/KUT-0234.md)
+- [Lampiran V angka 3 4 dan VIII angka 8](../kutipan/KUT-3587.md)

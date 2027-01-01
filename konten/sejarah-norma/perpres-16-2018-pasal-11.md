@@ -241,7 +241,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 108 tautan</summary>
+<summary>Tampilkan 109 tautan</summary>
 
 - [Apa yang dimaksud rancangan Kontrak, dan bisakah rancangan surat pesanan atau SPK disebut rancangan Kontrak](../tanya-jawab/TJ-0985.md)
 - [Apakah HPS dibuat oleh jasa konsultan](../tanya-jawab/TJ-0317.md)
@@ -290,6 +290,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Kepala bidang tanpa pelimpahan KPA yang menyusun perencanaan, HPS, spesifikasi/KAK, dan rancangan Kontrak: disebut apa](../tanya-jawab/TJ-0319.md)
 - [Keterlibatan Pokja Pemilihan kementerian dalam e-purchasing Katalog Elektronik versi 6 tahun 2025 dan penetapan pemenang oleh PPK satker](../tanya-jawab/TJ-0846.md)
 - [Kewenangan Plt kepala perangkat daerah menetapkan PPK](../tanya-jawab/TJ-0116.md)
+- [Lanjutan TJ-0596: Kepala UKPBJ yang juga PA/KPA melaksanakan tugas PPK](../tanya-jawab/TJ-1031.md)
 - [Mekanisme dan batas kewenangan PPK dalam perubahan Kontrak (CCO/adendum) pekerjaan konstruksi karena perubahan kondisi lapangan](../tanya-jawab/TJ-0816.md)
 - [Mengapa PPK, bukan Pokja, yang menilai kinerja Penyedia](../tanya-jawab/TJ-0232.md)
 - [Mengapa hasil pemeriksaan panitia penerima/pemeriksa hasil pekerjaan sering berbeda dengan hasil pemeriksaan BPK](../tanya-jawab/TJ-0475.md)

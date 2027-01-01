@@ -84,6 +84,7 @@ title: 'Kategori: E-purchasing dan Katalog'
 - [Haruskah ambulans desa di atas Rp200 juta dibeli melalui lelang bila penyedianya jauh](../tanya-jawab/TJ-0031.md)
 - [Hasil tender jalan dan jembatan dibatalkan sepihak oleh kepala dinas karena pemenang dinilai tidak berkompeten, lalu pengadaan dilanjutkan melalui e-purchasing](../tanya-jawab/TJ-0453.md)
 - [Internet dedicated pagu Rp2,26 miliar: bukan PBJ dikecualikan berbasis tarif; e-purchasing bila tayang di Katalog](../tanya-jawab/TJ-0645.md)
+- [Internet satelit dengan Kontrak payung yang belum ditandatangani setelah SE Kepala LKPP 7/2026: mini kompetisi, repeat order, atau pengadaan langsung](../tanya-jawab/TJ-1038.md)
 - [IPAL rumah sakit satu set dengan pemasangan dan pondasi kecil untuk dudukan chamber: pengadaan barang termasuk instalasi atau pekerjaan konstruksi](../tanya-jawab/TJ-0459.md)
 - [Jalan sah bagi perusahaan konstruksi daerah yang terbentur segmentasi, SBU, dan kemampuan dasar](../tanya-jawab/TJ-0015.md)
 - [Jasa konsultansi perencanaan gedung kantor dan rumah dinas di satu satuan kerja: dikonsolidasikan satu paket atau dipecah, dan apakah metodenya tetap E-purchasing](../tanya-jawab/TJ-0852.md)

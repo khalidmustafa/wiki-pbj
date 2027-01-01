@@ -350,7 +350,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 28 tautan</summary>
+<summary>Tampilkan 30 tautan</summary>
 
 - [Biaya non personel konsultan dapat diminta dikembalikan meski sesuai KAK/BoQ](../tanya-jawab/TJ-0216.md)
 - [Biaya penggandaan laporan konsultan melebihi nilai di Kontrak: adendum hanya bila pekerjaannya berubah](../tanya-jawab/TJ-0644.md)
@@ -359,6 +359,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Dasar aturan penandatanganan Kontrak tahun jamak setelah persetujuan pejabat berwenang](../tanya-jawab/TJ-0276.md)
 - [E-purchasing dengan anggaran tahun jamak dalam satu kali pesanan (satu Surat Pesanan)](../tanya-jawab/TJ-0917.md)
 - [E-purchasing laptop di atas Rp300 miliar dengan anggaran 2026 diklik pertengahan Desember 2026 dan durasi 120 hari sampai 2027: masuk akal atau penipuan?](../tanya-jawab/TJ-0930.md)
+- [Internet satelit dengan Kontrak payung yang belum ditandatangani setelah SE Kepala LKPP 7/2026: mini kompetisi, repeat order, atau pengadaan langsung](../tanya-jawab/TJ-1038.md)
 - [Jenis Kontrak untuk design and build: adakah "lumsum plus fee"?](../tanya-jawab/TJ-0961.md)
 - [Jenis kontrak jasa konsultansi pengawasan dengan masa pelaksanaan satu tahun](../tanya-jawab/TJ-0036.md)
 - [Kegiatan tahun jamak: RAB berubah dan tender baru selesai 2027, nasib anggaran 2026 dan persetujuan DPRD](../tanya-jawab/TJ-0269.md)
@@ -368,6 +369,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Konsultan pengawas mengusulkan adendum: penugasan tenaga K3 yang tidak hadir dikurangi dari 5 menjadi 3 bulan dan anggarannya dialihkan ke team leader dan ahli struktur](../tanya-jawab/TJ-0570.md)
 - [Konsultan perencana sudah selesai dan dibayar sesuai Kontrak, lalu pekerjaan fisik batal karena efisiensi anggaran dan PPK meminta pembayaran dikembalikan: apakah sesuai](../tanya-jawab/TJ-0431.md)
 - [Kontrak harga satuan dengan item satuan LS yang nilainya hanya 50% dari harga aktual: bisakah harganya diadendum](../tanya-jawab/TJ-0562.md)
+- [Kontrak konstruksi diputus: laporan mingguan terakhir yang ditandatangani pengawas dan PPK mencatat 72%, tetapi yang dibayar hanya 51%](../tanya-jawab/TJ-1029.md)
 - [Kontrak payung makan minum pasien rumah sakit berakhir 31 Desember: langkah pengadaan untuk tahun berikutnya](../tanya-jawab/TJ-0895.md)
 - [Lahan pengganti cetak sawah dengan vegetasi lebih berat pada Kontrak lumsum, sudah dikerjakan tanpa MC-0 dan CCO](../tanya-jawab/TJ-0352.md)
 - [Lanjutan lahan pengganti Kontrak lumsum: harga baru vegetasi sedang–berat ditolak PPK karena batas Rp35 juta/hektare](../tanya-jawab/TJ-0432.md)

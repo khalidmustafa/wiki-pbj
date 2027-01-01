@@ -132,7 +132,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 ## Tanya jawab terkait
 
 <details>
-<summary>Tampilkan 36 tautan</summary>
+<summary>Tampilkan 37 tautan</summary>
 
 - [Apakah KPA boleh mengangkat (menetapkan) KPA lain](../tanya-jawab/TJ-0655.md)
 - [Apakah Kabid, Kabag, dan Lurah otomatis KPA, dan apakah di Pemerintah Daerah tidak ada PPK](../tanya-jawab/TJ-0299.md)
@@ -156,6 +156,7 @@ Tanggal kejadian saja belum tentu cukup untuk menentukan versi yang dipakai. Unt
 - [Kedudukan KPA dibandingkan PA](../tanya-jawab/TJ-0160.md)
 - [Kepala bidang sebagai KPA sekaligus melaksanakan tugas PPK, sementara jabatannya melekat sebagai PPTK](../tanya-jawab/TJ-0486.md)
 - [Kontrak tidak ditandatangani PPK: jawaban kepada pemeriksa](../tanya-jawab/TJ-0202.md)
+- [Lanjutan TJ-0596: Kepala UKPBJ yang juga PA/KPA melaksanakan tugas PPK](../tanya-jawab/TJ-1031.md)
 - [PA bertindak sebagai PPK: benturan kepentingan, kriteria pelimpahan ke KPA, dan batas pagu](../tanya-jawab/TJ-0885.md)
 - [PA pada APBD menunjuk staf bidang bersertifikat PPK Tipe C sebagai PPK untuk paket bernilai besar, sementara SDM Tipe B masih minim](../tanya-jawab/TJ-0581.md)
 - [PA yang melaksanakan tugas PPK: kapasitas tanda tangan pada surat perjanjian dan berita acara serah terima barang](../tanya-jawab/TJ-0849.md)
