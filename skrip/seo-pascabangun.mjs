@@ -3,6 +3,8 @@
 //   - <link rel="canonical"> di setiap halaman
 //   - judul tab "Judul – Wiki PBJ"
 //   - noindex untuk halaman kutipan (tetap bisa dibuka dan ditautkan) dan halaman 404
+//   - noindex untuk indeks tag: wiki tidak memakai tag, jadi halamannya kosong
+//     (Search Console 30 Des 2026: "Soft 404" pada /tags/)
 //   - noindex untuk glosarium tipis (hanya satu definisi), agar Google memprioritaskan artikel,
 //     tanya jawab, dan regulasi (Search Console 4 Des 2026: 561 glosarium "ditemukan, belum diindeks")
 //   - data terstruktur schema.org (WebSite di beranda, Article di artikel)
@@ -14,7 +16,7 @@ import { join } from "node:path"
 const SITUS = "https://wiki.pengadaan.id"
 const NAMA = "Wiki PBJ"
 const PUB = new URL("../public/", import.meta.url).pathname
-const NOINDEX = [/^kutipan\//]
+const NOINDEX = [/^kutipan\//, /^tags(\/|$)/]
 
 // Glosarium tipis: berkas content/glosarium/<slug>.md dengan paling banyak satu definisi (judul ###).
 // Halaman indeks glosarium, istilah dengan beberapa definisi, dan slug di skrip/glosarium-tetap-diindeks.txt
